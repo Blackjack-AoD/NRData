@@ -2,7 +2,7 @@
 
 This branch adds content from Horus Heresy 3rd edition (from the BSData `horus-heresy-3rd-edition` data) that has **no 2nd edition counterpart** in NRData. Content that 3rd edition only renamed or tweaked was left out (see the end of this file).
 
-Points, rules and option limits have had a 2nd-edition pass (see below). The new Rites of War and the costs are still unplaytested.
+Everything added here is hidden unless **Expanded Army List Profiles → 3rd Edition Units** is switched on. That covers the units, the new options on existing units, the Master of Descent consul and the Rites of War. Points, rules and option limits have had a 2nd-edition pass (see below). The new Rites of War and the costs are still unplaytested.
 
 ## How the conversion works
 
@@ -76,7 +76,7 @@ Points, rules and option limits have had a 2nd-edition pass (see below). The new
 
 ## Added: Rites of War (15, draft)
 
-These are in the game system's *Rites of War* group. They are hidden unless **Expanded Rites On** is selected, as with Destroyer Company. They are also hidden for Allied Detachments, and the Legion-specific ones need the matching Legion. Each one turns the composition of an HH3 Apex/Auxiliary detachment into 2e-style Effects and Limitations. **The effects are newly written and unplaytested.**
+These are in the game system's *Rites of War* group. They are hidden unless both **Expanded Rites On** and **3rd Edition Units On** are selected, as with Destroyer Company. They are also hidden for Allied Detachments, and the Legion-specific ones need the matching Legion. Each one turns the composition of an HH3 Apex/Auxiliary detachment into 2e-style Effects and Limitations. **The effects are newly written and unplaytested.**
 
 * Legion-specific:
   * Night Lords: Atramentar Hunt

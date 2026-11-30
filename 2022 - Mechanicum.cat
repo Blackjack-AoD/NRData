@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="c247-da79-1654-d39e" name="Mechanicum" revision="60" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue" publicationId="3886-76e5-438f-159f">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="c247-da79-1654-d39e" name="Mechanicum" revision="61" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue" publicationId="3886-76e5-438f-159f">
   <entryLinks>
     <entryLink id="29c6-0ec7-0162-e817" name="Mechanicum" hidden="false" collective="false" import="false" targetId="ddf5-d792-3146-6e9a" type="selectionEntry">
       <modifiers>
@@ -8108,6 +8108,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
       </entryLinks>
     </selectionEntry>
     <selectionEntry id="1555-967e-a6a5-cdaa" name="Echidnax Servo Maniple" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <selectionEntries>
         <selectionEntry id="3ad6-dfbf-9d6b-bd1a" name="Echidnax" hidden="false" collective="false" import="true" type="model">
           <constraints>
@@ -8165,6 +8172,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
       </costs>
     </selectionEntry>
     <selectionEntry id="8fd7-0928-590d-508f" name="Krios Venator" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <selectionEntries>
         <selectionEntry id="459e-aa34-5be7-35e4" name="Krios" hidden="false" collective="false" import="true" type="model">
           <constraints>
@@ -8250,6 +8264,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
       </costs>
     </selectionEntry>
     <selectionEntry id="1723-1c22-c953-b4eb" name="Mechanicum Ordinatus Sagittar" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <selectionEntries>
         <selectionEntry id="bdc4-f937-9a37-db71" name="Ordinatus Sagittar" hidden="false" collective="false" import="true" type="model">
           <constraints>
@@ -8310,6 +8331,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
       </costs>
     </selectionEntry>
     <selectionEntry id="24fb-03da-6db3-12b6" name="Castellax Infernus Maniple" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="a746-e201-1e86-7933" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
           <modifiers>
@@ -8392,6 +8420,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
       </costs>
     </selectionEntry>
     <selectionEntry id="eab7-de8c-de75-ecb9" name="Skitarii Battle-Pilgrym Corpus" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <selectionEntries>
         <selectionEntry id="fbbc-59ac-7113-2b5b" name="Skitarii Ordinatus" hidden="false" collective="false" import="true" type="model">
           <constraints>
@@ -8556,6 +8591,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
       </costs>
     </selectionEntry>
     <selectionEntry id="d771-f4c4-9724-4c6d" name="Skitarii Battle-Pilgrym Marshal" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <selectionEntries>
         <selectionEntry id="86d6-1d93-e6d0-4693" name="Skitarii Battle-Pilgrym Marshall" hidden="false" collective="false" import="true" type="model">
           <constraints>
@@ -8663,6 +8705,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
       </costs>
     </selectionEntry>
     <selectionEntry id="39db-b08d-8210-81e2" name="Bonepicker Host" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <rules>
         <rule id="b8b2-d8c7-1bb4-41c0" name="Zealous Followers" hidden="false">
           <description>A unit consisting only of models with this special rule may use the Leadership of a friendly Skitarii model within 6&quot; and line of sight (that is not Falling Back) for Morale and Pinning tests.</description>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="ac63-5340-2e9e-1eb6" name="Daemons - Daemons of the Ruinstorm" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" revision="16" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="ac63-5340-2e9e-1eb6" name="Daemons - Daemons of the Ruinstorm" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" revision="17" battleScribeVersion="2.03" type="catalogue">
   <entryLinks>
     <entryLink import="false" name="Daemons of the Ruinstorm" hidden="false" type="selectionEntry" id="e271-f450-1c28-5b7b" targetId="afca-3047-fb26-d097">
       <constraints>
@@ -3404,6 +3404,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </infoLinks>
     </selectionEntry>
     <selectionEntry id="c4b5-f64b-d926-3ecf" name="Ascendant Lord of Slaanesh" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="698d-8062-e77c-0c25" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
         <infoLink id="1604-64e8-c9da-4d94" name="Champion of the Dark Gods" hidden="false" targetId="6f2a-cd15-08fd-c964" type="rule"/>
@@ -3511,6 +3518,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="61d9-b6d3-ca7a-2d68" name="Ascendant Lord of Tzeentch" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="6f77-24da-76ef-ddc5" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
         <infoLink id="898e-aba5-904a-e77a" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule"/>
@@ -3621,6 +3635,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="e723-b0fb-bd60-21df" name="Herald of Slaanesh" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="e418-3ec8-11be-f927" name="Herald of Unreality" hidden="false" targetId="76ba-1913-c091-2860" type="rule"/>
         <infoLink id="d072-77ff-7dbe-6a3b" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
@@ -3695,6 +3716,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="33ec-2ce2-5381-1ffe" name="Herald of Tzeentch" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="0cdd-15fa-63da-7d3c" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
         <infoLink id="43cd-cbbf-92d2-c1d3" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule"/>
@@ -3791,6 +3819,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="083b-68c8-2499-53a1" name="Keeper of Secrets" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="4037-0058-51c3-22e8" type="max"/>
       </constraints>
@@ -3897,6 +3932,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="3f3c-830f-626a-e718" name="Lord of Change" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="2765-8ebe-3d49-f199" type="max"/>
       </constraints>
@@ -4007,6 +4049,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="364e-260f-19b5-40b0" name="Daemonettes" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="8548-938a-49e4-e789" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
         <infoLink id="783e-2564-dabc-ada4" name="Exquisite Suffering" hidden="false" targetId="3f09-9f9e-98d6-81ff" type="rule"/>
@@ -4074,6 +4123,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="b150-71bd-5ff8-1817" name="Horrors of Tzeentch" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <rules>
         <rule id="3f6f-7d8f-0467-9b31" name="Infernal Mitosis" hidden="false">
           <description>The first time in each Assault phase that one or more Pink Horrors in this unit are removed as casualties, roll a D6 for each model removed: on a 4+ place one Blue Horror (using the Blue Horror profile) in unit coherency. Blue Horrors may never take the unit above its starting size.</description>
@@ -4202,6 +4258,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="234e-42fd-99a8-3e19" name="Flamers of Tzeentch" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="ed9e-2745-01c6-2fa4" name="Move Through Cover" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
         <infoLink id="b452-12fd-35ce-29b6" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
@@ -4335,6 +4398,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="a8f1-308a-efa1-bdc3" name="Screamers of Tzeentch" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="434a-aeb3-14de-0516" name="Outflank" hidden="false" targetId="bfbf-e75c-49a2-0285" type="rule"/>
         <infoLink id="d0b5-1158-e3d2-e625" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
@@ -4405,6 +4475,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="4efd-1a73-33ab-41c1" name="Slaaneshi Seekers" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="046c-dbf9-7fd3-ecb6" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
         <infoLink id="cd29-486d-2d33-7610" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
@@ -4474,6 +4551,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="dc25-2363-f99d-4312" name="Slaaneshi Fiends" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="e264-9cf1-9212-4fd4" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
         <infoLink id="f312-57ce-ee7c-a6ea" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
@@ -4612,6 +4696,13 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </costs>
     </selectionEntry>
     <selectionEntry id="1e6b-6449-0bda-b2c5" name="Ruinstorm Daemon Riders" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="67e9-753f-5e27-b266" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
         <infoLink id="91ce-c921-9b77-4af7" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>

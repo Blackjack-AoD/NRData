@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6393-649c-7213-a327" name="Legions Astartes" revision="247" battleScribeVersion="2.03" authorName="Various" authorUrl="https://github.com/BlackJack-AoD/NRData" library="true" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6393-649c-7213-a327" name="Legions Astartes" revision="248" battleScribeVersion="2.03" authorName="Various" authorUrl="https://github.com/BlackJack-AoD/NRData" library="true" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <publications>
     <publication id="0594-a9b0-6f10-090e" name="Legion Javelin Squadron update" publisher="Warhammer Community Downloads" publicationDate="May 2023" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2023/05/hd7WOnm2lKCHkskG.pdf"/>
     <publication id="acdb-27b7-6b7e-932f" name="Legion Mastodon update" publisher="Warhammer Community Downloads" publicationDate="May 2023" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2023/05/AopGHpxowuowkwJw.pdf"/>
@@ -57443,6 +57443,13 @@ The Reacting unit may make a Shooting Attack, targeting the unit that triggered 
                   </costs>
                 </entryLink>
                 <entryLink id="aaa0-9a95-cd61-dbc6" name="Heavy chainaxe" hidden="false" collective="false" import="true" targetId="8f96-d225-a700-0c73" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
@@ -73223,6 +73230,13 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </entryLink>
             <entryLink id="9fb8-d5dc-68d7-e6d0" name="The Spreading Corruption" hidden="false" collective="false" import="true" targetId="f783-f0ea-fe35-cdeb" type="selectionEntry"/>
             <entryLink id="1262-9cce-c771-56d6" name="Saturnine Teleport Synchroniser" hidden="false" collective="false" import="true" targetId="8207-de61-cdc2-e505" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="41e3-d552-2356-9e8a" type="max"/>
               </constraints>
@@ -74188,6 +74202,13 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                 <entryLink id="3ab7-8ec4-5bda-6d60" name="The Spreading Corruption" hidden="false" collective="false" import="true" targetId="f783-f0ea-fe35-cdeb" type="selectionEntry"/>
                 <entryLink import="true" name="Debased Augments" hidden="true" type="selectionEntryGroup" id="e487-758a-d37d-0def" targetId="a819-94e-c873-8a35"/>
                 <entryLink id="810b-8cea-5801-4b52" name="Saturnine Teleport Synchroniser" hidden="false" collective="false" import="true" targetId="8207-de61-cdc2-e505" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1345-ba44-7864-2039" type="max"/>
                   </constraints>
@@ -77747,6 +77768,13 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
       </selectionEntries>
     </selectionEntry>
     <selectionEntry id="96d4-c471-34ee-9d22" name="Augur Command and Control Squad" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <rules>
         <rule id="1505-e76c-76ce-6851" name="Battlefield Coordinators" hidden="false">
           <description>Once per turn, when a friendly unit within 18&quot; of this unit declares a Reaction, roll a D6: on a 4+ (3+ if this unit has line of sight to the reacting unit) that Reaction does not count towards the controlling player's Reaction allotment for that phase.</description>
@@ -77946,6 +77974,13 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
       </costs>
     </selectionEntry>
     <selectionEntry id="45a9-85d2-90c4-0f1e" name="Veteran Despoiler Squad" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="cad4-7e0e-44af-5385" name="Clone" hidden="false" targetId="bbd8-183e-e42a-355b" type="rule"/>
       </infoLinks>
@@ -79072,6 +79107,13 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
       </costs>
     </selectionEntry>
     <selectionEntry id="2dbd-605e-7d35-0322" name="Spartan Prometheus Command Tank" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <infoLinks>
         <infoLink id="86fc-8c47-e82b-54f0" name="Assault Vehicle" hidden="false" targetId="aa61-11f6-2bb5-7c0e" type="rule"/>
       </infoLinks>
@@ -81088,6 +81130,11 @@ Any Solar Auxilia Rifles Sections included through the use of the Overseer’s R
             <modifier type="set" field="hidden" value="true">
               <conditions>
                 <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="25a2-7a52-632a-6b2c" type="notInstanceOf"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
           </modifiers>
