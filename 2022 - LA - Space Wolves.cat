@@ -5353,6 +5353,30 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="e80b-df82-93f0-8d3e" name="Liber Panoptica (SW): exchange Bolt Pistol for Helfrost Pistol" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="dbb6-a4a3-7d5d-eda3" name="Helfrost Pistol" hidden="false" collective="false" import="true" targetId="113f-49c3-4ab5-da22" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="12d3-a011-7a2f-c54f"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="4916-965e-8339-44f6" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="adf1-5261-0138-f50a" name="Power Armour" hidden="false" collective="false" import="true" targetId="2d9d-480e-7c14-1a6f" type="selectionEntry">
@@ -6288,6 +6312,30 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="cc92-8ac7-bccf-a4b0" name="Liber Panoptica (SW): exchange Bolt Pistol for Helfrost Pistol" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="26c7-70f6-dbdc-4029" name="Helfrost Pistol" hidden="false" collective="false" import="true" targetId="113f-49c3-4ab5-da22" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9525-e6a4-2cc2-1e87"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="4916-965e-8339-44f6" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="c04b-6003-771b-a1b7" name="Power Armour" hidden="false" collective="false" import="true" targetId="2d9d-480e-7c14-1a6f" type="selectionEntry">
@@ -6463,6 +6511,32 @@
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="135"/>
       </costs>
+      <selectionEntryGroups>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="c5ed-b014-0e73-201b" name="Liber Panoptica (SW): exchange Bolt Pistol for Helfrost Pistol" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="6e60-4aa6-f113-2142" name="Helfrost Pistol" hidden="false" collective="false" import="true" targetId="113f-49c3-4ab5-da22" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0a99-2181-120e-e282"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="4916-965e-8339-44f6" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="31b6-168b-3c08-14b0" name="Hvarl Red-Blade" hidden="false" collective="false" import="true" type="unit">
       <constraints>

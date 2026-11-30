@@ -9504,6 +9504,23 @@ The Cybertheurgist’s controlling player may choose to make a Cybertheurgy chec
               </costs>
             </selectionEntry>
           </selectionEntries>
+          <entryLinks>
+            <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="143a-db2b-f8cb-e975" name="Twin-Linked Icarus Autocannon" hidden="false" collective="false" import="true" targetId="bd87-e395-1602-d73a" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d73d-3f23-b56a-8ffa"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+              <ns0:modifiers>
+                <ns0:modifier type="set" value="true" field="hidden">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </ns0:conditions>
+                </ns0:modifier>
+              </ns0:modifiers>
+            </ns0:entryLink>
+          </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="May exchange its Arm Mounted Plasma Decimator For:" id="5d06-ddd3-8faa-e34c" hidden="false" defaultSelectionEntryId="6eef-3fed-ea0a-fe63">
           <selectionEntries>
@@ -9572,6 +9589,23 @@ Maxima: A weapon with this Special Rule may only target units with the Vehicle U
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fe4a-597c-cb7d-df5d"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5165-3844-6381-c327"/>
           </constraints>
+          <entryLinks>
+            <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="c36b-cf4a-39a1-5b90" name="Sonic Pulsar" hidden="false" collective="false" import="true" targetId="6892-fa1f-b08e-f222" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb37-7518-dff2-5dd0"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+              </ns0:costs>
+              <ns0:modifiers>
+                <ns0:modifier type="set" value="true" field="hidden">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </ns0:conditions>
+                </ns0:modifier>
+              </ns0:modifiers>
+            </ns0:entryLink>
+          </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="May exchange its Arm Mounted Volcano Lance for:" id="4e68-189e-f11a-d943" hidden="false" defaultSelectionEntryId="5cd1-e1b8-4888-7dd3">
           <selectionEntries>
@@ -9615,7 +9649,51 @@ Maxima: A weapon with this Special Rule may only target units with the Vehicle U
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1b7c-23a2-363b-b74b"/>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7543-1627-99bf-5995"/>
           </constraints>
+          <entryLinks>
+            <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="ccaf-ad87-af91-a0d8" name="Sonic Pulsar" hidden="false" collective="false" import="true" targetId="6892-fa1f-b08e-f222" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b7ce-80f7-582c-6e66"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+              </ns0:costs>
+              <ns0:modifiers>
+                <ns0:modifier type="set" value="true" field="hidden">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </ns0:conditions>
+                </ns0:modifier>
+              </ns0:modifiers>
+            </ns0:entryLink>
+          </entryLinks>
         </selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="2ec6-22a9-70a8-3c22" name="Liber Panoptica: Knight Dominus options (Liber Ingenium)" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="2351-be87-06f9-7906" name="Flare Shield" hidden="false" collective="false" import="true" targetId="0e77-6285-22bb-1534" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a8b0-6f5c-0b09-894e"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="93ca-48eb-2448-c283" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="80a8-2178-7f90-f300"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="c71b-c319-b5fd-721a" name="Household Ranks" hidden="false" collective="false" import="true" targetId="1b29-a58e-296c-3946" type="selectionEntryGroup"/>

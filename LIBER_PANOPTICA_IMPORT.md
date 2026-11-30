@@ -4,18 +4,19 @@ Source books: Liber Centura v1.6, Liber Imperatus v1.2, Liber Ingenium v1.3, Lib
 
 ## How to use it
 
-Everything added is hidden unless **Expanded Army List Profiles → Expanded Liber Units → Liber Panoptica Units On** is selected in the roster (the existing toggle `0e39-7cbd-70d5-8c09`). Note the toggle currently *defaults* to On; switch its default to Off in the game system if you want the content hidden for new rosters.
+Everything added is hidden unless **Expanded Army List Profiles → Expanded Liber Units → Liber Panoptica Units On** is selected in the roster (toggle `0e39-7cbd-70d5-8c09`). Legion-specific wargear and consuls are additionally hidden unless that Legion is selected for the detachment. The toggle currently *defaults* to On.
 
 ## Summary
 
-- **265 datasheets** imported as new entries (plus 5 Solar Auxilia Tercio wrappers).
-- **162 new shared rules** in the game system (30 are stubs pointing to the rulebook because the book only names them).
-- **407 new wargear entries** in the game system (289 with weapon profiles or rules text pulled from the books).
-- **72 existing units** got the books' "Additional Wargear Options" as gated option groups named `Liber Panoptica: …`.
-- **96 dedicated-transport links** added (new transports offered to the existing units the books allow; Legion Rhino Advancer offered everywhere a Legion Rhino is).
+- **264 datasheets** imported as new entries (plus 5 Solar Auxilia Tercio wrappers).
+- **162 new shared rules** (30 are stubs because the books only name them).
+- **411 new wargear entries** (291 with weapon profiles or rules text from the books).
+- **72 existing units** got the books' "Additional Wargear Options" as gated groups named `Liber Panoptica: …`.
+- **Legion wargear pages** (Xenobane/Shrapnel/Conflagration weapons, Power Tulwars, Helfrost Pistol, Medusan Zweihander, Magma Plating, Angelus Jump Pack, Keys of Hel) offered on every existing and new unit that carries the weapon being replaced, plus 8 legion Consuls, the Achea Force Stave and two Thousand Sons psychic disciplines.
+- **Knight Dominus**: no second unit — the Liber Ingenium options missing from the existing Knight Dominus were added to it.
+- **96 dedicated-transport links** added.
 - **40 army-level rules**: Rites of War, Provenances of War, Cohort Doctrines, Consuls, Techno-Arcana Orders, Custodes Chambers/Shield-Hosts.
-- New catalogue **LI - Traders Militant** with faction entry, Warrants of Trade (on the Rogue Trader Militant), retainers as selectable models in Retainers Militant, and a new force org chart **Aegis Militant Detachment** in the game system.
-- Publications added for the four books, so every entry shows its book and page.
+- New catalogue **LI - Traders Militant** (faction entry, Warrants of Trade, retainers) and force org chart **Aegis Militant Detachment**.
 
 ## Units by catalogue
 
@@ -119,13 +120,51 @@ Legion Indomitus Praetor (p6); Legion Indomitus Centurion (p7); Legion Saturnine
 
 Magos Prime (p6); Magos Prime on Abeyant (p8); Skitarii Centurius (p10); Sicarian Clademaster (p11); Praetorian Servitor Maniple (p12); Arkhan Land (p13); Remiare (p14); Koriel Zeth (p15); Kelbor-Hal (p16); Sarumiat Battle-Automata Maniple (p20); Cydonian Dragoons (p21); Skitarii Liquidator Cohort (p22); Sicarian Kill-Clade (p23); Kataphron Breacher Servitor Maniple (p24); Kataphron Destructor Servitor Maniple (p25); Cydonian Sisterhood Clade (p26); Triaros Guardian (p27); Skitarii Vanguard Cohort (p32); Skitarii Ranger Cohort (p33); Skitarii Decimator Cohort (p34); Electro-Priest Conclave (p35); Kastelan Battle-Automata Maniple (p36); Skorpius Dunerider (p37); Porphetian Armoured Carrier (p38, dedicated transport only); Cyber-Carnivora Pack (p42); Pteraxii Skyhunter Cohort (p43); Serberys Tormentor Conclave (p44); Mechanicum Lightning Strike Fighter (p46); Mechanicum Avenger Strike Fighter (p47); Archaeopter Transvector Squadron (p48); Archaeopter Imperator Squadron (p49); Mechanicum Arvus Lighter (p50); Thanatar-Cynis Siege-Automata Maniple (p54); Kharax Siege-Automata Maniple (p55); Sepketar Siege-Automata Maniple (p56); Onager Dunecrawler Squadron (p58); Skorpius Disintegrator Squadron (p59); Ordinatus-Exemplar War Construct (p60); The Kaban Machine (p64); Hierarch Siege-Automata (p65); Oppressor Super-Heavy Siege Tank (p66); Ordinatus-Minoris Macro Engine (p67)
 
-### Questoris Household (3)
+### Questoris Household (2)
 
-Questoris Knight Moirax Talon (p71); Knight Maeliviax (p72); Knight Dominus (Liber Ingenium) (p73)
+Questoris Knight Moirax Talon (p71); Knight Maeliviax (p72)
 
 ### Solar Auxilia Tercios
 
 Auxilia Breacher Tercio (Troops:) ; Auxilia Infantry Support Tercio (Troops:) ; Auxilia Verticalis Drop Tercio (Fast Attack:) ; Auxilia Light Armoured Tercio (Fast Attack:) ; Auxilia Carnodon Tercio (Fast Attack:); Sabre Battery added to the existing Artillery Tercio (0-3).
+
+## Knight Dominus (merged into existing unit)
+
+- Knight Dominus: Sonic Pulsar (+50) added to group 5d06-ddd3-8faa-e34c
+- Knight Dominus: Sonic Pulsar (+50) added to group 4e68-189e-f11a-d943
+- Knight Dominus: Twin-Linked Icarus Autocannon (+10) added to group 653b-dd44-6bed-30cb
+- Knight Dominus: Flare Shield (+30, replaces one carapace Siegebreaker) and Searchlights (+5) group added
+
+## Legion wargear and consuls
+
+- DA: Xenobane Cannon offered on 64 units
+- DA: Twin-Linked Xenobane Cannon offered on 22 units
+- DA: Gravis Xenobane Cannon offered on 6 units
+- DA: Gravis Xenobane Cannon Battery offered on 4 units
+- IW: Twin-Linked Shrapnel Cannon offered on 22 units
+- IW: Gravis Shrapnel Cannon Battery offered on 4 units
+- WS: Power Tulwar offered on 2 units
+- WS: Two Power Tulwars (replaces Power Glaive and Bolt Pistol or Combi-Bolter) offered on 2 units
+- SW: Helfrost Pistol offered on 34 units
+- IH: Medusan Zweihander offered on 37 units
+- SAL: Conflagration Meltagun offered on 19 units
+- SAL: Conflagration Multi-Melta offered on 48 units
+- SAL: Conflagration Melta Cannon offered on 8 units
+- SAL: Conflagration Melta Lance offered on 1 units
+- SAL: Magma Plating offered on 69 units
+- BA: Angelus Pattern Jump Pack offered on 4 units
+- DA: consul/upgrade Lord Cypher (+50) added to Legiones Consularis
+- EC: consul/upgrade Kakophonix Prime (+40) added to Legiones Consularis
+- SW: consul/upgrade Priest of Iron (+45) added to Legiones Consularis
+- BA: consul/upgrade Seraphim Majoris (+45) added to Legiones Consularis
+- WE: consul/upgrade Lanistus (+35) added to Legiones Consularis
+- DG: consul/upgrade Alchymus (+35) added to Legiones Consularis
+- SAL: consul/upgrade Pyre Guard (+35) added to Legiones Consularis
+- AL: consul/upgrade Animatus (+50) added to Legiones Consularis
+- IH: Keys of Hel offered on 5 Praetor units
+- TS: Achea Force Stave added to Achea Pattern Force Weapons
+- TS: Psychic Discipline Sinistrum added
+- TS: Psychic Discipline Geomancy added
 
 ## Army-level rules added
 
@@ -333,19 +372,18 @@ Auxilia Breacher Tercio (Troops:) ; Auxilia Infantry Support Tercio (Troops:) ; 
 
 ## Deliberately skipped
 
-- Already in the repo, so not duplicated: Legion Terminator Saturnine Squad, Solar Auxilia Aethon Heavy Sentinel Squadron, Herax Battle-Automata Maniple, Ironstrider Ballistarii, Destroyer Company Rite of War.
-- Ingenium's Knight Dominus was added as **Knight Dominus (Liber Ingenium)** so it doesn't clash with your own Knight Dominus.
-- Liber Panoptica v5.3 missions, Decurion/Centurion/Praetorian game modes, and the community FAQ/errata/balance changes: not army-list data, so not applied. Its weapon profiles are used wherever a unit references them.
-- "Modifications to existing" Rites of War / Provenances / Cohort Doctrines, Solar Auxilia and Skitarii Warlord Traits, Imperatus psychic disciplines, Archaeotechnological Relics, the Questoris Crusader Host force org chart, and legion wargear pages that only add options to old units (e.g. Power Tulwars, Helfrost Pistol, Angelus Jump Pack) were not imported.
+- Already in the repo, not duplicated: Legion Terminator Saturnine Squad, Solar Auxilia Aethon Heavy Sentinel Squadron, Herax Battle-Automata Maniple, Ironstrider Ballistarii, Destroyer Company Rite of War, Knight Dominus (options merged instead).
+- Liber Panoptica v5.3 missions, Decurion/Centurion/Praetorian game modes and the community FAQ/errata/balance changes (not army-list data). Its weapon profiles are used wherever referenced.
+- "Modifications to existing" Rites of War / Provenances / Cohort Doctrines, Solar Auxilia and Skitarii Warlord Traits, Imperatus psychic disciplines, Archaeotechnological Relics, and the Questoris Crusader Host force org chart.
 
 ## Known approximations (worth checking in New Recruit)
 
-- Datasheets were parsed automatically from the PDFs. Profiles, points, composition and options are faithful in the large majority of cases, but option *logic* is simplified: exchanges are modelled as one-of groups with the original weapon as default; "one in every N models" options are unit-level groups whose max scales with model count; two-item exchanges sometimes sit in the first item's group.
-- Options added to existing units are additive groups — they don't remove the weapon being exchanged.
-- Rule-like option text that couldn't be parsed cleanly sometimes appears as an odd choice name (e.g. `Option 1`, `Up to 9 Militia Wardens`).
-- Points for Legion Indomitus/Saturnine Centurion consul upgrades use the existing shared Legiones Consularis group's costs.
-- Legion Land Raider Tartaros is a 250-point HQ (Damocles 150 + 100 upgrade) rather than an upgrade of the Damocles.
-- Whispercutter isn't auto-offered as a transport (its eligibility is by unit type, not by name).
+- Datasheets were parsed automatically from the PDFs. Exchanges are one-of groups with the original weapon as default; "one in every N models" options are unit-level groups whose max scales with model count; two-item exchanges sometimes sit in the first item's group.
+- Options added to existing units (including legion wargear swaps) are additive — they don't remove the weapon being exchanged. Legion swaps that say "upgrade all X" are priced per weapon; select one per weapon.
+- Achea Force Stave has no points listed in the book, so it is free.
+- Some option text that couldn't be parsed cleanly appears as an odd choice name (e.g. `Option 1`).
+- Legion Land Raider Tartaros is a 250-point HQ (Damocles 150 + 100 upgrade).
+- Whispercutter isn't auto-offered as a transport (eligibility is by unit type, not name).
 
 ### Rules created as stubs (named but not defined in the books)
 
@@ -353,4 +391,4 @@ Beastmasters, Chosen Warrior, Cohort Doctrines, Command Protocols (Kill-Clade), 
 
 ### Wargear created without a profile
 
-Achea Pattern Force Weapon, Aether-Fire Pistol, Age of Darkness rulebook, page 322), Airburst Shells) Fire Point (One Per Hull Arc, 4), Allarus Terminator Armour, Aquilan Shield, Aquilon Terminator Armour, Araneae Gigantis, Belleros Energy Cannon, Co-axial Autocannon, Combi-Weapon (Any Type), Conversion Destructor, Corvae Las-Pulser, Crocodylliad, Custodes Gyrfalcon Jetbike, Cyber-Carnivora Pack, Deep Strike, Demagogue, Domitar Battle-Automata Maniple, Dread Host, Earthshaker Cannon (with Earthshaker, Electrocoil Whip, Emissaries Imperatus, Encarmine Sword or Encarmine Axe, Enhanced Arachnus Blaze Cannon, Enhanced Data Tether, Eradication Beam Cannon, Ferromantic Deflector, Force Weapon, Frost Weapon (Frost Axe, Frost Sword, or Frost Claw), Godspear Warhead, Greater Annelid, Greater Possessed Auxilia, Heavy Flamer...................................................................... Free, Heavy Mesh Armour, Hydra's Spite, Iliastus Accelerator Cannon, Incendiary Shells, Karkinos, Kataphron Breacherplate, Kataphron Demiplate, Kinetic Destroyer, Kraken Penetrator Missile, Legion Spatha Attack Bike Sergeant, Legion Veteran Sergeant, Legion Warhawk Jump Packs, Macroacteniceride, Master-Crafted, Mauler Bolt Cannon Arrays, Mauler Hound, Militia Cavalry Mount, Militia Jet Pack, Militia Jet Pack (and the Light Sub-type), Militia Lieutenant, Missile Launcher with Eclipse Missiles, Module Slot, Mortar, Of the following: Frost Axe, Frost Sword, or Frost Claw, Option 1, Option 2, Ordinatus Dispersion Shield, Pater Consularis: Armistos, Pater Consularis: Chaplain, Pater Consularis: Forge Lord, Pater Consularis: Herald, Pater Consularis: Librarian, Pater Consularis: Master of Signals, Pater Consularis: Siege Breaker, Pathfinder, Phosphex Canister Shot, Phosphor Incendiary Missile, Plasma Warhead, Proteus Plasma Projector, Psi-Jammer, Psyk-Out Grenades, Pytherite Spear, Quad Launcher, Quad Launcher with Frag Shells, Reinforced Superstructure, Rhinox, Sabrefang, Sarumiat Battle-Automata Maniple, Shadow Keepers, Shatter Shells, Single Caedere Weapon (or a pair of Falax Blades), Single Psychic Discipline from the Core Psychic Discipline list, Single Surgical Augment (All Terata must have the same Augment), Solar Watch, Solarite Power Lance, Solutus Chem Missile, Sonic Shrieker Surgical Augment, Spiculus Bolt Launcher, Splinter Shells, Storm Eagle Missile, Sunfury Missile, Supercharged Reactor, Tactical Nuclear Warhead, Thermal Lance, Twin-Linked, Twin-Linked Adrathic Devastator, Twin-Linked Corvae Las-Pulser, Twin-Linked Graviton Ruinator, Twin-Linked Heavy Bolters, Twin-Linked Heavy Flamers, Twin-Linked Phosphor Cannon, Twin-Linked Plasma Culverin, Twin-linked Spiculus Bolt Launcher, Up to 1 additional Valdor Tank Destroyer, Up to 2 Pioneer Weapons Teams, Up to 9 Militia Wardens, Up to two additional Legion Whirlwinds, Up to two additional Malcador Heavy Tanks, Venatari Jump Harnesses, Venatarii Lance, Vengeance Launcher with Eclipse Missiles, Void Shield (1), Vortex Warhead, Wyvern
+Achea Pattern Force Weapon, Aether-Fire Pistol, Age of Darkness rulebook, page 322), Airburst Shells) Fire Point (One Per Hull Arc, 4), Allarus Terminator Armour, Aquilan Shield, Aquilon Terminator Armour, Araneae Gigantis, Belleros Energy Cannon, Co-axial Autocannon, Combi-Weapon (Any Type), Conversion Destructor, Corvae Las-Pulser, Crocodylliad, Custodes Gyrfalcon Jetbike, Cyber-Carnivora Pack, Deep Strike, Demagogue, Domitar Battle-Automata Maniple, Dread Host, Earthshaker Cannon (with Earthshaker, Electrocoil Whip, Emissaries Imperatus, Encarmine Sword or Encarmine Axe, Enhanced Arachnus Blaze Cannon, Enhanced Data Tether, Eradication Beam Cannon, Ferromantic Deflector, Force Weapon, Frost Weapon (Frost Axe, Frost Sword, or Frost Claw), Godspear Warhead, Greater Annelid, Greater Possessed Auxilia, Heavy Flamer...................................................................... Free, Heavy Mesh Armour, Hydra's Spite, Iliastus Accelerator Cannon, Incendiary Shells, Karkinos, Kataphron Breacherplate, Kataphron Demiplate, Kinetic Destroyer, Kraken Penetrator Missile, Legion Spatha Attack Bike Sergeant, Legion Veteran Sergeant, Legion Warhawk Jump Packs, Macroacteniceride, Master-Crafted, Mauler Bolt Cannon Arrays, Mauler Hound, Militia Cavalry Mount, Militia Jet Pack, Militia Jet Pack (and the Light Sub-type), Militia Lieutenant, Missile Launcher with Eclipse Missiles, Module Slot, Mortar, Of the following: Frost Axe, Frost Sword, or Frost Claw, Option 1, Option 2, Ordinatus Dispersion Shield, Pater Consularis: Armistos, Pater Consularis: Chaplain, Pater Consularis: Forge Lord, Pater Consularis: Herald, Pater Consularis: Librarian, Pater Consularis: Master of Signals, Pater Consularis: Siege Breaker, Pathfinder, Phosphex Canister Shot, Phosphor Incendiary Missile, Plasma Warhead, Power Tulwars (replaces Power Glaive, Proteus Plasma Projector, Psi-Jammer, Psyk-Out Grenades, Pytherite Spear, Quad Launcher, Quad Launcher with Frag Shells, Reinforced Superstructure, Rhinox, Sabrefang, Sarumiat Battle-Automata Maniple, Shadow Keepers, Shatter Shells, Single Caedere Weapon (or a pair of Falax Blades), Single Psychic Discipline from the Core Psychic Discipline list, Single Surgical Augment (All Terata must have the same Augment), Solar Watch, Solarite Power Lance, Solutus Chem Missile, Sonic Shrieker Surgical Augment, Spiculus Bolt Launcher, Splinter Shells, Storm Eagle Missile, Sunfury Missile, Supercharged Reactor, Tactical Nuclear Warhead, Thermal Lance, Twin-Linked, Twin-Linked Adrathic Devastator, Twin-Linked Corvae Las-Pulser, Twin-Linked Graviton Ruinator, Twin-Linked Heavy Bolters, Twin-Linked Heavy Flamers, Twin-Linked Phosphor Cannon, Twin-Linked Plasma Culverin, Twin-Linked Xenobane Cannon, Twin-linked Spiculus Bolt Launcher, Up to 1 additional Valdor Tank Destroyer, Up to 2 Pioneer Weapons Teams, Up to 9 Militia Wardens, Up to two additional Legion Whirlwinds, Up to two additional Malcador Heavy Tanks, Venatari Jump Harnesses, Venatarii Lance, Vengeance Launcher with Eclipse Missiles, Void Shield (1), Vortex Warhead, Wyvern

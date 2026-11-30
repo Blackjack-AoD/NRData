@@ -6364,59 +6364,12 @@ During a Reaction made in any Phase, a player may not choose to activate a model
                 </ns0:entryLink>
               </ns0:entryLinks>
             </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="be0f-1124-4050-adc0" name="Any model in the unit may exchange their Paragon Blade for the follow…" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ee4b-8f2f-24d2-35a8"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="59bb-bef8-dc09-8938" name="Paragon Glaive" hidden="false" collective="false" import="true" targetId="a9fc-4298-7b35-8ef4" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a438-8adf-6e9b-5870"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
           </ns0:selectionEntryGroups>
           <ns0:costs>
             <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="235"/>
           </ns0:costs>
         </ns0:selectionEntry>
       </ns0:selectionEntries>
-      <ns0:selectionEntryGroups>
-        <ns0:selectionEntryGroup id="22ce-3b4e-746a-78a9" name="As long as no other model in the unit is equipped with a Magisterium…" hidden="false" collective="false" import="true">
-          <ns0:constraints>
-            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d089-469e-9920-f04d"/>
-          </ns0:constraints>
-          <ns0:entryLinks/>
-          <ns0:selectionEntries>
-            <ns0:selectionEntry id="6289-2e1f-5821-2928" name="Magisterium Vexilla &amp; Paragon Blade" hidden="false" collective="false" import="true" type="upgrade">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="99" field="selections" scope="parent" shared="true" id="151e-0608-d0d0-3465"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="76b6-3c47-624c-b264" name="Magisterium Vexilla" hidden="false" collective="false" import="true" targetId="3ac5-b28c-104a-9de5" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f50c-a11f-45e3-637f"/>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0b8a-11f6-125b-6d33"/>
-                  </ns0:constraints>
-                </ns0:entryLink>
-                <ns0:entryLink id="a8b5-65b7-3764-1379" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="f99c-9468-c0c6-a865" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="db05-ac76-bfc3-fe37"/>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6784-36fc-3b7d-1396"/>
-                  </ns0:constraints>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-              <ns0:costs>
-                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-              </ns0:costs>
-            </ns0:selectionEntry>
-          </ns0:selectionEntries>
-        </ns0:selectionEntryGroup>
-      </ns0:selectionEntryGroups>
       <ns0:costs>
         <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </ns0:costs>
@@ -7448,18 +7401,6 @@ During a Reaction made in any Phase, a player may not choose to activate a model
                   </ns0:constraints>
                   <ns0:costs>
                     <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="40e3-a6f5-53b1-3b6c" name="Any model in the unit may select the following option:" hidden="false" collective="false" import="true">
-              <ns0:entryLinks>
-                <ns0:entryLink id="472d-4cf7-7878-ebcd" name="Solarite Power Gauntlet" hidden="false" collective="false" import="true" targetId="9786-98f2-bdab-5103" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="621b-e1b7-8832-0a09"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
                   </ns0:costs>
                 </ns0:entryLink>
               </ns0:entryLinks>

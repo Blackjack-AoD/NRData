@@ -4544,6 +4544,32 @@
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
       </costs>
+      <selectionEntryGroups>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="df8c-6237-f843-3bc2" name="Liber Panoptica (SAL): may purchase Magma Plating" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="cc95-d813-b197-1b6a" name="Magma Plating" hidden="false" collective="false" import="true" targetId="64cb-cb67-435c-5e55" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ab5d-e1bb-ee7a-8ee8"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="c805-ca3a-ff93-5e2f" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3720-9b50-f599-76ea" name="Sanctifier Squad" hidden="false" collective="false" import="true" type="unit" publicationId="7f9d-5e88-241d-e861" page="92">
       <infoLinks>
@@ -5921,6 +5947,32 @@
       <ns0:costs>
         <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
       </ns0:costs>
+      <ns0:selectionEntryGroups>
+        <ns0:selectionEntryGroup id="f46f-aec0-96cc-c47c" name="Liber Panoptica (SAL): may purchase Magma Plating" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="60e4-dfd3-dd1e-560e" name="Magma Plating" hidden="false" collective="false" import="true" targetId="64cb-cb67-435c-5e55" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e6ab-77ab-57c4-e8b0"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="c805-ca3a-ff93-5e2f" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+      </ns0:selectionEntryGroups>
     </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="a202-94f3-aca5-d3ea" name="Infernus Predator Squadron" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="201">
       <ns0:modifiers>
@@ -6147,6 +6199,32 @@
       <ns0:costs>
         <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
       </ns0:costs>
+      <ns0:selectionEntryGroups>
+        <ns0:selectionEntryGroup id="cc62-38f8-8f43-1492" name="Liber Panoptica (SAL): may purchase Magma Plating" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="a7c9-08e0-dc62-1cbe" name="Magma Plating" hidden="false" collective="false" import="true" targetId="64cb-cb67-435c-5e55" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5ea4-45e5-f6b7-81c6"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="c805-ca3a-ff93-5e2f" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+      </ns0:selectionEntryGroups>
     </ns0:selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

@@ -13674,28 +13674,6 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             </ns0:entryLink>
           </ns0:entryLinks>
         </ns0:selectionEntryGroup>
-        <ns0:selectionEntryGroup id="abdf-8bba-b0f4-4aef" name="For every five models in the unit beyond its original starting size,…" hidden="false" collective="false" import="true">
-          <ns0:constraints>
-            <ns0:constraint type="max" value="0" field="selections" scope="parent" shared="true" id="cb4d-8536-bad8-ffb5"/>
-          </ns0:constraints>
-          <ns0:modifiers>
-            <ns0:modifier type="increment" field="cb4d-8536-bad8-ffb5" value="1">
-              <ns0:repeats>
-                <ns0:repeat field="selections" scope="unit" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-              </ns0:repeats>
-            </ns0:modifier>
-          </ns0:modifiers>
-          <ns0:entryLinks>
-            <ns0:entryLink id="98c5-cd73-537f-3c7a" name="Militia Lieutenant" hidden="false" collective="false" import="true" targetId="8947-96ec-160e-f294" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="99" field="selections" scope="parent" shared="true" id="eadd-a48a-787b-b3b8"/>
-              </ns0:constraints>
-              <ns0:costs>
-                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-              </ns0:costs>
-            </ns0:entryLink>
-          </ns0:entryLinks>
-        </ns0:selectionEntryGroup>
       </ns0:selectionEntryGroups>
       <ns0:costs>
         <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="17"/>
@@ -16233,86 +16211,12 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </ns0:entryLink>
               </ns0:entryLinks>
             </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="3c77-48f8-8898-ff45" name="The unit may exchange their Flak Armour for the following option:" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3704-c22f-1b02-6662"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="2945-941f-3a4e-1964" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="49a0-0a6b-d52c-42a3"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="2d5a-f88b-e08e-9320" name="Options: Any model in the unit may exchange their Lasgun with the fol…" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6218-cb6b-cc23-2589"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="0ba0-fd35-3139-eb49" name="Hot-Shot Lasgun" hidden="false" collective="false" import="true" targetId="2f5c-5945-901e-05eb" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7c3e-0747-bcb2-972f"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="027e-2996-644b-78cd" name="The Grenadier Sergeant may exchange their Laspistol and/or Close Comb…" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="33cc-266b-3ff4-9a02"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="29a3-0d0c-88d8-ffa0" name="Hot-Shot Laspistol" hidden="false" collective="false" import="true" targetId="db91-1a1f-ff91-503a" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1cae-687d-481e-2b94"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="5feb-5ac1-6e52-d7c8" name="Options: The unit may select the following option:" hidden="false" collective="false" import="true">
-              <ns0:entryLinks>
-                <ns0:entryLink id="8125-48bc-497f-3fd3" name="Shroud Bombs" hidden="false" collective="false" import="true" targetId="5d4d-36b7-6bf5-fc92" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1191-ee32-f0c9-64a0"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
           </ns0:selectionEntryGroups>
           <ns0:costs>
             <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </ns0:costs>
         </ns0:selectionEntry>
       </ns0:selectionEntries>
-      <ns0:selectionEntryGroups>
-        <ns0:selectionEntryGroup id="ba38-76a0-fba8-2d01" name="Up to two Grenadiers in the unit may exchange a Plasma Gun for the fo…" hidden="false" collective="false" import="true">
-          <ns0:constraints>
-            <ns0:constraint type="max" value="2" field="selections" scope="parent" shared="true" id="306e-802b-0c91-a9a4"/>
-          </ns0:constraints>
-          <ns0:entryLinks>
-            <ns0:entryLink id="e58c-d404-cb29-9f6e" name="Hot-Shot Volley Gun" hidden="false" collective="false" import="true" targetId="8332-a9cc-54ac-c6a8" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="99" field="selections" scope="parent" shared="true" id="44ce-d414-5d6c-539e"/>
-              </ns0:constraints>
-              <ns0:costs>
-                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-              </ns0:costs>
-            </ns0:entryLink>
-          </ns0:entryLinks>
-        </ns0:selectionEntryGroup>
-      </ns0:selectionEntryGroups>
       <ns0:costs>
         <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="175"/>
       </ns0:costs>
@@ -18712,171 +18616,6 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
               </ns0:constraints>
             </ns0:entryLink>
           </ns0:entryLinks>
-          <ns0:selectionEntryGroups>
-            <ns0:selectionEntryGroup id="c2aa-7aec-a1c2-d4b6" name="An Arvus Transport may select one of the following options:" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d856-2981-e1b1-7432"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="3383-6780-def2-a78d" name="Hull (Front) Mounted Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="Hull (Front) Mounted Heavy Stubber"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ed60-e6a9-43c5-0a35"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="2667-2aa3-4563-5911" name="Hull (Front) Mounted Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="Hull (Front) Mounted Multi-Laser"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1a6b-2128-b7e3-bf0a"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="1588-9369-83d6-e813" name="Hull (Front) Mounted Autocannon" hidden="false" collective="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="Hull (Front) Mounted Autocannon"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="30a7-ac85-1b21-2fe6"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="c659-93f4-ca22-577e" name="Hull (Front) Mounted Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="Hull (Front) Mounted Lascannon"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1254-40ea-467e-9552"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="2b41-bfe5-37c5-af20" name="An Arvus Transport may choose to give a single Ranged Weapon it is eq…" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9c44-ffcd-8b13-149a"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="60f2-6007-649d-f518" name="Twin-Linked" hidden="false" collective="false" import="true" targetId="7583-f568-1d45-7129" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="007d-7e4b-bec4-28d6"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="8d39-8478-95e1-f971" name="Options: All models in a unit which has not selected Shotguns, Stubca…" hidden="false" collective="false" import="true">
-              <ns0:entryLinks/>
-              <ns0:selectionEntries>
-                <ns0:selectionEntry id="f964-753a-8dd9-d305" name="Militia Lance and Lascarbine" hidden="false" collective="false" import="true" type="upgrade">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="769e-8cb8-ab08-679d"/>
-                  </ns0:constraints>
-                  <ns0:entryLinks>
-                    <ns0:entryLink id="4ec0-f508-f679-c379" name="Militia Lance" hidden="false" collective="false" import="true" targetId="2304-c98f-01a8-f0c1" type="selectionEntry">
-                      <ns0:constraints>
-                        <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2690-be67-c12a-714e"/>
-                        <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4662-8355-bc63-639a"/>
-                      </ns0:constraints>
-                    </ns0:entryLink>
-                    <ns0:entryLink id="1436-e1bc-ac74-e303" name="Lascarbine" hidden="false" collective="false" import="true" targetId="d68e-ce5a-000c-c322" type="selectionEntry">
-                      <ns0:constraints>
-                        <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9883-37d3-29d4-3e2b"/>
-                        <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8a91-c434-d8f3-4279"/>
-                      </ns0:constraints>
-                    </ns0:entryLink>
-                  </ns0:entryLinks>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="6"/>
-                  </ns0:costs>
-                </ns0:selectionEntry>
-              </ns0:selectionEntries>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="c551-f668-5c95-57cb" name="Options: Any Militia Sentinel may replace its Multi-Laser with one of…" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b696-317f-ccaa-a5e7"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="ee2d-9d61-fdd8-ae08" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a69f-1c23-adac-5e6d"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="b5e3-6cab-b0ec-3fdc" name="Multiple Rocket Pod" hidden="false" collective="false" import="true" targetId="7df5-9b18-e6cd-0126" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3c21-a031-6792-ba24"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="33d3-7b6d-f7f3-f562" name="Sentinel Powerlifter" hidden="false" collective="false" import="true" targetId="b984-8aa2-83d7-0473" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7e0b-ea56-c491-ffe2"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="7664-59d8-5573-8226" name="Plasma Cannon" hidden="false" collective="false" import="true" targetId="43f5-3815-6b3a-a363" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="36a7-2e22-6c7e-bb61"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="d873-21e9-8b25-cec5" name="Any Militia Sentinel may select any of the following options:" hidden="false" collective="false" import="true">
-              <ns0:entryLinks>
-                <ns0:entryLink id="f5f2-45dd-10ea-7643" name="One Hunter-Killer Missile" hidden="false" collective="false" import="true" targetId="1bf8-72f8-c331-6900" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="One Hunter-Killer Missile"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c957-b676-5e76-f5d1"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="13e2-3e3e-661f-a6e0" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e904-490c-5851-0286"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="0588-cce4-3c0b-458d" name="Heavy Chainsword" hidden="false" collective="false" import="true" targetId="ba92-3eda-3a71-dabb" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="13ec-ecf8-abad-8be4"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-          </ns0:selectionEntryGroups>
           <ns0:costs>
             <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </ns0:costs>
@@ -21462,7 +21201,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <ns0:selectionEntry id="d7eb-412f-c919-6e74" name="Militia Artillery Tank" hidden="false" collective="false" import="true" type="model">
           <ns0:constraints>
             <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d8f2-5c8b-b416-da10"/>
-            <ns0:constraint type="max" value="5" field="selections" scope="parent" shared="true" id="bce2-80c7-0024-2008"/>
+            <ns0:constraint type="max" value="3" field="selections" scope="parent" shared="true" id="bce2-80c7-0024-2008"/>
           </ns0:constraints>
           <ns0:profiles>
             <ns0:profile id="130e-8f07-b612-b4d0" name="Militia Artillery Tank" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle" publicationId="5fa0-2616-c308-4727" page="256">
@@ -21533,42 +21272,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
                   </ns0:costs>
                 </ns0:entryLink>
-                <ns0:entryLink id="1460-20d1-10b6-3dab" name="Manticore Missile Launcher (with Four Storm Eagle Missiles)" hidden="false" collective="false" import="true" targetId="7866-89b1-2350-8394" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="Manticore Missile Launcher (with Four Storm Eagle Missiles)"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7737-687b-5c82-75d4"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
-                  </ns0:costs>
-                </ns0:entryLink>
               </ns0:entryLinks>
-              <ns0:selectionEntries>
-                <ns0:selectionEntry id="0423-95af-92f8-a5c9" name="Anvilus Autocannon Battery and Helical Targeting Array" hidden="false" collective="false" import="true" type="upgrade">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="347b-cada-f5e0-b97c"/>
-                  </ns0:constraints>
-                  <ns0:entryLinks>
-                    <ns0:entryLink id="8911-e45c-d059-77b8" name="Anvilus Autocannon Battery" hidden="false" collective="false" import="true" targetId="7093-4576-dea1-90dc" type="selectionEntry">
-                      <ns0:constraints>
-                        <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9120-18ac-683c-8a2e"/>
-                        <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f4ca-cfce-fcfa-69de"/>
-                      </ns0:constraints>
-                    </ns0:entryLink>
-                    <ns0:entryLink id="e129-df8a-6b25-5506" name="Helical Targeting Array" hidden="false" collective="false" import="true" targetId="ff29-460e-a589-a376" type="selectionEntry">
-                      <ns0:constraints>
-                        <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5df5-5192-1e29-3134"/>
-                        <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3f41-d588-e524-a270"/>
-                      </ns0:constraints>
-                    </ns0:entryLink>
-                  </ns0:entryLinks>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:selectionEntry>
-              </ns0:selectionEntries>
             </ns0:selectionEntryGroup>
             <ns0:selectionEntryGroup id="5b7a-9990-b8d9-a65f" name="Any Militia Artillery Tank may select any of the following options:" hidden="false" collective="false" import="true">
               <ns0:entryLinks>
@@ -21601,24 +21305,9 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </ns0:entryLink>
               </ns0:entryLinks>
             </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="0828-7e03-397d-c938" name="All Militia Gunners in the unit may exchange their Flak Armour for th…" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="623e-1227-8164-410f"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="2471-02b7-bafe-b1c1" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="97ec-7e30-053e-e315"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
           </ns0:selectionEntryGroups>
           <ns0:costs>
-            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="160"/>
+            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="125"/>
           </ns0:costs>
         </ns0:selectionEntry>
       </ns0:selectionEntries>
@@ -21641,24 +21330,9 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             </ns0:entryLink>
           </ns0:entryLinks>
         </ns0:selectionEntryGroup>
-        <ns0:selectionEntryGroup id="8028-2716-6255-0c5d" name="Options: All Militia Gunners in the unit may exchange their Flak Armo…" hidden="false" collective="false" import="true">
-          <ns0:constraints>
-            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c699-5aaf-e874-e536"/>
-          </ns0:constraints>
-          <ns0:entryLinks>
-            <ns0:entryLink id="9e57-f66f-f74f-665f" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="99" field="selections" scope="parent" shared="true" id="7bf1-b9bb-41aa-8e88"/>
-              </ns0:constraints>
-              <ns0:costs>
-                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-              </ns0:costs>
-            </ns0:entryLink>
-          </ns0:entryLinks>
-        </ns0:selectionEntryGroup>
       </ns0:selectionEntryGroups>
       <ns0:costs>
-        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-35"/>
+        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </ns0:costs>
     </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="688d-4dff-3715-c46a" name="Imperialis Militia Marauder Bomber" hidden="false" collective="false" import="true" type="unit" publicationId="5fa0-2616-c308-4727" page="260">

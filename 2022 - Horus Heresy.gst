@@ -11624,89 +11624,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="02ca-9b6d-f22a-751b" name="Gravis Heavy Flamer" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="37">
-      <ns0:profiles>
-        <ns0:profile id="745e-f13e-45ac-44a5" name="Gravis Heavy Flamer" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Torrent (8")</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="42fb-3a2e-e2e9-bd84" name="Quad Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="37"/>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="797b-4845-3f2d-7317" name="Legion Spatha Attack Bike Sergeant" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="37"/>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="4b42-11b9-ad57-e860" name="EM-Storm Charge" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="37">
-      <ns0:profiles>
-        <ns0:profile id="8210-b3e2-d9a3-a3e7" name="EM-Storm Charge" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">Bomb</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">3</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Bomb 2, Large Blast (5"), Haywire, Concussive, One Use</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="b204-219e-2cb0-f076" name="Phosphex Cluster Bomb" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="37">
-      <ns0:profiles>
-        <ns0:profile id="0bac-49bd-b4d7-f7ac" name="Phosphex Cluster Bombs" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">Bomb</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Bomb 3, Blast (3"), Barrage, Poisoned (3+), Crawling Fire, Lingering Death, One Use</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="7d68-4c07-af2a-f7ba" name="Battle Servitor Control" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="37">
-      <ns0:profiles>
-        <ns0:profile id="9fcd-8986-1d86-0f2a" name="Battle Servitor Control" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
-          <ns0:characteristics>
-            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A model with Battle Servitor Control gains the Sunder Special Rule.</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="34ba-a7fc-827a-f0e2" name="Hyperios Command Platform" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="37">
-      <ns0:profiles>
-        <ns0:profile id="42ca-eaa8-f025-4e4a" name="Hyperios Command Platform" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
-          <ns0:characteristics>
-            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">As long as it is on the table, a model armed with a Hyperios Command Platform grants the Split Fire Special Rule to all Hyperios Air-Defence Launchers in the same unit.</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="a5dd-7f68-45b0-af93" name="Forward Deployment" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="37">
-      <ns0:profiles>
-        <ns0:profile id="c905-3fdd-b4e9-676e" name="Forward Deployment" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
-          <ns0:characteristics>
-            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A unit with this upgrade has the Scout Special Rule. Note that the unit cannot be placed into reserve.</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="9acf-6b25-f910-beef" name="Concealed Positions" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="37">
-      <ns0:profiles>
-        <ns0:profile id="9376-ec02-e4a1-e9f3" name="Concealed Positions" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
-          <ns0:characteristics>
-            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A unit with this upgrade has the Shrouded (4+) Special Rule until it fires any of its weapons for the first time during the game.</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="4e53-d977-8a3f-d2aa" name="Drop Capsules" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="37">
-      <ns0:profiles>
-        <ns0:profile id="96e3-62ab-8c83-765f" name="Drop Capsules" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
-          <ns0:characteristics>
-            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A unit with this upgrade has the Deep Strike Special Rule.</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="318e-ac27-8253-31ad" name="Volkite Columbiad" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="42">
       <ns0:profiles>
         <ns0:profile id="5821-2283-3984-f14f" name="Volkite Columbiad - Dispersal Beam" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12591,18 +12508,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="a0ef-3b6a-4520-903e" name="Indictor Axe" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="92">
-      <ns0:profiles>
-        <ns0:profile id="09f6-cc13-ad3e-8e86" name="Indictor Axe" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+3</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Two-Handed, Rending (6+), Murderous Strike (6+)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="d28b-a701-2fa7-3aa5" name="Vigilant Standard" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="96">
       <ns0:profiles>
         <ns0:profile id="5c50-3db1-33bf-2744" name="Vigilant Standard" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -12617,6 +12522,18 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         <ns0:profile id="b08a-f5ee-8eed-58b6" name="Vratine Voidplate" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <ns0:characteristics>
             <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">Vratine Voidplate confers a 2+ Armour Save. In addition, a unit that includes any models with Vratine Voidplate make Sweeping Advance rolls at a penalty of -1.</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="a0ef-3b6a-4520-903e" name="Indictor Axe" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="97">
+      <ns0:profiles>
+        <ns0:profile id="09f6-cc13-ad3e-8e86" name="Indictor Axe" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+3</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Two-Handed, Rending (6+), Murderous Strike (6+)</ns0:characteristic>
           </ns0:characteristics>
         </ns0:profile>
       </ns0:profiles>
@@ -12944,6 +12861,18 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="02ca-9b6d-f22a-751b" name="Gravis Heavy Flamer" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="162">
+      <ns0:profiles>
+        <ns0:profile id="745e-f13e-45ac-44a5" name="Gravis Heavy Flamer" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Torrent (8")</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="1ebc-efe8-453c-7fce" name="Auto-Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="164">
       <ns0:profiles>
         <ns0:profile id="bd51-68c6-264f-4691" name="Auto-Launcher - Blind Rounds" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12993,6 +12922,15 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
             <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">1</ns0:characteristic>
             <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</ns0:characteristic>
             <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Fleshbane, Breaching (5+)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="7d68-4c07-af2a-f7ba" name="Battle Servitor Control" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="169">
+      <ns0:profiles>
+        <ns0:profile id="9fcd-8986-1d86-0f2a" name="Battle Servitor Control" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+          <ns0:characteristics>
+            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A model with Battle Servitor Control gains the Sunder Special Rule.</ns0:characteristic>
           </ns0:characteristics>
         </ns0:profile>
       </ns0:profiles>
@@ -13188,89 +13126,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="2c53-f82f-5bee-23dc" name="Godspear Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183"/>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="9945-4e9b-29bf-64aa" name="Tactical Nuclear Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183"/>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="cff7-0375-db89-a94b" name="Vortex Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183"/>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0945-04e7-d3e4-75f7" name="Gravis Heavy Lascannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
-      <ns0:profiles>
-        <ns0:profile id="1f42-0420-fc4d-2bd4" name="Gravis Heavy Lascannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Sunder</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="b237-b5ee-ee4d-7c8c" name="Exterminator Autocannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
-      <ns0:profiles>
-        <ns0:profile id="f279-4149-41d2-ab34" name="Exterminator Autocannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 6, Rending (5+), Twin-Linked</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="f0b7-2dfa-2984-a9cc" name="Co-axial Autocannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183"/>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="141c-d949-3e19-4f3d" name="Eradicator Nova Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
-      <ns0:profiles>
-        <ns0:profile id="053e-3591-a1f0-1dbe" name="Eradicator Nova Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Large Blast (5"), Agripinaan Guidance System, Ignores Cover</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="7cba-63b7-e2c6-8b7f" name="Conflagration Projector" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
-      <ns0:profiles>
-        <ns0:profile id="5037-3709-6628-910c" name="Conflagration Projector" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Torrent (18"), Breaching (6+), Concussive (1)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="885c-0d7e-efe1-f593" name="Siege Retrofit" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
-      <ns0:profiles>
-        <ns0:profile id="e7a2-78cf-bb12-e0fb" name="Siege Retrofit" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
-          <ns0:characteristics>
-            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A model equipped with a Siege Retrofit loses the Fast Unit Sub-type, increases their Front Armour Characteristic to 14, and additionally gains a Flare Shield at no additional Points cost, though may not purchase a Flare Shield from any other source.</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0958-88aa-96cb-36c1" name="Graviton Annihilator" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
-      <ns0:profiles>
-        <ns0:profile id="ebba-19b0-335d-ee35" name="Graviton Annihilator" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">*</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5"), Gravitic Implosion*, Haywire, Concussive (2)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="5aec-2f78-0bb3-2119" name="Volkite Curtall" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
-      <ns0:profiles>
-        <ns0:profile id="0332-ce3e-5c2c-5176" name="Volkite Curtall" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">45"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Heavy Beam, Deflagrate, Pinning</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="ffff-ea30-5bde-570b" name="Conversion Destructor" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183"/>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="4712-1081-baac-859e" name="Up to 9 Militia Wardens" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="203"/>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="9745-4e80-fb96-c6f7" name="Militia Cavalry Mount" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="204"/>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="8947-96ec-160e-f294" name="Militia Lieutenant" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="204"/>
@@ -13414,6 +13269,18 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="141c-d949-3e19-4f3d" name="Eradicator Nova Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="238">
+      <ns0:profiles>
+        <ns0:profile id="053e-3591-a1f0-1dbe" name="Eradicator Nova Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Large Blast (5"), Agripinaan Guidance System, Ignores Cover</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="deac-bd1a-9edb-f988" name="Auxiliary Crew Bay" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="238">
       <ns0:profiles>
         <ns0:profile id="8a4e-9226-b3c4-5fd8" name="Auxiliary Crew Bay" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -13424,18 +13291,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       </ns0:profiles>
     </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="3ca1-c0e5-39f1-da2b" name="Pathfinder" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="238"/>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="b984-8aa2-83d7-0473" name="Sentinel Powerlifter" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="240">
-      <ns0:profiles>
-        <ns0:profile id="fc6a-66c1-9c60-9443" name="Sentinel Powerlifter" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">x2</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Brutal (2), Paired Weapon</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="8b11-9129-438e-930b" name="Monstrous Appendage" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="244">
       <ns0:profiles>
         <ns0:profile id="e056-0610-4ac8-7691" name="Monstrous Appendage" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -13978,18 +13833,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="f95a-e9af-c986-46c3" name="Mel-Cerebrae Striderframe" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="27">
-      <ns0:profiles>
-        <ns0:profile id="5317-b284-7048-9f31" name="Mel-Cerebrae Striderframe" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
-          <ns0:characteristics>
-            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A model equipped with a Mel-Cerebrae Striderframe sets its Movement Characteristic to 9, gains the Fleet (2) Special Rule, and the Light Sub-type.</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="99dc-c959-665e-3389" name="Domitar Battle-Automata Maniple" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="27"/>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="abbc-6e7e-3a99-a33f" name="Sarumiat Battle-Automata Maniple" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="27"/>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="f8f3-2618-92a7-d6bc" name="Cyber-Carnivora Pack" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="27"/>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="a545-ce97-b9ab-1835" name="Voltagheist Field" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="35">
       <ns0:profiles>
         <ns0:profile id="9b29-c87c-10dc-70f2" name="Voltagheist Field" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -14169,6 +14012,18 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         <ns0:profile id="d02a-6c79-50cf-c26f" name="Preysight Cogitators" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <ns0:characteristics>
             <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A model equipped with Preysight Cogitators gains the Scout and Precision Shots (5+) Special Rules.</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="4b42-11b9-ad57-e860" name="EM-Storm Charge" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="46">
+      <ns0:profiles>
+        <ns0:profile id="8210-b3e2-d9a3-a3e7" name="EM-Storm Charge" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">Bomb</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">3</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Bomb 2, Large Blast (5"), Haywire, Concussive, One Use</ns0:characteristic>
           </ns0:characteristics>
         </ns0:profile>
       </ns0:profiles>
@@ -14434,258 +14289,52 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="54d2-ccfe-1186-4b3f" name="Siegebreaker Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="797b-4845-3f2d-7317" name="Legion Spatha Attack Bike Sergeant" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="b204-219e-2cb0-f076" name="Phosphex Cluster Bomb" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38">
       <ns0:profiles>
-        <ns0:profile id="a99c-db5e-c805-8568" name="Siegebreaker Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+        <ns0:profile id="0bac-49bd-b4d7-f7ac" name="Phosphex Cluster Bombs" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
           <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Twin-Linked, Rending (6+)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="228f-615f-0d2a-0205" name="Shieldbreaker Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="9d30-57aa-398a-d49f" name="Shieldbreaker Missile" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Shieldbreaker, One Use</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="552a-2dc7-c628-584f" name="Conflagration Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="3eda-264e-3cd9-ee7b" name="Conflagration Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">Hellstorm</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Breaching (6+)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="3cae-1fb7-cb93-7174" name="Thundercoil Harpoon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="de9e-19fd-4e18-86da" name="Thundercoil Harpoon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">12"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Brutal (3), Sniper, Prey-Snare (Majoris)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="6892-fa1f-b08e-f222" name="Sonic Pulsar" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="1943-95bf-72c7-5e01" name="Sonic Pulsar" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">30"</ns0:characteristic>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">Bomb</ns0:characteristic>
             <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Blast (3"), Sonic Pulse, Armourbane (Ranged), Pinning, Murderous Strike (6+), Ignores Cover</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="b3a5-93b1-fd0a-9d7f" name="Volcano Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="b5f4-6758-ffdd-f189" name="Volcano Lance" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">60"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">12</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Blast (3"), Ignores Cover</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="e469-da09-d395-287d" name="Armiger Breaker-Claw" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="3045-c8d8-104c-2937" name="Armiger Breaker-Claw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Sunder, Wrecker, Brutal (2)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0ea1-f71b-d1ad-a1ef" name="Armiger Siege Maul" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="d5f1-4646-8b9d-4f3f" name="Armiger Siege Maul" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Armourbane (Melee)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="cf1f-f375-8cff-e79b" name="Armiger Harvest Scythe" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="0934-ce7a-eefc-1d40" name="Armiger Harvest Scythe" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
             <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (5+), Reaping Blow (2)</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Bomb 3, Blast (3"), Barrage, Poisoned (3+), Crawling Fire, Lingering Death, One Use</ns0:characteristic>
           </ns0:characteristics>
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="c943-97c8-3975-b86e" name="Armiger Stormwrought Warblade" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="42fb-3a2e-e2e9-bd84" name="Quad Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="34ba-a7fc-827a-f0e2" name="Hyperios Command Platform" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38">
       <ns0:profiles>
-        <ns0:profile id="0ac3-c23a-dce3-1935" name="Armiger Stormwrought Warblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+        <ns0:profile id="42ca-eaa8-f025-4e4a" name="Hyperios Command Platform" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (6+), Murderous Strike (6+)</ns0:characteristic>
+            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">As long as it is on the table, a model armed with a Hyperios Command Platform grants the Split Fire Special Rule to all Hyperios Air-Defence Launchers in the same unit.</ns0:characteristic>
           </ns0:characteristics>
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="e06e-cc1c-01bc-e8c4" name="Reaper Chainblade" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="a5dd-7f68-45b0-af93" name="Forward Deployment" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38">
       <ns0:profiles>
-        <ns0:profile id="6a12-14f3-2f84-b45d" name="Reaper Chainblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+        <ns0:profile id="c905-3fdd-b4e9-676e" name="Forward Deployment" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Shred,</ns0:characteristic>
+            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A unit with this upgrade has the Scout Special Rule. Note that the unit cannot be placed into reserve.</ns0:characteristic>
           </ns0:characteristics>
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="6464-bc99-3059-30f4" name="Punisher Chaincannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="9acf-6b25-f910-beef" name="Concealed Positions" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38">
       <ns0:profiles>
-        <ns0:profile id="60d5-b25d-e1f3-5085" name="Punisher Chaincannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+        <ns0:profile id="9376-ec02-e4a1-e9f3" name="Concealed Positions" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">24"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 10, Pinning, Shell Shock (1)</ns0:characteristic>
+            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A unit with this upgrade has the Shrouded (4+) Special Rule until it fires any of its weapons for the first time during the game.</ns0:characteristic>
           </ns0:characteristics>
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="091e-fc4e-fcfd-5601" name="Hurricane Missile Pod" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="4e53-d977-8a3f-d2aa" name="Drop Capsules" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38">
       <ns0:profiles>
-        <ns0:profile id="48c1-5b86-fa3d-4a92" name="Hurricane Missile Pod - Frag" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+        <ns0:profile id="96e3-62ab-8c83-765f" name="Drop Capsules" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">6</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Blast (5"), Pinning</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-        <ns0:profile id="e761-76dd-7b12-e675" name="Hurricane Missile Pod - Krak" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-        <ns0:profile id="8ac5-0593-f079-0db4" name="Hurricane Missile Pod - Flak" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Skyfire</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="8c4c-551a-9ef4-bb12" name="Hyperion Multi-Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="0c26-8352-a42e-ea68" name="Hyperion Multi-Launcher - Frag" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">6</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Blast (5"), Pinning</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-        <ns0:profile id="d638-f113-eb8f-a564" name="Hyperion Multi-Launcher - Krak" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-        <ns0:profile id="af46-0ce1-c37d-d2eb" name="Hyperion Multi-Launcher - Flak" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Skyfire</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="4562-c5bc-59bb-426e" name="Laser Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="46d9-6ac8-88e6-1884" name="Laser Lance (Ranged)" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">18"</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Sunder</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-        <ns0:profile id="4f8f-10a7-6039-b74f" name="Laser Lance (Melee)" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Sunder, Exoshock (5+)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="47ef-7e7f-c4e0-4e47" name="Questoris Breacher Maul" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="7d4b-4243-8ea0-2156" name="Questoris Breacher Maul" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Wrecker, Breaching (5+), Murderous Strike (5+)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="915d-e9d0-24e5-324a" name="Draconis Glaive" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="cb20-ef70-1771-17ed" name="Draconis Glaive" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Reach (1), Brutal (3)</ns0:characteristic>
-          </ns0:characteristics>
-        </ns0:profile>
-      </ns0:profiles>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0a8f-13bf-9a50-2dc6" name="Dual Vulcanis Blades" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
-      <ns0:profiles>
-        <ns0:profile id="0d53-a7c0-e6c1-9897" name="Dual Vulcanis Blades" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <ns0:characteristics>
-            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
-            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
-            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
-            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Paired Weapons, Deflagrate, Breaching (5+)</ns0:characteristic>
+            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A unit with this upgrade has the Deep Strike Special Rule.</ns0:characteristic>
           </ns0:characteristics>
         </ns0:profile>
       </ns0:profiles>
@@ -14700,7 +14349,78 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       </ns0:profiles>
     </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="9180-4814-5d8c-4c16" name="Up to two additional Legion Whirlwinds" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="50"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0945-04e7-d3e4-75f7" name="Gravis Heavy Lascannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
+      <ns0:profiles>
+        <ns0:profile id="1f42-0420-fc4d-2bd4" name="Gravis Heavy Lascannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Sunder</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="b237-b5ee-ee4d-7c8c" name="Exterminator Autocannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
+      <ns0:profiles>
+        <ns0:profile id="f279-4149-41d2-ab34" name="Exterminator Autocannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 6, Rending (5+), Twin-Linked</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="f0b7-2dfa-2984-a9cc" name="Co-axial Autocannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="7cba-63b7-e2c6-8b7f" name="Conflagration Projector" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
+      <ns0:profiles>
+        <ns0:profile id="5037-3709-6628-910c" name="Conflagration Projector" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Torrent (18"), Breaching (6+), Concussive (1)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="885c-0d7e-efe1-f593" name="Siege Retrofit" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
+      <ns0:profiles>
+        <ns0:profile id="e7a2-78cf-bb12-e0fb" name="Siege Retrofit" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+          <ns0:characteristics>
+            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A model equipped with a Siege Retrofit loses the Fast Unit Sub-type, increases their Front Armour Characteristic to 14, and additionally gains a Flare Shield at no additional Points cost, though may not purchase a Flare Shield from any other source.</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="03f2-e0e7-99d5-6dc8" name="Up to 1 additional Valdor Tank Destroyer" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0958-88aa-96cb-36c1" name="Graviton Annihilator" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
+      <ns0:profiles>
+        <ns0:profile id="ebba-19b0-335d-ee35" name="Graviton Annihilator" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">*</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5"), Gravitic Implosion*, Haywire, Concussive (2)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="5aec-2f78-0bb3-2119" name="Volkite Curtall" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
+      <ns0:profiles>
+        <ns0:profile id="0332-ce3e-5c2c-5176" name="Volkite Curtall" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">45"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Heavy Beam, Deflagrate, Pinning</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="ffff-ea30-5bde-570b" name="Conversion Destructor" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184"/>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="7fd3-36d7-597b-09fb" name="Heavy Power Weapon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="214">
       <ns0:profiles>
         <ns0:profile id="b8b8-abc7-4030-1c79" name="Heavy Power Weapon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14773,7 +14493,215 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </ns0:profile>
       </ns0:profiles>
     </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="b984-8aa2-83d7-0473" name="Sentinel Powerlifter" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="241">
+      <ns0:profiles>
+        <ns0:profile id="fc6a-66c1-9c60-9443" name="Sentinel Powerlifter" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">x2</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Brutal (2), Paired Weapon</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="ef80-e92a-8286-95bf" name="Up to two additional Malcador Heavy Tanks" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="257"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="f95a-e9af-c986-46c3" name="Mel-Cerebrae Striderframe" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="28">
+      <ns0:profiles>
+        <ns0:profile id="5317-b284-7048-9f31" name="Mel-Cerebrae Striderframe" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+          <ns0:characteristics>
+            <ns0:characteristic name="Description" typeId="347e-ee4a-764f-6be3">A model equipped with a Mel-Cerebrae Striderframe sets its Movement Characteristic to 9, gains the Fleet (2) Special Rule, and the Light Sub-type.</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="99dc-c959-665e-3389" name="Domitar Battle-Automata Maniple" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="28"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="abbc-6e7e-3a99-a33f" name="Sarumiat Battle-Automata Maniple" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="28"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="f8f3-2618-92a7-d6bc" name="Cyber-Carnivora Pack" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="28"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="e469-da09-d395-287d" name="Armiger Breaker-Claw" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="3045-c8d8-104c-2937" name="Armiger Breaker-Claw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Sunder, Wrecker, Brutal (2)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0ea1-f71b-d1ad-a1ef" name="Armiger Siege Maul" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="d5f1-4646-8b9d-4f3f" name="Armiger Siege Maul" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Armourbane (Melee)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="cf1f-f375-8cff-e79b" name="Armiger Harvest Scythe" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="0934-ce7a-eefc-1d40" name="Armiger Harvest Scythe" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (5+), Reaping Blow (2)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="c943-97c8-3975-b86e" name="Armiger Stormwrought Warblade" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="0ac3-c23a-dce3-1935" name="Armiger Stormwrought Warblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (6+), Murderous Strike (6+)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="e06e-cc1c-01bc-e8c4" name="Reaper Chainblade" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="6a12-14f3-2f84-b45d" name="Reaper Chainblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Shred,</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="6464-bc99-3059-30f4" name="Punisher Chaincannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="60d5-b25d-e1f3-5085" name="Punisher Chaincannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">24"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 10, Pinning, Shell Shock (1)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="091e-fc4e-fcfd-5601" name="Hurricane Missile Pod" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="48c1-5b86-fa3d-4a92" name="Hurricane Missile Pod - Frag" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">6</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Blast (5"), Pinning</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+        <ns0:profile id="e761-76dd-7b12-e675" name="Hurricane Missile Pod - Krak" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+        <ns0:profile id="8ac5-0593-f079-0db4" name="Hurricane Missile Pod - Flak" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Skyfire</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="8c4c-551a-9ef4-bb12" name="Hyperion Multi-Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="0c26-8352-a42e-ea68" name="Hyperion Multi-Launcher - Frag" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">6</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Blast (5"), Pinning</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+        <ns0:profile id="d638-f113-eb8f-a564" name="Hyperion Multi-Launcher - Krak" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+        <ns0:profile id="af46-0ce1-c37d-d2eb" name="Hyperion Multi-Launcher - Flak" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Skyfire</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="4562-c5bc-59bb-426e" name="Laser Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="46d9-6ac8-88e6-1884" name="Laser Lance (Ranged)" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">18"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Sunder</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+        <ns0:profile id="4f8f-10a7-6039-b74f" name="Laser Lance (Melee)" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Sunder, Exoshock (5+)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="47ef-7e7f-c4e0-4e47" name="Questoris Breacher Maul" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="7d4b-4243-8ea0-2156" name="Questoris Breacher Maul" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Wrecker, Breaching (5+), Murderous Strike (5+)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="915d-e9d0-24e5-324a" name="Draconis Glaive" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="cb20-ef70-1771-17ed" name="Draconis Glaive" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Reach (1), Brutal (3)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0a8f-13bf-9a50-2dc6" name="Dual Vulcanis Blades" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
+      <ns0:profiles>
+        <ns0:profile id="0d53-a7c0-e6c1-9897" name="Dual Vulcanis Blades" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Paired Weapons, Deflagrate, Breaching (5+)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="1544-8ad7-3b0a-3080" name="Arkadia Plasma Array" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="75">
       <ns0:profiles>
         <ns0:profile id="719c-7e6f-a086-9bda" name="Arkadia Plasma Array" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14847,6 +14775,104 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       </ns0:profiles>
     </ns0:selectionEntry>
     <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="eeab-aea7-7405-d646" name="Twin-Linked Graviton Ruinator" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="78"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="6892-fa1f-b08e-f222" name="Sonic Pulsar" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
+      <ns0:profiles>
+        <ns0:profile id="1943-95bf-72c7-5e01" name="Sonic Pulsar" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">30"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Blast (3"), Sonic Pulse, Armourbane (Ranged), Pinning, Murderous Strike (6+), Ignores Cover</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="bbf0-8ea3-1e69-2e2b" name="Xenobane Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="98">
+      <ns0:profiles>
+        <ns0:profile id="6f8c-8983-baab-6638" name="Xenobane Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 4, Poisoned (3+)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="1f79-96a4-035c-d936" name="Twin-Linked Xenobane Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="98"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="f340-dfd1-1a13-0ac3" name="Gravis Xenobane Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="98">
+      <ns0:profiles>
+        <ns0:profile id="1bc4-30ee-9973-eb40" name="Gravis Xenobane Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 6, Poisoned (3+), Twin-Linked</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="12e6-2674-aeba-ed63" name="Gravis Xenobane Cannon Battery" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="98">
+      <ns0:profiles>
+        <ns0:profile id="1718-698d-edf0-e782" name="Gravis Xenobane Cannon Battery" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 8, Poisoned (3+), Twin-Linked</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="419b-9836-8eff-5d17" name="Gravis Shrapnel Cannon Battery" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="112">
+      <ns0:profiles>
+        <ns0:profile id="ba1f-a470-6809-1230" name="Gravis Shrapnel Cannon Battery" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">6</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 7, Twin-Linked, Pinning</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="66c4-196d-e361-9ecf" name="Power Tulwars (replaces Power Glaive" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="124"/>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="113f-49c3-4ab5-da22" name="Helfrost Pistol" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="132">
+      <ns0:profiles>
+        <ns0:profile id="59ef-e0e8-11fc-b4a9" name="Helfrost Pistol" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">12"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Pistol 1, Blind, Breaching (3+)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="fb3c-ff0f-74e5-6f6b" name="Medusan Zweihander" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="151">
+      <ns0:profiles>
+        <ns0:profile id="8bca-2f18-3f27-313c" name="Medusan Zweihander" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">-</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-Handed, Reach (1), Rending (6+), Murderous Strike (6+)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="2631-f59b-db27-c9e8" name="Conflagration Melta Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="196">
+      <ns0:profiles>
+        <ns0:profile id="b177-514e-396c-5b5c" name="Conflagration Melta Lance" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <ns0:characteristics>
+            <ns0:characteristic name="Range" typeId="95ba-cda7-b831-6066">24"</ns0:characteristic>
+            <ns0:characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</ns0:characteristic>
+            <ns0:characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</ns0:characteristic>
+            <ns0:characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 4, Armourbane (Melta)</ns0:characteristic>
+          </ns0:characteristics>
+        </ns0:profile>
+      </ns0:profiles>
+    </ns0:selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup id="4a48-4935-246d-0c2e" name="Legion" hidden="false" collective="false" import="true">

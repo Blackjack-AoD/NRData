@@ -4608,6 +4608,75 @@
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="9520-7769-dee9-70e6" name="Liber Panoptica (WS): exchange Power Glaive for Power Tulwar" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="0f59-23fa-4e61-b805" name="Power Tulwar" hidden="false" collective="false" import="true" targetId="390f-b5ba-b954-c87f" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="32c9-a455-9a36-86a6"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="e01e-5cdd-e512-8353" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="fc5e-eca0-ec94-50fb" name="Liber Panoptica (WS): exchange Power Glaive for Two Power Tulwars (re…" hidden="false" collective="false" import="true">
+          <ns0:entryLinks/>
+          <ns0:selectionEntries>
+            <ns0:selectionEntry id="6b51-7add-36e9-428b" name="Two Power Tulwars (replaces Power Glaive and Bolt Pistol or Combi-Bolter)" hidden="false" collective="false" import="true" type="upgrade">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1984-28ec-4b99-31de"/>
+              </ns0:constraints>
+              <ns0:entryLinks>
+                <ns0:entryLink id="6564-e7ca-345e-3fcc" name="Two Power Tulwars (replaces Power Glaive" hidden="false" collective="false" import="true" targetId="66c4-196d-e361-9ecf" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="Two Power Tulwars (replaces Power Glaive"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6a2a-3d94-c265-3dc2"/>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8022-feb1-3fe0-e9ab"/>
+                  </ns0:constraints>
+                </ns0:entryLink>
+                <ns0:entryLink id="daa3-903f-0592-1f7f" name="Bolt Pistol or Combi-Bolter)" hidden="false" collective="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="Bolt Pistol or Combi-Bolter)"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2b5d-4b00-4f96-19a4"/>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ce18-bace-870d-74fe"/>
+                  </ns0:constraints>
+                </ns0:entryLink>
+              </ns0:entryLinks>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:selectionEntry>
+          </ns0:selectionEntries>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="e01e-5cdd-e512-8353" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="8591-9af7-6146-4f8a" name="Warhawk Jump Pack" hidden="false" collective="false" import="true" targetId="a298-8584-70ed-18ce" type="selectionEntry">
@@ -6280,6 +6349,75 @@ May join units that include models with the Cavalry Unit Type despite the usual 
               </ns0:costs>
             </ns0:entryLink>
           </ns0:entryLinks>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup id="3bd9-af2b-8b97-f94e" name="Liber Panoptica (WS): exchange Power Glaive for Power Tulwar" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="bf2e-83a2-a1e2-f63f" name="Power Tulwar" hidden="false" collective="false" import="true" targetId="390f-b5ba-b954-c87f" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e2f-12e5-a128-3e0e"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="e01e-5cdd-e512-8353" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup id="3939-4791-4c7b-cc31" name="Liber Panoptica (WS): exchange Power Glaive for Two Power Tulwars (re…" hidden="false" collective="false" import="true">
+          <ns0:entryLinks/>
+          <ns0:selectionEntries>
+            <ns0:selectionEntry id="5fd3-bb6f-1ea0-311e" name="Two Power Tulwars (replaces Power Glaive and Bolt Pistol or Combi-Bolter)" hidden="false" collective="false" import="true" type="upgrade">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f3ab-40ab-eac3-75a6"/>
+              </ns0:constraints>
+              <ns0:entryLinks>
+                <ns0:entryLink id="b8b6-c26a-cc30-bb84" name="Two Power Tulwars (replaces Power Glaive" hidden="false" collective="false" import="true" targetId="66c4-196d-e361-9ecf" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="Two Power Tulwars (replaces Power Glaive"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="607f-7fd9-c628-1084"/>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="42c9-5aa0-546d-8bfb"/>
+                  </ns0:constraints>
+                </ns0:entryLink>
+                <ns0:entryLink id="4bed-eeb4-3200-0e51" name="Bolt Pistol or Combi-Bolter)" hidden="false" collective="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="Bolt Pistol or Combi-Bolter)"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e08e-3435-5aeb-423b"/>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fec9-2915-83a5-c246"/>
+                  </ns0:constraints>
+                </ns0:entryLink>
+              </ns0:entryLinks>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:selectionEntry>
+          </ns0:selectionEntries>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="e01e-5cdd-e512-8353" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
         </ns0:selectionEntryGroup>
       </ns0:selectionEntryGroups>
       <ns0:costs>

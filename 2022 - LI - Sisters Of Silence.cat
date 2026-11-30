@@ -8868,108 +8868,6 @@
               </ns0:constraints>
             </ns0:entryLink>
           </ns0:entryLinks>
-          <ns0:selectionEntryGroups>
-            <ns0:selectionEntryGroup id="fdc7-cfe1-6de1-b69c" name="A Knight Abyssal may exchange her Execution Blade and/or Bolt Pistol…" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d74a-d195-f431-149b"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="9b0d-bef9-d531-e805" name="Indictor Axe" hidden="false" collective="false" import="true" targetId="a0ef-3b6a-4520-903e" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b67d-2060-d590-2dae"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="28f3-ebfe-17f7-c8fa" name="Options: A Knight Centura may exchange her Execution Blade and/or Bol…" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e1ff-0699-7a51-d57d"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="7393-bb35-e8ee-7c0d" name="Indictor Axe" hidden="false" collective="false" import="true" targetId="a0ef-3b6a-4520-903e" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bc9a-fbde-aeee-b11d"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="606a-8bb6-97c1-c09f" name="Options: Any model in the unit may exchange their Vratine Bolter for…" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2170-9254-71ee-316d"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="fd30-18f4-a6a6-9e3a" name="Minor Combi-weapon" hidden="false" collective="false" import="true" targetId="53c0-b5d7-f001-b816" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1210-8ea5-127c-5794"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="c344-0a8a-b0c2-e04a" name="Magna Combi-weapon" hidden="false" collective="false" import="true" targetId="4d02-259d-fa50-ef3a" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2aaa-97c7-5ae4-aa9d"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="3323-9933-4b5b-465a" name="Plasma Gun" hidden="false" collective="false" import="true" targetId="f0d1-332b-c719-ede7" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5b60-daa0-c8a9-b15f"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="2e1e-7774-e5dc-d0a0" name="Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7eaa-3922-c312-9397"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="f760-9e88-b197-bac5" name="Options: Any model in the unit may exchange their Execution Blade for…" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6a95-7511-a6c4-5e93"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="38b8-305e-14b7-4776" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="31b2-fc6f-755c-6adc"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="0a54-aba1-71d7-91c4" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ddca-2909-0772-36c0"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="8ea1-3e68-9056-83e6" name="Indictor Axe" hidden="false" collective="false" import="true" targetId="a0ef-3b6a-4520-903e" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="adf4-2ca8-fc9b-8d3b"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-          </ns0:selectionEntryGroups>
           <ns0:costs>
             <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </ns0:costs>
@@ -10205,42 +10103,25 @@
                 <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9d7f-dd13-77a1-3211"/>
               </ns0:constraints>
             </ns0:entryLink>
-            <ns0:entryLink id="8121-f186-27cb-4882" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+            <ns0:entryLink id="26c5-34ca-edd9-3d1a" name="Vratine Armour" hidden="false" collective="false" import="true" targetId="91c6-82e2-3c3e-fe76" type="selectionEntry">
               <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="38f1-6a05-9f14-44d6"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d73a-b59a-58db-5a3c"/>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7f41-a79a-2aa6-23db"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="109b-1324-160b-74da"/>
               </ns0:constraints>
             </ns0:entryLink>
-            <ns0:entryLink id="97b6-b5a9-7c5d-f483" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+            <ns0:entryLink id="8dc3-1dcb-8ad9-4370" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
               <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cbef-6b5f-d450-840e"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f52f-27f2-affc-59b6"/>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="114e-c134-0654-08a4"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4d38-fdfa-865e-a1ae"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="3cb0-5045-b28d-735e" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c2b9-d869-3748-d2d2"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5792-2396-778e-f9b3"/>
               </ns0:constraints>
             </ns0:entryLink>
           </ns0:entryLinks>
-          <ns0:selectionEntryGroups>
-            <ns0:selectionEntryGroup id="1c33-506f-b662-490e" name="Exchange Vratine Armour" hidden="false" collective="false" import="true" defaultSelectionEntryId="ac70-7fe9-faf8-50b8">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="19b5-3fb0-4b97-9ead"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4b46-a04b-2f60-46da"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="ac70-7fe9-faf8-50b8" name="Vratine Armour" hidden="false" collective="false" import="true" targetId="91c6-82e2-3c3e-fe76" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="860e-0749-3a20-78a9"/>
-                  </ns0:constraints>
-                </ns0:entryLink>
-                <ns0:entryLink id="d5cd-72e1-0f00-d43e" name="Artificer Armour" hidden="false" collective="false" import="true" targetId="583e-62cb-53f1-f952" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c3f0-82d5-5eb6-e8d8"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-          </ns0:selectionEntryGroups>
           <ns0:costs>
             <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
           </ns0:costs>
@@ -10321,21 +10202,6 @@
               </ns0:constraints>
               <ns0:costs>
                 <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
-              </ns0:costs>
-            </ns0:entryLink>
-          </ns0:entryLinks>
-        </ns0:selectionEntryGroup>
-        <ns0:selectionEntryGroup id="1389-678d-b2d8-5b57" name="Options: Any model in the unit may exchange their Vratine Bolter for…" hidden="false" collective="false" import="true">
-          <ns0:constraints>
-            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a547-e5ea-5d10-3b2b"/>
-          </ns0:constraints>
-          <ns0:entryLinks>
-            <ns0:entryLink id="4709-0ee7-0a43-ba55" name="Assault Needler" hidden="false" collective="false" import="true" targetId="e017-f671-bcf1-0179" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="99" field="selections" scope="parent" shared="true" id="a669-4153-6f93-091d"/>
-              </ns0:constraints>
-              <ns0:costs>
-                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
               </ns0:costs>
             </ns0:entryLink>
           </ns0:entryLinks>
@@ -11827,29 +11693,6 @@
                   </ns0:constraints>
                   <ns0:costs>
                     <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="a3cb-1e95-29e5-41b5" name="Any model in the unit may select one of the following options:" hidden="false" collective="false" import="true">
-              <ns0:constraints>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8405-23c2-7a05-b3b9"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="bc53-83fe-62e0-a4a9" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb85-d925-168f-4cee"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="1b40-8cfa-e182-ae00" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0784-f6e2-6112-a63c"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </ns0:costs>
                 </ns0:entryLink>
               </ns0:entryLinks>

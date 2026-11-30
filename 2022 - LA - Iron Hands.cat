@@ -4070,6 +4070,30 @@
             </ns0:modifier>
           </ns0:modifiers>
         </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="fa15-58a2-ac26-b970" name="Liber Panoptica (IH): exchange Power Weapon for Medusan Zweihander" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="3c99-4798-9b55-09c4" name="Medusan Zweihander" hidden="false" collective="false" import="true" targetId="fb3c-ff0f-74e5-6f6b" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4cb7-5998-5288-0b25"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="bfc9-c99c-bf8a-3917" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="29cd-ed01-42a2-7b7e" name="Power Armour" hidden="false" collective="false" import="true" targetId="2d9d-480e-7c14-1a6f" type="selectionEntry">
@@ -5713,6 +5737,30 @@
           <ns0:entryLinks>
             <ns0:entryLink id="eaa4-e316-8547-e230" name="Rhino Transport" hidden="false" collective="false" import="true" targetId="03f1-8ed9-9867-8d18" type="selectionEntry"/>
           </ns0:entryLinks>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup id="6753-d914-3ad9-fd8a" name="Liber Panoptica (IH): exchange Power Weapon for Medusan Zweihander" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="0738-1b3d-6e67-9068" name="Medusan Zweihander" hidden="false" collective="false" import="true" targetId="fb3c-ff0f-74e5-6f6b" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="149b-11b5-6d65-4ab5"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="bfc9-c99c-bf8a-3917" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
         </ns0:selectionEntryGroup>
       </ns0:selectionEntryGroups>
       <ns0:costs>

@@ -4952,6 +4952,32 @@ A unit selected in this manner is considered a &apos;Retinue Squad? The Retinue 
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="185"/>
       </costs>
+      <selectionEntryGroups>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="618d-d894-d817-fb9c" name="Liber Panoptica (BA): exchange Warhawk Jump Pack for Angelus Pattern…" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="6e53-279b-8bc0-757c" name="Angelus Pattern Jump Pack" hidden="false" collective="false" import="true" targetId="c753-23bb-6a41-99fc" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a137-b362-be60-0201"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditionGroups>
+                <ns0:conditionGroup type="or">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="force" childId="296e-301e-3ce1-1c15" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </ns0:conditions>
+                </ns0:conditionGroup>
+              </ns0:conditionGroups>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="dda1-0fcf-0245-6c10" name="The Angel&apos;s Tears" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
