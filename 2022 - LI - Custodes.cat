@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="2f2b-1f31-c455-1701" name="LI - Custodes" revision="29" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="2f2b-1f31-c455-1701" name="LI - Custodes" revision="30" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <categoryEntries>
     <categoryEntry id="ccca-a9de-0cd9-f8be" name="Legio Custodes" hidden="false">
       <infoLinks>
@@ -251,6 +251,34 @@
         <categoryLink id="90e1-36a9-2038-4ed2" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false">
           <comment>template_id_4448-a712-4dd7-bf6d</comment>
         </categoryLink>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="1d7c-1dec-b09e-7a6c" name="Adjutorum Sodality" hidden="false" collective="false" import="true" targetId="53d8-e649-7ffc-d268" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="6fc1-6e82-cbfc-d9b3" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="0fa0-a3ad-54b2-8937" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+        <categoryLink id="599a-d2c3-bf33-0a7e" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="ad28-317d-705e-db40" name="Pyrithite Guard Sodality" hidden="false" collective="false" import="true" targetId="9d1f-77ff-d7bb-0f55" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="ad82-d3f5-d98f-76a8" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="263d-e636-fd60-fb84" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+        <categoryLink id="5eaa-7e15-fff7-c470" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="5294-68ce-eb93-7032" name="Ephoroi Venatari Proconsul" hidden="false" collective="false" import="true" targetId="a981-16fa-3b72-de95" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="6d6c-9507-fc26-bd39" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="8540-fa98-54d9-0e9c" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="9649-75c0-354e-2d43" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="1b00-9c01-2434-9308" name="Hykanatoi Proconsul-Delegate" hidden="false" collective="false" import="true" targetId="fda9-4383-7efa-0dec" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="cd21-620b-04f5-e1fa" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="06a0-e955-277e-a4c0" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="cf21-4573-29e9-6d88" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
@@ -4343,6 +4371,490 @@ During a Reaction made in any Phase, a player may not choose to activate a model
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
+    <selectionEntry id="53d8-e649-7ffc-d268" name="Adjutorum Sodality" hidden="false" collective="false" import="true" type="unit">
+      <constraints>
+        <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="879a-0c92-db15-8384" type="max"/>
+      </constraints>
+      <infoLinks>
+        <infoLink id="9791-6377-cab3-6ccd" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+        <infoLink id="4e59-9fc7-050b-2ef7" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule"/>
+        <infoLink id="98e1-d911-19b4-5a23" name="Lightning Blows (X)" hidden="false" targetId="f7d6-7c7a-38c3-8931" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="a518-4111-4539-757f" name="Vestarios" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="60ab-ea31-2266-b6dc" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5795-d656-7214-02ee" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="1269-baba-3166-ec04" name="Vestarios" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <rules>
+            <rule id="0fb9-0d5f-1404-b1d1" name="Promulgation (Vestarios only)" hidden="false">
+              <description>At the start of the controlling player's turn, a unit containing this model and a Magisterium Vexilla, or one friendly unit within 6&quot; that contains a Magisterium Vexilla, automatically regroups if Falling Back and ceases to be Pinned.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="f592-f32d-9229-a91c" name="Guardian Spear" hidden="false" collective="false" import="true" targetId="2bb9-0525-4865-407c" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ed7c-389b-4f80-014c" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e199-e571-1692-2251" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="643e-4064-68bc-1d5b" name="Misericord" hidden="false" collective="false" import="true" targetId="73cb-1501-d39e-4f24" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="70c5-863f-76eb-6a3f" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="26f4-082b-a0a0-a129" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <categoryLinks>
+            <categoryLink id="c3e0-fc9c-ac1f-817a" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="3f33-5b31-9053-ae61" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="ddbf-a84e-a3f0-3648" name="Signifer" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="158f-8132-e9a3-f83d" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="15eb-0582-7301-0919" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="4431-ae0c-80d4-0833" name="Signfier" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry id="a825-5911-1bc8-aaea" name="Imperatoris vexilla" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="78e2-3af7-3063-b08e" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e836-a323-91c0-5959" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="5141-c900-e68f-f98c" name="Imperatoris vexilla" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+                  <characteristics>
+                    <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Once per battle, at the end of the controlling player's turn, a unit containing a model with an imperatoris vexilla that is within 3&quot; of an objective counts as controlling that objective until the end of the following turn, regardless of other Scoring units within range.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <entryLinks>
+            <entryLink id="afbb-6b42-c748-5cb7" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c79c-fe8b-5b87-dc41" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9d85-1086-87f8-943d" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="faaf-3509-0b53-d988" name="Misericord" hidden="false" collective="false" import="true" targetId="73cb-1501-d39e-4f24" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="872b-d934-e3c1-5580" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4141-943a-fc80-1c42" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <categoryLinks>
+            <categoryLink id="cb68-7820-af6e-f91b" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="3c96-fc41-fbf2-145c" name="Blade Champion" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="acf2-b470-fc02-8f86" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dc2b-f590-4ee3-be48" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="c751-0a0b-bc28-3df0" name="Blade Champion" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <entryLinks>
+            <entryLink id="684f-a6f6-0192-3eb3" name="Misericord" hidden="false" collective="false" import="true" targetId="73cb-1501-d39e-4f24" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9f4d-6ea6-10b8-8e1f" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4b33-0c89-d2d2-e800" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="4c10-0efb-7330-f038" name="Vaultsword" hidden="false" collective="false" import="true" targetId="547a-bd10-5127-4e52" type="selectionEntry">
+            </entryLink>
+          </entryLinks>
+          <categoryLinks>
+            <categoryLink id="41de-e41c-9725-467e" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="b28f-08fb-6878-3274" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="93f1-0c55-477c-05c3" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="225"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="9d1f-77ff-d7bb-0f55" name="Pyrithite Guard Sodality" hidden="false" collective="false" import="true" type="unit">
+      <selectionEntries>
+        <selectionEntry id="8978-b83b-ca79-ca31" name="Pyrithite Guard" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4cd3-a01e-6000-e138" type="min"/>
+            <constraint field="selections" scope="parent" value="12" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b803-cced-b622-c764" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="e3c1-af0f-85e9-79c2" name="Pyrithite Guard" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+ / 6++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="2568-266f-c807-dbfe" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Bulky (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="e4a9-a462-e09c-3207" name="Lightning Blows (X)" hidden="false" targetId="f7d6-7c7a-38c3-8931" type="rule"/>
+            <infoLink id="cc1a-460c-bacc-d9e6" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Eternal Warrior (2)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="65ec-6270-dfae-5f65" name="One Model may have its pyrithite spear exchanged for:" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0dc7-b1e2-6f81-0655" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2599-c46c-c47a-2b27" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="19fb-e05a-eac9-246a" name="Pyrithite Spear" hidden="false" collective="false" import="true" targetId="4620-e360-7dd2-f908" type="selectionEntry">
+                </entryLink>
+                <entryLink id="9124-7445-0181-a011" name="Magisterium Vexilla" hidden="false" collective="false" import="true" targetId="3ac5-b28c-104a-9de5" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fb7f-775e-751a-48e7" type="min"/>
+                    <constraint field="selections" scope="9d1f-77ff-d7bb-0f55" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b76a-727a-e7d6-eeff" type="max"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="9c6c-3d47-27e6-e913" name="Misericord" hidden="false" collective="false" import="true" targetId="73cb-1501-d39e-4f24" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f91d-b26a-e675-457c" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3edf-f14d-e3d0-9d46" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <categoryLinks>
+            <categoryLink id="7ee3-3dfc-1153-6208" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="60"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="b81d-14ce-b925-6e24" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="a981-16fa-3b72-de95" name="Ephoroi Venatari Proconsul" hidden="false" collective="false" import="true" type="unit">
+      <rules>
+        <rule id="af6a-a1a9-c6c6-db43" name="Ephoroi Excelsis" hidden="false">
+          <description>If this model has joined a Custodian Venatari Squad that is in Reserves, the controlling player may choose for that unit to arrive automatically instead of rolling.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="a3a6-9f5b-62bb-83b1" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="2d44-c3f6-e2a9-6941" name="Deep Strike" hidden="false" targetId="f1e1-986f-c783-ca9e" type="rule"/>
+        <infoLink id="5b94-6bff-8b05-8306" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Eternal Warrior (2)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="98de-30a3-6b22-be13" name="Firestorm" hidden="false" targetId="35fd-d8e9-301b-90f9" type="rule"/>
+        <infoLink id="fa98-6de1-784d-2bb0" name="Outflank" hidden="false" targetId="bfbf-e75c-49a2-0285" type="rule"/>
+        <infoLink id="66c4-aeb8-1fee-7e65" name="Firing Protocols (X)" hidden="false" targetId="32a3-f599-5c92-2945" type="rule"/>
+        <infoLink id="2323-0d83-34d2-333d" name="Sniper" hidden="false" targetId="9cd8-e726-5dbe-b106" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="f893-93e4-add4-6579" name="Ephoroi Venatari Proconsul" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ec57-a00a-fa42-d6c1" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b7f8-e54b-ec29-dbf0" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="adc0-38a8-beb8-b4ef" name="Ephoroi Venatari Proconsul" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Antigrav, Light)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">14&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">7</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">3+ / 4++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="7df4-7320-c18e-2823" name="Weapons" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f824-487a-7aab-1667" type="max"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="bccd-c9f9-77f7-71d1" name="Two Kinetic destroyers" hidden="false" collective="false" import="true" type="upgrade">
+                  <entryLinks>
+                    <entryLink id="2fa4-1a43-0662-2c3b" name="Kinetic destroyer" hidden="false" collective="false" import="true" targetId="0385-9b61-1f90-f0a0" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7171-d690-dcdd-3a3c" type="min"/>
+                        <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bd6b-0d4d-f1e6-1b84" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="4e04-c93a-c2d4-264d" name="One Kinetic destroyer and one Vaultsword" hidden="false" collective="false" import="true" type="upgrade">
+                  <entryLinks>
+                    <entryLink id="74bc-7f56-6e39-3e89" name="Kinetic destroyer" hidden="false" collective="false" import="true" targetId="0385-9b61-1f90-f0a0" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9b64-d683-a6e7-c464" type="min"/>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7694-48ce-6f10-c848" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="a5c5-dc10-a86e-cfb6" name="Vaultsword" hidden="false" collective="false" import="true" targetId="547a-bd10-5127-4e52" type="selectionEntry">
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="a764-8b02-08ea-7829" name="Misericord" hidden="false" collective="false" import="true" targetId="73cb-1501-d39e-4f24" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="060b-73d6-62a6-207b" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ef14-166c-20df-b7e4" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="843d-a0d7-c80f-6abe" name="Neutronium cascade mine" hidden="false" collective="false" import="true" targetId="c004-ac32-8304-fbcf" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5abe-de85-9efd-9931" type="max"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <categoryLinks>
+            <categoryLink id="9ec3-4aef-1d3b-1c1a" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="6b33-84b6-d599-5462" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+            <categoryLink id="16ad-882c-439c-9f7f" name="Hover Sub-type" hidden="false" targetId="3a7a-8bb7-b0d3-e2e7" primary="false"/>
+            <categoryLink id="c7c9-599e-d920-c6cf" name="Light Sub-type" hidden="false" targetId="bff2-ae16-74a8-8712" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="d6ee-11b7-512a-ddc1" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="160"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="fda9-4383-7efa-0dec" name="Hykanatoi Proconsul-Delegate" hidden="false" collective="false" import="true" type="unit">
+      <rules>
+        <rule id="ab53-afdf-c738-0b52" name="Hykanatoi Excelsis" hidden="false">
+          <description>While this model has joined a Custodian Guard or Sentinel Guard Squad, the range of any Magisterium Vexilla in that unit is increased by 2&quot;.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="e695-4642-2f47-a810" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (2)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="0bad-6c25-36cd-2bfe" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Eternal Warrior (2)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="a94f-ba92-ce01-dc6e" name="Lightning Blows (X)" hidden="false" targetId="f7d6-7c7a-38c3-8931" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="ecf9-76e2-159e-4787" name="Hykanatoi Proconsul-Delegate" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a06a-2b3c-745c-c8c4" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8b3f-5351-4dfe-fc40" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="fcff-38f9-3368-df19" name="Hykanatoi Proconsul-Delegate" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+ / 6++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="9d50-ea96-8276-ae1d" name="Options" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c544-cd6f-1e4c-b830" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="67e4-80fa-f1ce-c518" type="max"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="53d2-54c4-74da-443e" name="One sentinel warblade" hidden="false" collective="false" import="true" type="upgrade">
+                  <entryLinks>
+                    <entryLink id="d05a-f875-0154-faac" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d60f-4e1c-3a31-441c" type="min"/>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8506-2fcc-a797-d75f" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="5773-54aa-0299-583f" name="One sentinel warblade and one praesidium shield" hidden="false" collective="false" import="true" type="upgrade">
+                  <entryLinks>
+                    <entryLink id="a68c-437e-cf83-928b" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8d91-948b-0faa-0a05" type="min"/>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d912-50e8-b5d1-5eba" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="e23d-cc1f-62b3-4448" name="Praesidium Shield" hidden="false" collective="false" import="true" targetId="6f59-3dda-0590-37c7" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e93c-fbaf-f41d-1ec4" type="min"/>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8fff-a164-3beb-5b89" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="2631-ed42-97e9-3a9d" name="One guardian spear" hidden="false" collective="false" import="true" type="upgrade">
+                  <entryLinks>
+                    <entryLink id="0300-149c-a091-5f8c" name="Guardian Spear" hidden="false" collective="false" import="true" targetId="2bb9-0525-4865-407c" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4d5e-5b07-054f-5ccc" type="min"/>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6f76-3f09-d9c2-2a69" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="60db-d1f2-d066-9b1e" name="Misericord" hidden="false" collective="false" import="true" targetId="73cb-1501-d39e-4f24" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="eb60-ba74-e4a6-3711" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8a0c-4753-cb4a-fdd9" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <categoryLinks>
+            <categoryLink id="732c-400e-734d-124d" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="d638-3349-82e9-8c41" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="b4e0-9f59-a58c-0de3" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="80"/>
+      </costs>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup id="fe3c-f221-2044-bc2b" name="Dedicated Transport (Custodes)" hidden="false" collective="false" import="true">
@@ -4383,6 +4895,9 @@ A ‘Nemesis’ unit is defined as any enemy unit that fulfils at least one of t
     <rule id="f7d6-7c7a-38c3-8931" name="Lightning Blows (X)" hidden="false">
       <description>After normal To Hit rolls for a weapon with this special rule have been made, count the number of Hits inflicted on a roll of equal to or more than the value listed in brackets as part of this rule. Immediately resolve a number of additional To Hit rolls on the same unit using the attacking models’ WS equal to the number of Hits counted earlier – any Hits scored roll To Wound as normal using the profile of the weapon with this special rule or a weapon chosen from those available to the model with this special rule if the rule is not applied to a specific weapon. These additional attacks do not themselves benefit from the
 Lightning Blows (X) special rule, but do benefit from any other special rules possessed by the attacking model, such as Preferred Enemy (X) or Precision Strikes (X)</description>
+    </rule>
+    <rule id="35fd-d8e9-301b-90f9" name="Firestorm" hidden="false">
+      <description>Models with this special rule may fire Overwatch at their full Ballistic Skill. A unit with this special rule that fires Overwatch may choose not to complete its Charge after firing.</description>
     </rule>
   </sharedRules>
   <sharedProfiles>
