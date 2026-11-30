@@ -3115,6 +3115,100 @@
         <categoryLink targetId="7aee-565f-b0ae-294e" id="aaae-a912-bc1f-06f8" primary="true" name="Elites:"/>
       </categoryLinks>
     </entryLink>
+    <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="fcf6-a3d7-2264-0cb5" name="Barabas Dantioch" hidden="false" collective="false" import="true" targetId="5e0f-7228-4474-5709" type="selectionEntry">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="ebff-09cd-d96b-741f" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <ns0:categoryLink id="145e-2274-2c06-667e" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+      </ns0:categoryLinks>
+    </ns0:entryLink>
+    <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="a281-284d-f36e-44a8" name="Volk-Sa'ra'ram" hidden="false" collective="false" import="true" targetId="a8c9-649d-0a15-3127" type="selectionEntry">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="da70-4427-b560-242c" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <ns0:categoryLink id="407a-1f3e-d8bc-08f3" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+      </ns0:categoryLinks>
+    </ns0:entryLink>
+    <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0360-c2a0-f997-0a72" name="Barban Falk" hidden="false" collective="false" import="true" targetId="4597-a7f6-1df0-6699" type="selectionEntry">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="c82a-4394-e0f4-c2a0" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <ns0:categoryLink id="23d8-6fa9-8caa-7263" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+      </ns0:categoryLinks>
+    </ns0:entryLink>
+    <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="c27c-ca92-9b7b-d5f0" name="Warsmith Berossus" hidden="false" collective="false" import="true" targetId="a1a5-2c6f-81a0-e58a" type="selectionEntry">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="ee70-f347-132a-fb5b" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <ns0:categoryLink id="4cb9-6c4e-5816-08ae" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+      </ns0:categoryLinks>
+    </ns0:entryLink>
+    <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="172a-d96a-862a-894d" name="Berossus, Interred" hidden="false" collective="false" import="true" targetId="4893-6c71-f7a6-eeed" type="selectionEntry">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="c58d-0ec8-eb55-284d" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <ns0:categoryLink id="d114-74a0-e8f4-9f88" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+      </ns0:categoryLinks>
+    </ns0:entryLink>
+    <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0bf0-22bd-ea44-fea7" name="Warsmith Toramino" hidden="false" collective="false" import="true" targetId="9559-681b-9ebf-2665" type="selectionEntry">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="100e-19da-0239-11b1" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <ns0:categoryLink id="7b09-3f8b-6d11-76e8" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+      </ns0:categoryLinks>
+    </ns0:entryLink>
+    <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="621c-2ed6-123d-c1d8" name="Dominator Tartaros Cohort" hidden="false" collective="false" import="true" targetId="c210-9c27-8c04-8c28" type="selectionEntry">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:constraints>
+        <ns0:constraint type="max" value="1" field="selections" scope="force" shared="true" id="4a26-082f-e4eb-8d46" includeChildSelections="false" includeChildForces="false"/>
+      </ns0:constraints>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="d771-2ccb-007d-a340" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <ns0:categoryLink id="2059-8294-71fd-8c4c" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+      </ns0:categoryLinks>
+    </ns0:entryLink>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry id="f944-6641-a714-2fe8" name="Perturabo" hidden="false" collective="false" import="true" type="unit">
@@ -3582,6 +3676,24 @@
                 <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c1ca-0b00-d8ef-d2aa" type="min"/>
               </constraints>
             </entryLink>
+            <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="c8ba-0e92-3a97-e456" name="Legion Rhino Advancer" hidden="false" collective="false" import="true" targetId="0fef-aee7-5d64-06f1" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" value="true" field="hidden">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </ns0:conditions>
+                </ns0:modifier>
+              </ns0:modifiers>
+            </ns0:entryLink>
+            <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="d199-5987-9f65-3d11" name="Rhino Castellan" hidden="false" collective="false" import="true" targetId="fdcb-489c-0287-6654" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" value="true" field="hidden">
+                  <ns0:conditions>
+                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </ns0:conditions>
+                </ns0:modifier>
+              </ns0:modifiers>
+            </ns0:entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup id="ea47-6430-f4f4-c9f7" name="2) Bolt Pistol Option:" hidden="false" collective="false" import="true" defaultSelectionEntryId="33c7-3205-dfbf-5e36">
@@ -4998,6 +5110,926 @@
         </modifier>
       </modifiers>
     </selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="5e0f-7228-4474-5709" name="Barabas Dantioch" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="113">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:infoLinks>
+        <ns0:infoLink id="510b-0fc7-ab51-c266" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
+        <ns0:infoLink id="e122-19ed-5a04-7f65" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
+        <ns0:infoLink id="9706-bb09-23db-848d" name="Master of Automata" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
+        <ns0:infoLink id="0e3b-dea5-af1c-1e19" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <ns0:infoLink id="f7d5-8d1e-add8-206c" name="Hatred (Traitors)" hidden="false" targetId="dc0b-fe69-6b71-e0a4" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Hatred (Traitors)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+        <ns0:infoLink id="da52-639c-f056-7c32" name="Battlesmith (3+)" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Battlesmith (3+)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+        <ns0:infoLink id="9186-fa27-d0a7-9fd0" name="Feel No Pain (5+)" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Feel No Pain (5+)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+        <ns0:infoLink id="6dfc-aa45-7c7c-c5f9" name="Lord of the Schadenhold" hidden="false" targetId="a73d-5c7c-7418-7948" type="rule"/>
+        <ns0:infoLink id="c0d0-49f0-0b07-7073" name="Tetrach's Chosen" hidden="false" targetId="d7f1-301c-6c0b-64fd" type="rule"/>
+      </ns0:infoLinks>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="e0b9-5b95-749b-472d" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+        <ns0:categoryLink id="76f2-b71e-a597-d5a4" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+        <ns0:categoryLink id="53e7-3b71-a2e3-f9ad" name="Unique Sub-type" hidden="false" targetId="aa94-5c65-d1f1-46a4" primary="false"/>
+        <ns0:categoryLink id="f3b1-8c00-e86a-61f9" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
+      </ns0:categoryLinks>
+      <ns0:selectionEntries>
+        <ns0:selectionEntry id="7e2c-faa5-261a-4f34" name="Barabas Dantioch" hidden="false" collective="false" import="true" type="model">
+          <ns0:constraints>
+            <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c95b-e36c-44b1-82a9"/>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="92fe-8f25-5ee0-0236"/>
+          </ns0:constraints>
+          <ns0:profiles>
+            <ns0:profile id="a50d-9372-9637-6273" name="Barabas Dantioch" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="113">
+              <ns0:characteristics>
+                <ns0:characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique)</ns0:characteristic>
+                <ns0:characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</ns0:characteristic>
+                <ns0:characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</ns0:characteristic>
+                <ns0:characteristic name="BS" typeId="74ae-c840-0036-d244">5</ns0:characteristic>
+                <ns0:characteristic name="S" typeId="e478-41d4-a092-48a8">4</ns0:characteristic>
+                <ns0:characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</ns0:characteristic>
+                <ns0:characteristic name="W" typeId="57ee-1126-32a9-5672">3</ns0:characteristic>
+                <ns0:characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</ns0:characteristic>
+                <ns0:characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</ns0:characteristic>
+                <ns0:characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</ns0:characteristic>
+                <ns0:characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</ns0:characteristic>
+              </ns0:characteristics>
+            </ns0:profile>
+          </ns0:profiles>
+          <ns0:entryLinks>
+            <ns0:entryLink id="b334-8953-8044-9509" name="Plasma Pistol" hidden="false" collective="false" import="true" targetId="717f-cf0a-1593-4bd8" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="04f8-a8a0-d203-e143"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="27fa-e93b-a35f-2448"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="5fb7-d1e9-1f36-9c4e" name="Master-Crafted Thunder Hammer" hidden="false" collective="false" import="true" targetId="e6cc-bfce-a4d9-301c" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Master-Crafted Thunder Hammer"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fcbc-eec4-7a4f-6d8c"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="35fc-1f2d-5f3f-64c9"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="5872-ea7e-755b-4598" name="Artificer Armour" hidden="false" collective="false" import="true" targetId="583e-62cb-53f1-f952" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3c7f-e9d9-b3ed-079b"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="544a-132b-6cec-240a"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="d00d-f858-f8d4-bb3f" name="Iron Halo" hidden="false" collective="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a5f9-8a06-fd59-9113"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f85-7db8-d3ae-bc1c"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="904a-fb31-e5ae-3b35" name="The Death Mask" hidden="false" collective="false" import="true" targetId="9c7c-b741-39c4-3046" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="33bd-e302-017e-0468"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4f5a-1b2f-f6c4-0c8d"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="f8a2-5449-dc8b-23b4" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3f36-b221-9356-dc39"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fb2b-33e0-8410-25b0"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="1ae4-423d-c3e7-f465" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ce5e-4582-4b79-5500"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b357-9955-93a5-91da"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:costs>
+            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </ns0:costs>
+        </ns0:selectionEntry>
+      </ns0:selectionEntries>
+      <ns0:costs>
+        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="175"/>
+      </ns0:costs>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="a8c9-649d-0a15-3127" name="Volk-Sa'ra'ram" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="114">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:infoLinks>
+        <ns0:infoLink id="93ae-a99f-a4d0-fca4" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
+        <ns0:infoLink id="dd6a-58b8-cc49-6f04" name="Fearless" hidden="false" targetId="b48c-d7e1-2a83-2f5b" type="rule"/>
+        <ns0:infoLink id="3e6c-1d9b-cd29-f0f9" name="Bulky (5)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Bulky (5)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+      </ns0:infoLinks>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="5916-46f5-1ae5-38f8" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+        <ns0:categoryLink id="da8c-d2c7-2540-a078" name="Heavy Sub-type" hidden="false" targetId="9231-183c-b97b-63f9" primary="false"/>
+        <ns0:categoryLink id="ddf1-6634-684d-77c6" name="Corrupted Sub-type" hidden="false" targetId="9055-7410-8ffd-b8e7" primary="false"/>
+        <ns0:categoryLink id="ac99-5069-0c92-b22e" name="Monstrous Sub-type" hidden="false" targetId="7d95-f9d1-440a-67bd" primary="false"/>
+        <ns0:categoryLink id="b44c-011d-204a-d7d7" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+        <ns0:categoryLink id="6372-5133-9014-b7ae" name="Unique Sub-type" hidden="false" targetId="aa94-5c65-d1f1-46a4" primary="false"/>
+      </ns0:categoryLinks>
+      <ns0:selectionEntries>
+        <ns0:selectionEntry id="5acf-f17d-bc49-237b" name="Volk-Sa'ra'ram" hidden="false" collective="false" import="true" type="model">
+          <ns0:constraints>
+            <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="138f-eacd-bfcd-e4fc"/>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="192d-afe7-d95c-4af2"/>
+          </ns0:constraints>
+          <ns0:profiles>
+            <ns0:profile id="2f4f-7727-6d3a-ef8b" name="Volk-Sa'ra'ram" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="114">
+              <ns0:characteristics>
+                <ns0:characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy, Corrupted, Monstrous, Character, Unique)</ns0:characteristic>
+                <ns0:characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</ns0:characteristic>
+                <ns0:characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</ns0:characteristic>
+                <ns0:characteristic name="BS" typeId="74ae-c840-0036-d244">6</ns0:characteristic>
+                <ns0:characteristic name="S" typeId="e478-41d4-a092-48a8">5</ns0:characteristic>
+                <ns0:characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">6</ns0:characteristic>
+                <ns0:characteristic name="W" typeId="57ee-1126-32a9-5672">5</ns0:characteristic>
+                <ns0:characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</ns0:characteristic>
+                <ns0:characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</ns0:characteristic>
+                <ns0:characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</ns0:characteristic>
+                <ns0:characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</ns0:characteristic>
+              </ns0:characteristics>
+            </ns0:profile>
+          </ns0:profiles>
+          <ns0:entryLinks>
+            <ns0:entryLink id="a611-37a9-1192-767b" name="Fleshmetal Plating" hidden="false" collective="false" import="true" targetId="495d-f1ac-b26e-655f" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5ec0-6a8a-ff71-ad88"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9415-44ab-c396-a127"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="6ace-6dda-8009-be6b" name="Morphogenic Weaponry" hidden="false" collective="false" import="true" targetId="4b82-bd56-ceef-2009" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6854-7ef1-661a-b6b1"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4511-6f25-b99b-9860"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:costs>
+            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </ns0:costs>
+        </ns0:selectionEntry>
+      </ns0:selectionEntries>
+      <ns0:costs>
+        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="300"/>
+      </ns0:costs>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="4597-a7f6-1df0-6699" name="Barban Falk" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="115">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:infoLinks>
+        <ns0:infoLink id="562f-d490-ad8c-9153" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
+        <ns0:infoLink id="7610-5850-077a-2bcc" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+        <ns0:infoLink id="abe6-17df-44e1-1aa6" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <ns0:infoLink id="c8d7-9a1a-d6ad-ada6" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
+        <ns0:infoLink id="e949-74a7-84cb-edc2" name="Inexorable" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
+        <ns0:infoLink id="cbf0-831d-f7c5-7d1a" name="Master of Automata" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
+        <ns0:infoLink id="4ca4-df40-f81f-5140" name="Battlesmith (3+)" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Battlesmith (3+)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+        <ns0:infoLink id="2c4a-5bbb-c798-c45d" name="Bulky (2)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Bulky (2)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+      </ns0:infoLinks>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="5c72-997c-14ea-7349" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+        <ns0:categoryLink id="1ab7-a96d-4bb1-7788" name="Heavy Sub-type" hidden="false" targetId="9231-183c-b97b-63f9" primary="false"/>
+        <ns0:categoryLink id="639b-658f-59a6-9216" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+        <ns0:categoryLink id="8519-e98c-e0bd-0d4b" name="Unique Sub-type" hidden="false" targetId="aa94-5c65-d1f1-46a4" primary="false"/>
+        <ns0:categoryLink id="b602-3c5f-566a-1d69" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
+      </ns0:categoryLinks>
+      <ns0:selectionEntries>
+        <ns0:selectionEntry id="8621-1092-7725-6625" name="Barban Falk" hidden="false" collective="false" import="true" type="model">
+          <ns0:constraints>
+            <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0da7-04fe-2aa8-6fe9"/>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6cef-70d0-cfba-7c82"/>
+          </ns0:constraints>
+          <ns0:profiles>
+            <ns0:profile id="1171-0fb2-49e4-74f8" name="Barban Falk" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="115">
+              <ns0:characteristics>
+                <ns0:characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy, Character, Unique)</ns0:characteristic>
+                <ns0:characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</ns0:characteristic>
+                <ns0:characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</ns0:characteristic>
+                <ns0:characteristic name="BS" typeId="74ae-c840-0036-d244">5</ns0:characteristic>
+                <ns0:characteristic name="S" typeId="e478-41d4-a092-48a8">5</ns0:characteristic>
+                <ns0:characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</ns0:characteristic>
+                <ns0:characteristic name="W" typeId="57ee-1126-32a9-5672">4</ns0:characteristic>
+                <ns0:characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</ns0:characteristic>
+                <ns0:characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</ns0:characteristic>
+                <ns0:characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</ns0:characteristic>
+                <ns0:characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</ns0:characteristic>
+              </ns0:characteristics>
+            </ns0:profile>
+          </ns0:profiles>
+          <ns0:entryLinks>
+            <ns0:entryLink id="f29a-ec82-17d5-d78c" name="Combi-Bolter" hidden="false" collective="false" import="true" targetId="a498-c66f-9eb7-ca9a" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="71d3-1964-3f24-e075"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c81e-b642-e6a5-5a8c"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="d013-5ef7-f9b8-65fd" name="The Warsmith's Fist" hidden="false" collective="false" import="true" targetId="2a12-225d-b539-023c" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2a01-9391-474a-8ef9"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="89f6-81f0-7fee-fd03"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="91b1-b735-6f68-bb61" name="Legion Cataphractii Terminator Armour" hidden="false" collective="false" import="true" targetId="7c9b-b9ab-9a40-8eb5" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Legion Cataphractii Terminator Armour"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f934-1405-a479-0380"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5833-1c90-72bb-34db"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="7d44-fdc5-65d2-85e9" name="Servo-Arm" hidden="false" collective="false" import="true" targetId="4168-fc85-8912-7188" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="acbd-210d-f0d2-68c5"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9a67-f271-bf86-357e"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="0bdc-b4b8-17e5-3bf7" name="Cortex Controller" hidden="false" collective="false" import="true" targetId="2fda-455f-d34d-97e0" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1d0d-ba55-3bf0-3e56"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="caaf-48fe-5732-1d3b"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:costs>
+            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </ns0:costs>
+        </ns0:selectionEntry>
+      </ns0:selectionEntries>
+      <ns0:costs>
+        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="180"/>
+      </ns0:costs>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="a1a5-2c6f-81a0-e58a" name="Warsmith Berossus" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="116">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:infoLinks>
+        <ns0:infoLink id="adcd-78f1-0bd0-52ea" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
+        <ns0:infoLink id="4299-2297-83ac-441a" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
+        <ns0:infoLink id="d178-d3c2-8f54-72a5" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <ns0:infoLink id="ad04-d5b7-2456-5a8a" name="Master of Automata" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
+        <ns0:infoLink id="73ec-38e6-49a4-645b" name="Battlesmith (3+)" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Battlesmith (3+)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+      </ns0:infoLinks>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="91a8-e9a6-7efc-bca8" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+        <ns0:categoryLink id="8d3b-86c4-ab10-9d5c" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+        <ns0:categoryLink id="f020-81ee-c848-793d" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
+      </ns0:categoryLinks>
+      <ns0:selectionEntries>
+        <ns0:selectionEntry id="39cb-67a9-de09-d27a" name="Warsmith Berossus" hidden="false" collective="false" import="true" type="model">
+          <ns0:constraints>
+            <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fdcd-efa7-3ede-b072"/>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b8ff-5287-f4fd-f4f0"/>
+          </ns0:constraints>
+          <ns0:profiles>
+            <ns0:profile id="0d53-4cb7-f211-85c5" name="Warsmith Berossus" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="116">
+              <ns0:characteristics>
+                <ns0:characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique*)</ns0:characteristic>
+                <ns0:characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</ns0:characteristic>
+                <ns0:characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</ns0:characteristic>
+                <ns0:characteristic name="BS" typeId="74ae-c840-0036-d244">5</ns0:characteristic>
+                <ns0:characteristic name="S" typeId="e478-41d4-a092-48a8">4</ns0:characteristic>
+                <ns0:characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</ns0:characteristic>
+                <ns0:characteristic name="W" typeId="57ee-1126-32a9-5672">3</ns0:characteristic>
+                <ns0:characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</ns0:characteristic>
+                <ns0:characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</ns0:characteristic>
+                <ns0:characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</ns0:characteristic>
+                <ns0:characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</ns0:characteristic>
+              </ns0:characteristics>
+            </ns0:profile>
+          </ns0:profiles>
+          <ns0:entryLinks>
+            <ns0:entryLink id="0b22-0a51-3147-6a0a" name="Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5561-2c5f-c7f3-859c"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="65be-9b79-0aba-145b"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="b5a2-f300-1608-45ef" name="Olympian Reaper" hidden="false" collective="false" import="true" targetId="9400-d601-644d-6b98" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a9cc-b8fb-86d4-f52f"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="be5b-9959-d631-ae9a"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="a255-5377-5bd1-3479" name="Artificer Armour" hidden="false" collective="false" import="true" targetId="583e-62cb-53f1-f952" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="15da-bfb7-0593-6044"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fdd8-5ffd-9df0-50f8"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="c71e-72ee-b9ed-4894" name="Iron Halo" hidden="false" collective="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9fa1-4d4d-6896-baa9"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b044-540b-5d5c-7a49"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="3e6a-bca3-2860-278b" name="Cortex Controller" hidden="false" collective="false" import="true" targetId="2fda-455f-d34d-97e0" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8191-5e2e-a225-3cbe"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5734-8faa-bb2d-5355"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="000f-118c-2f3c-87a2" name="Servo-Arm" hidden="false" collective="false" import="true" targetId="4168-fc85-8912-7188" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2f89-2938-ef83-ede9"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="677f-2e06-5ef3-6538"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="d855-dd60-bb3b-bffc" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fff4-7045-b88d-b456"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="462a-04aa-4472-7c12"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="20bd-d723-022c-3baf" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f41e-9b60-f3df-89ae"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1501-9cea-d709-93a6"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:costs>
+            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </ns0:costs>
+        </ns0:selectionEntry>
+      </ns0:selectionEntries>
+      <ns0:costs>
+        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="160"/>
+      </ns0:costs>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="4893-6c71-f7a6-eeed" name="Berossus, Interred" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="117">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:infoLinks>
+        <ns0:infoLink id="990e-9b60-c379-561d" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
+        <ns0:infoLink id="0f74-c959-1e81-7494" name="Reaping Blow (1)" hidden="false" targetId="bd8c-4f52-d682-1b40" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Reaping Blow (1)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+        <ns0:infoLink id="c6ff-419b-c598-1a04" name="Ferromantic Deflector" hidden="false" targetId="b219-b7b7-4cfd-ef7f" type="rule"/>
+        <ns0:infoLink id="5b19-25ad-3ecb-c10c" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
+      </ns0:infoLinks>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="817d-02fd-fcb5-bdf8" name="Dreadnought Unit Type" hidden="false" targetId="4280-4963-02b5-e31d" primary="false"/>
+        <ns0:categoryLink id="ecb9-7da5-3087-8a67" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+      </ns0:categoryLinks>
+      <ns0:selectionEntries>
+        <ns0:selectionEntry id="d705-451c-29dd-5ecf" name="Berossus, Interred" hidden="false" collective="false" import="true" type="model">
+          <ns0:constraints>
+            <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0889-aa0c-8c83-1f35"/>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="278d-1c0e-0303-700c"/>
+          </ns0:constraints>
+          <ns0:profiles>
+            <ns0:profile id="83c8-f59b-7260-98cf" name="Berossus, Interred" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="117">
+              <ns0:characteristics>
+                <ns0:characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Dreadnought (Character, Unique*)</ns0:characteristic>
+                <ns0:characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</ns0:characteristic>
+                <ns0:characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</ns0:characteristic>
+                <ns0:characteristic name="BS" typeId="74ae-c840-0036-d244">5</ns0:characteristic>
+                <ns0:characteristic name="S" typeId="e478-41d4-a092-48a8">6</ns0:characteristic>
+                <ns0:characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">6</ns0:characteristic>
+                <ns0:characteristic name="W" typeId="57ee-1126-32a9-5672">5</ns0:characteristic>
+                <ns0:characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</ns0:characteristic>
+                <ns0:characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</ns0:characteristic>
+                <ns0:characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</ns0:characteristic>
+                <ns0:characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</ns0:characteristic>
+              </ns0:characteristics>
+            </ns0:profile>
+          </ns0:profiles>
+          <ns0:entryLinks>
+            <ns0:entryLink id="06dd-85f6-b195-4a52" name="Gravis Shrapnel Cannon" hidden="false" collective="false" import="true" targetId="ce7e-4548-10b5-8762" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3e2b-bd01-2a05-216c"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="45b2-ba34-198d-99f9"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="16fb-fe4a-4494-08cb" name="Graviton Maul with in-built Twin-Linked Shrapnel Bolter" hidden="false" collective="false" import="true" targetId="0a0e-4177-e92c-589f" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3d2e-94ff-1bc6-50f2"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f426-8599-2d13-0e03"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="1ebd-af62-7cda-2c7c" name="Frag Launchers" hidden="false" collective="false" import="true" targetId="09d8-b0da-a32f-b1b3" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d775-881b-6f67-7638"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="02ba-113d-6f21-13ef"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="3b3e-c2a1-02ca-7016" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b4ad-cfe1-0ad4-2e2b"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="19c0-669d-42a0-2194"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:costs>
+            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </ns0:costs>
+        </ns0:selectionEntry>
+      </ns0:selectionEntries>
+      <ns0:costs>
+        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="190"/>
+      </ns0:costs>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="9559-681b-9ebf-2665" name="Warsmith Toramino" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="118">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:infoLinks>
+        <ns0:infoLink id="1872-367a-d1e4-a5e8" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
+        <ns0:infoLink id="1147-01c4-4ce6-bffe" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
+        <ns0:infoLink id="f371-4e5d-65f0-2a15" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <ns0:infoLink id="b4fb-8198-0312-f8e2" name="Master of Automata" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
+        <ns0:infoLink id="c88c-b311-5437-2dc5" name="Battlesmith (3+)" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Battlesmith (3+)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+      </ns0:infoLinks>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="88db-a54a-1231-e69a" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+        <ns0:categoryLink id="fa00-648c-e8b9-ba7f" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+        <ns0:categoryLink id="c08f-5dd7-c443-87ba" name="Unique Sub-type" hidden="false" targetId="aa94-5c65-d1f1-46a4" primary="false"/>
+        <ns0:categoryLink id="cea9-b4eb-691b-784d" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
+      </ns0:categoryLinks>
+      <ns0:selectionEntries>
+        <ns0:selectionEntry id="794e-1c68-8150-9c1b" name="Warsmith Toramino" hidden="false" collective="false" import="true" type="model">
+          <ns0:constraints>
+            <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7a4c-a741-53b3-f371"/>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d262-b44b-36b1-381a"/>
+          </ns0:constraints>
+          <ns0:profiles>
+            <ns0:profile id="dfac-713d-6284-bba6" name="Warsmith Toramino" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="118">
+              <ns0:characteristics>
+                <ns0:characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique)</ns0:characteristic>
+                <ns0:characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</ns0:characteristic>
+                <ns0:characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</ns0:characteristic>
+                <ns0:characteristic name="BS" typeId="74ae-c840-0036-d244">5</ns0:characteristic>
+                <ns0:characteristic name="S" typeId="e478-41d4-a092-48a8">4</ns0:characteristic>
+                <ns0:characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</ns0:characteristic>
+                <ns0:characteristic name="W" typeId="57ee-1126-32a9-5672">3</ns0:characteristic>
+                <ns0:characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</ns0:characteristic>
+                <ns0:characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</ns0:characteristic>
+                <ns0:characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</ns0:characteristic>
+                <ns0:characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</ns0:characteristic>
+              </ns0:characteristics>
+            </ns0:profile>
+          </ns0:profiles>
+          <ns0:entryLinks>
+            <ns0:entryLink id="12c0-8e7a-752b-0391" name="Bolt Pistol" hidden="false" collective="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6f0e-9053-61dc-6463"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e842-0a6a-ea4e-5302"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="cc54-6c31-2911-93c6" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="579f-8a7b-cf05-0173"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2834-ad5d-6fd4-2ba8"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="417f-5132-7397-43eb" name="Three Phosphex Bombs" hidden="false" collective="false" import="true" targetId="4188-13ff-cb03-109e" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Three Phosphex Bombs"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e7af-5757-b87c-6776"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d2d7-d14d-353d-576d"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="cc26-c2f4-e9af-e5a6" name="Artificer Armour" hidden="false" collective="false" import="true" targetId="583e-62cb-53f1-f952" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ab8a-d5b3-b6d3-e898"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="70e0-f5bb-16bb-27bf"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="9176-3fbe-20a7-aecf" name="Iron Halo" hidden="false" collective="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7687-ae21-8297-fdd9"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3ba4-419d-82a0-3db2"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="8ffa-a72f-17af-3d77" name="Cognis-Signum" hidden="false" collective="false" import="true" targetId="93b3-2d66-f7a3-be42" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="28ca-a48c-ef50-e8bd"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="74db-759c-6750-cbe2"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="001b-5b0a-040f-23e3" name="Cortex Controller" hidden="false" collective="false" import="true" targetId="2fda-455f-d34d-97e0" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c599-a2bf-82f7-c38c"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aa00-841e-734d-6e44"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="79bd-b8d2-0815-97d6" name="Servo-Arm" hidden="false" collective="false" import="true" targetId="4168-fc85-8912-7188" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0d46-98c5-b214-b5d7"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="626f-c004-bb36-e232"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="34fa-2e8e-bd13-05d5" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f27f-d590-1ee3-1395"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c3a7-22d8-2e9d-1b7b"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="d505-50a3-0f29-ce64" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0b92-5fb7-f997-3b7e"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="468f-6ef8-a2f6-5d93"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:costs>
+            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </ns0:costs>
+        </ns0:selectionEntry>
+      </ns0:selectionEntries>
+      <ns0:costs>
+        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="160"/>
+      </ns0:costs>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="c210-9c27-8c04-8c28" name="Dominator Tartaros Cohort" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="119">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:infoLinks>
+        <ns0:infoLink id="7d67-8f67-a401-8845" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
+        <ns0:infoLink id="50c0-1c36-2236-e6ad" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+        <ns0:infoLink id="bd4f-7f24-5c57-bac5" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+        <ns0:infoLink id="9b94-dcc6-b885-616d" name="Hatred (Automata)" hidden="false" targetId="dc0b-fe69-6b71-e0a4" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Hatred (Automata)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+        <ns0:infoLink id="92ea-90f7-7b06-8d52" name="Those Once Honoured" hidden="false" targetId="9eaa-1d99-8473-51aa" type="rule"/>
+        <ns0:infoLink id="9b41-8218-7494-b3a7" name="Bulky (2)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <ns0:modifiers>
+            <ns0:modifier type="set" field="name" value="Bulky (2)"/>
+          </ns0:modifiers>
+        </ns0:infoLink>
+        <ns0:infoLink id="85ca-c57c-fdf3-d79c" name="Chosen Warriors" hidden="false" targetId="13d1-9270-6539-08ed" type="rule"/>
+      </ns0:infoLinks>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="e3c3-a860-313c-d61a" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </ns0:categoryLinks>
+      <ns0:selectionEntries>
+        <ns0:selectionEntry id="280b-e7ce-9fa2-d69a" name="Dominator Tartaros" hidden="false" collective="false" import="true" type="model">
+          <ns0:constraints>
+            <ns0:constraint type="min" value="5" field="selections" scope="parent" shared="true" id="af92-bf02-fb3d-6c5c"/>
+            <ns0:constraint type="max" value="10" field="selections" scope="parent" shared="true" id="cbdb-6fdf-970d-d604"/>
+          </ns0:constraints>
+          <ns0:profiles>
+            <ns0:profile id="f0da-bd05-d447-d80a" name="Dominator Tartaros" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="119">
+              <ns0:characteristics>
+                <ns0:characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry</ns0:characteristic>
+                <ns0:characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</ns0:characteristic>
+                <ns0:characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</ns0:characteristic>
+                <ns0:characteristic name="BS" typeId="74ae-c840-0036-d244">4</ns0:characteristic>
+                <ns0:characteristic name="S" typeId="e478-41d4-a092-48a8">4</ns0:characteristic>
+                <ns0:characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</ns0:characteristic>
+                <ns0:characteristic name="W" typeId="57ee-1126-32a9-5672">2</ns0:characteristic>
+                <ns0:characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</ns0:characteristic>
+                <ns0:characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</ns0:characteristic>
+                <ns0:characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</ns0:characteristic>
+                <ns0:characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</ns0:characteristic>
+              </ns0:characteristics>
+            </ns0:profile>
+          </ns0:profiles>
+          <ns0:entryLinks>
+            <ns0:entryLink id="1801-a196-2a25-810e" name="Legion Tartaros Terminator Armour" hidden="false" collective="false" import="true" targetId="f850-d0af-8663-ccac" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Legion Tartaros Terminator Armour"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5bcf-2247-c0c7-9aea"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="789f-cdac-fb2a-22b0"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:selectionEntryGroups>
+            <ns0:selectionEntryGroup id="0acf-8a1a-6385-e0a2" name="Exchange Thunder Hammer" hidden="false" collective="false" import="true" defaultSelectionEntryId="0251-c3a6-4e52-9d73">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="55ba-4c8d-f74d-c264"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8eb6-66ac-02b5-5b39"/>
+              </ns0:constraints>
+              <ns0:entryLinks>
+                <ns0:entryLink id="0251-c3a6-4e52-9d73" name="Thunder Hammer" hidden="false" collective="false" import="true" targetId="e6cc-bfce-a4d9-301c" type="selectionEntry">
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb51-e220-5491-972f"/>
+                  </ns0:constraints>
+                </ns0:entryLink>
+                <ns0:entryLink id="24af-6254-0e6e-9d4b" name="Chainfist" hidden="false" collective="false" import="true" targetId="7347-c5b1-5da3-a78f" type="selectionEntry">
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5786-4bb2-d559-4338"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+              </ns0:entryLinks>
+            </ns0:selectionEntryGroup>
+            <ns0:selectionEntryGroup id="b18a-885c-43c8-825c" name="Exchange Combi-Bolter" hidden="false" collective="false" import="true" defaultSelectionEntryId="b617-324f-db60-af78">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c5e6-1357-67fd-8454"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="abb1-8aca-3cbf-3c0e"/>
+              </ns0:constraints>
+              <ns0:entryLinks>
+                <ns0:entryLink id="b617-324f-db60-af78" name="Combi-Bolter" hidden="false" collective="false" import="true" targetId="a498-c66f-9eb7-ca9a" type="selectionEntry">
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9ce6-c4f0-ab96-3e04"/>
+                  </ns0:constraints>
+                </ns0:entryLink>
+                <ns0:entryLink id="b788-84fc-ace3-cb77" name="Minor Combi-Weapon" hidden="false" collective="false" import="true" targetId="605e-1b86-ca08-9226" type="selectionEntry">
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9845-c08e-10c7-ca39"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+                <ns0:entryLink id="9de1-53cd-e9a9-cd97" name="Magna Combi-Weapon" hidden="false" collective="false" import="true" targetId="e5b1-83e5-7272-a59e" type="selectionEntry">
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ce9b-cd04-9b5e-351e"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+              </ns0:entryLinks>
+            </ns0:selectionEntryGroup>
+          </ns0:selectionEntryGroups>
+          <ns0:costs>
+            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
+          </ns0:costs>
+        </ns0:selectionEntry>
+      </ns0:selectionEntries>
+      <ns0:selectionEntryGroups>
+        <ns0:selectionEntryGroup id="7ca9-57ed-0996-30b9" name="For every five models in the unit, one model in the unit may exchange…" hidden="false" collective="false" import="true">
+          <ns0:constraints>
+            <ns0:constraint type="max" value="0" field="selections" scope="parent" shared="true" id="6021-2983-e3db-b72c"/>
+          </ns0:constraints>
+          <ns0:modifiers>
+            <ns0:modifier type="increment" field="6021-2983-e3db-b72c" value="1">
+              <ns0:repeats>
+                <ns0:repeat field="selections" scope="unit" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
+              </ns0:repeats>
+            </ns0:modifier>
+          </ns0:modifiers>
+          <ns0:entryLinks>
+            <ns0:entryLink id="916f-5697-8f7b-bd30" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="99" field="selections" scope="parent" shared="true" id="aaea-5450-8be5-55c4"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="ed6b-926c-78f6-8d36" name="Reaper Autocannon" hidden="false" collective="false" import="true" targetId="b87f-48de-6ced-043b" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="99" field="selections" scope="parent" shared="true" id="16b1-d629-53eb-3c53"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="afca-29e8-9839-37ae" name="Multi-Melta" hidden="false" collective="false" import="true" targetId="9332-3834-cf3a-56b4" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="99" field="selections" scope="parent" shared="true" id="c2fb-9229-03d1-2b92"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+        </ns0:selectionEntryGroup>
+      </ns0:selectionEntryGroups>
+      <ns0:costs>
+        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+      </ns0:costs>
+    </ns0:selectionEntry>
+    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="fdcb-489c-0287-6654" name="Rhino Castellan" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="120">
+      <ns0:modifiers>
+        <ns0:modifier type="set" value="true" field="hidden">
+          <ns0:conditions>
+            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </ns0:conditions>
+        </ns0:modifier>
+      </ns0:modifiers>
+      <ns0:infoLinks>
+        <ns0:infoLink id="c314-a920-9fd7-e03e" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
+        <ns0:infoLink id="a3b9-a4e2-a3a6-a300" name="Repair" hidden="false" targetId="857b-1adc-8233-6c55" type="rule"/>
+        <ns0:infoLink id="f513-6121-692f-0591" name="Infantry Transport" hidden="false" targetId="0c6b-9cc1-5801-3e83" type="rule"/>
+        <ns0:infoLink id="3b45-097c-4b8a-b31d" name="Armour Interlock" hidden="false" targetId="59f6-50e0-91d3-6c92" type="rule"/>
+      </ns0:infoLinks>
+      <ns0:categoryLinks>
+        <ns0:categoryLink id="5849-9ddb-c752-fd37" name="Vehicle:" hidden="false" targetId="e2b6-b770-784c-9e95" primary="false"/>
+      </ns0:categoryLinks>
+      <ns0:selectionEntries>
+        <ns0:selectionEntry id="6d95-a30f-daca-6f88" name="Rhino Castellan" hidden="false" collective="false" import="true" type="model">
+          <ns0:constraints>
+            <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fbb5-933f-15d9-e832"/>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7739-d1dc-c9b7-3f20"/>
+          </ns0:constraints>
+          <ns0:profiles>
+            <ns0:profile id="f307-e31c-bd00-7fb1" name="Rhino Castellan" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle" publicationId="af7e-f582-e97c-b5e5" page="120">
+              <ns0:characteristics>
+                <ns0:characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Transport*)</ns0:characteristic>
+                <ns0:characteristic name="Move" typeId="3614-4a2d-bffb-90e4">14</ns0:characteristic>
+                <ns0:characteristic name="BS" typeId="51fb-b7d9-aa59-863d">4</ns0:characteristic>
+                <ns0:characteristic name="Front" typeId="0ef8-a648-01d0-08ee">12</ns0:characteristic>
+                <ns0:characteristic name="Side" typeId="f150-c0dc-c192-9cb3">12</ns0:characteristic>
+                <ns0:characteristic name="Rear" typeId="8d4e-2aea-fffc-d556">10</ns0:characteristic>
+                <ns0:characteristic name="HP" typeId="a76c-83b1-602f-9e62">3</ns0:characteristic>
+                <ns0:characteristic name="Transport Capacity" typeId="0c90-79e2-f768-e547">12</ns0:characteristic>
+                <ns0:characteristic name="Access Points" typeId="e217-1b1e-9494-3e3e">-</ns0:characteristic>
+              </ns0:characteristics>
+            </ns0:profile>
+          </ns0:profiles>
+          <ns0:entryLinks>
+            <ns0:entryLink id="4acc-5205-86b2-c02f" name="Pintle Mounted Twin-Linked Shrapnel Bolter" hidden="false" collective="false" import="true" targetId="1941-21b5-932c-74d6" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Pintle Mounted Twin-Linked Shrapnel Bolter"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4e29-bf98-f77c-ca44"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2764-dc75-9bd7-783b"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+            <ns0:entryLink id="d45d-8eb0-2aaf-4048" name="Smoke Launchers" hidden="false" collective="false" import="true" targetId="0873-34dd-e52d-d33c" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6847-6c3e-ec4d-257b"/>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a030-56d3-3f73-da9c"/>
+              </ns0:constraints>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:selectionEntryGroups>
+            <ns0:selectionEntryGroup id="2c31-f709-4949-1f8f" name="A Rhino Castellan may take one of the following:" hidden="false" collective="false" import="true">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7e0d-adfd-969e-50fa"/>
+              </ns0:constraints>
+              <ns0:entryLinks>
+                <ns0:entryLink id="c36a-97a7-0d1b-6c73" name="Pintle Mounted Twin-Linked Shrapnel Bolter" hidden="false" collective="false" import="true" targetId="1941-21b5-932c-74d6" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="Pintle Mounted Twin-Linked Shrapnel Bolter"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f85f-108b-80c3-21ba"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+                <ns0:entryLink id="cd3a-4ec6-15c9-feab" name="Pintle Mounted Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="Pintle Mounted Heavy Flamer"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a846-ffbe-d232-565e"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+                <ns0:entryLink id="ee0b-f5ed-e6e7-2617" name="Pintle Mounted Combi-Weapon (Any Type)" hidden="false" collective="false" import="true" targetId="3479-512d-ca3f-f31a" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="Pintle Mounted Combi-Weapon (Any Type)"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="911b-b8fc-873f-eaaa"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+                <ns0:entryLink id="994c-d1b6-da13-9dcb" name="Pintle Mounted Shrapnel Cannon" hidden="false" collective="false" import="true" targetId="975e-14eb-caed-4b5b" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="Pintle Mounted Shrapnel Cannon"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9445-de64-dc18-c69f"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+                <ns0:entryLink id="329c-9108-240b-bdfb" name="Pintle Mounted Havoc Launcher" hidden="false" collective="false" import="true" targetId="bde9-5abf-ec3d-2273" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="Pintle Mounted Havoc Launcher"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cd16-e091-b7d9-747d"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+                <ns0:entryLink id="6ff3-a7df-48ea-dc36" name="Pintle Mounted Multi-Melta" hidden="false" collective="false" import="true" targetId="9332-3834-cf3a-56b4" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="Pintle Mounted Multi-Melta"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a3c5-c9eb-dbcf-2c53"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+              </ns0:entryLinks>
+            </ns0:selectionEntryGroup>
+            <ns0:selectionEntryGroup id="ee2c-5853-6d31-09f2" name="A Rhino Castellan may take any of the following: Armour Interlock If…" hidden="false" collective="false" import="true">
+              <ns0:entryLinks>
+                <ns0:entryLink id="a05c-3b93-5b61-2a4a" name="One Hull (Front) Mounted Hunter-Killer Missile" hidden="false" collective="false" import="true" targetId="1bf8-72f8-c331-6900" type="selectionEntry">
+                  <ns0:modifiers>
+                    <ns0:modifier type="set" field="name" value="One Hull (Front) Mounted Hunter-Killer Missile"/>
+                  </ns0:modifiers>
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e1e5-fff0-a49a-39ec"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+                <ns0:entryLink id="c084-8c88-b3ad-bde5" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+                  <ns0:constraints>
+                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6283-6ee8-62d5-08a3"/>
+                  </ns0:constraints>
+                  <ns0:costs>
+                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </ns0:costs>
+                </ns0:entryLink>
+              </ns0:entryLinks>
+            </ns0:selectionEntryGroup>
+          </ns0:selectionEntryGroups>
+          <ns0:costs>
+            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </ns0:costs>
+        </ns0:selectionEntry>
+      </ns0:selectionEntries>
+      <ns0:costs>
+        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="75"/>
+      </ns0:costs>
+    </ns0:selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup id="6590-c91a-fceb-8048" name="Retinue" hidden="false" collective="false" import="true">

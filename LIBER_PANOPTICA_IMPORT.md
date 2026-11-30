@@ -1,0 +1,356 @@
+# Liber Panoptica import (branch `liber-panoptica`)
+
+Source books: Liber Centura v1.6, Liber Imperatus v1.2, Liber Ingenium v1.3, Liber Panoptica v5.3 (Liber Panoptica Developer Team, community/unofficial).
+
+## How to use it
+
+Everything added is hidden unless **Expanded Army List Profiles → Expanded Liber Units → Liber Panoptica Units On** is selected in the roster (the existing toggle `0e39-7cbd-70d5-8c09`). Note the toggle currently *defaults* to On; switch its default to Off in the game system if you want the content hidden for new rosters.
+
+## Summary
+
+- **265 datasheets** imported as new entries (plus 5 Solar Auxilia Tercio wrappers).
+- **162 new shared rules** in the game system (30 are stubs pointing to the rulebook because the book only names them).
+- **407 new wargear entries** in the game system (289 with weapon profiles or rules text pulled from the books).
+- **72 existing units** got the books' "Additional Wargear Options" as gated option groups named `Liber Panoptica: …`.
+- **96 dedicated-transport links** added (new transports offered to the existing units the books allow; Legion Rhino Advancer offered everywhere a Legion Rhino is).
+- **40 army-level rules**: Rites of War, Provenances of War, Cohort Doctrines, Consuls, Techno-Arcana Orders, Custodes Chambers/Shield-Hosts.
+- New catalogue **LI - Traders Militant** with faction entry, Warrants of Trade (on the Rogue Trader Militant), retainers as selectable models in Retainers Militant, and a new force org chart **Aegis Militant Detachment** in the game system.
+- Publications added for the four books, so every entry shows its book and page.
+
+## Units by catalogue
+
+### Imperialis Militia (44)
+
+Imperialis Militia Astropath (p202); Imperialis Militia Ascendant Rogue Psyker (p203); Imperialis Militia Mounted Command Cadre (p204); Imperialis Militia Demagogue Cadre (p208); Imperialis Militia Ratling Squad (p209); Enginseer Auxilia Detachment (p210); Imperialis Militia Kinfolk Exo-Driller Team (p211); Imperialis Militia Ogryn Beastmasters (p212); Imperialis Militia Voidjumpers (p218); Imperialis Militia Chimera Transport (p219); Imperialis Militia Aurox Transport (p220, dedicated transport only); Imperialis Militia Rhino Transport (p221, dedicated transport only); Imperialis Militia Rhino Advancer (p222, dedicated transport only); Imperialis Militia Termite Assault Drill (p223, dedicated transport only); Imperialis Militia Land Raider Proteus Carrier (p224, dedicated transport only); Mutated Spawn (p229); Imperialis Militia Hellhound Flame Tank Squadron (p230); Imperialis Militia Centaur Combat Tractor Squadron (p231); Imperialis Militia Salamander Scout Squadron (p232); Imperialis Militia Pegasus Assault Squadron (p233); Imperialis Militia Kelaino Squadron (p234); Imperialis Militia Kelaino Sky-Talon Squadron (p235); Imperialis Militia Wolf Rapid Response Section (p236); Imperialis Militia Achilles Light Vehicle Squadron (p237); Imperialis Militia Venator Medium Vehicle Squadron (p238); Imperialis Militia Carnodon Squadron (p239); Imperialis Militia Hades Breaching Drill (p240); Greater Mutated Spawn (p244); Imperialis Militia Sabre Battery (p245); Imperialis Militia Macharius Heavy Tank Squadron (p246); Imperialis Militia Macharius Omega Heavy Tank (p247); Imperialis Militia Malcador Defensor Heavy Tank Squadron (p248); Imperialis Militia Minotaur Battery (p249); Imperialis Militia Praetorian Heavy Tank (p250); Imperialis Militia Hydra Flak Tank Squadron (p251); Imperialis Militia Manticore Missile Tank Battery (p252); Imperialis Militia Helios Ordnance Carrier Squadron (p253); Imperialis Militia Goliath Heavy Vehicle Squadron (p254); Imperialis Militia Ironcrawler Squadron (p255); Imperialis Militia Artillery Battery (p256); Imperialis Militia Marauder Bomber (p260); Imperialis Militia Marauder Destroyer (p261); Imperialis Militia Praetor Armoured Assault Launcher (p262); Imperialis Militia Crassus Armoured Assault Transport (p263)
+
+### LA - Alpha Legion (1)
+
+Omegon (p213)
+
+### LA - Blood Angels (3)
+
+Nassir Amit (p145); Azkaellon (p146); Sanguinary Guard (p147)
+
+### LA - Dark Angels (3)
+
+Luther (p99); Merir Astelan (p100); Inner Circle Indomitus Squad (p101)
+
+### LA - Death Guard (2)
+
+Deathshroud Cataphractii Terminator Squad (p173); Grave Warden Tartaros Terminator Squad (p174)
+
+### LA - Emperor's Children (4)
+
+Fabius Bile (p105); Solomon Demeter (p106); Marius Vairosean (p107); Terata Enhanced Warriors (p108)
+
+### LA - Imperial Fists (1)
+
+Huscarl Indomitus Terminator Squad (p136)
+
+### LA - Iron Hands (6)
+
+Castrmen Orth (p152); Iron-Father Kardozia (p153); Lord Crius (p154); Gabriel Santar (p155); Helfather Covenant (p156); Iron Revenants (p157)
+
+### LA - Iron Warriors (8)
+
+Barabas Dantioch (p113); Volk-Sa'ra'ram (p114); Barban Falk (p115); Warsmith Berossus (p116); Berossus, Interred (p117); Warsmith Toramino (p118); Dominator Tartaros Cohort (p119); Rhino Castellan (p120, dedicated transport only)
+
+### LA - Night Lords (2)
+
+Gendor Skraivok (p140); Contekar Cataphractii Terminator Squad (p141)
+
+### LA - Raven Guard (6)
+
+Nykona Sharrowkyn (p204); Navar Hef (p205); Raptors, Proto-Astartes (p206); Raptors, Mutated (p207); Deliverers Tartaros Squad (p208); Darkwing Gunship (p209)
+
+### LA - Salamanders (5)
+
+Artellus Numeon (p197); Infernus Strike-Clade Squad (p198); Ar'kan Attack Speeder (p199); Firestorm Bombard Squadron (p200); Infernus Predator Squadron (p201)
+
+### LA - Sons of Horus (3)
+
+Tarik Torgaddon (p185); Luperci Squad (p186); Rukal Breacher Squad (p187)
+
+### LA - Space Wolves (1)
+
+Varagyr Wolf Guard Tartaros Terminator Squad (p133)
+
+### LA - Thousand Sons (2)
+
+Khenetai Isirian Cabal (p180); Sehkmet Tartaros Terminator Cabal (p181)
+
+### LA - Ultramarines (2)
+
+Aeonid Thiel (p167); Red-Marked Squad (p168)
+
+### LA - White Scars (4)
+
+Targutai Yesugei (p125); Shiban Khan (p126); Ebon Keshig Cataphractii Cohort (p127); Wind Rider Brethren (p128)
+
+### LA - Word Bearers (4)
+
+Hol Beloth (p190); Sor Talgron (p191); Retorka Mher Squad (p192); Anointed Cohort (p193)
+
+### LA - World Eaters (3)
+
+Delvarus (p161); Triarii Phalanx (p162); Devourers Terminator Squad (p163)
+
+### LI - Custodes (13)
+
+Custodian Host-Master (p60); Custodian Agamatii Shield Captain (p61); Custodian Vertoii Shield Captain (p62); Custodian Allarii Shield Captain (p63); Custodian Aquilus Shield Captain (p64); Custodian Venataris Shield Captain (p65); Allarus Terminator Squad (p68); Contemptor-Moritiax Dreadnought Talon (p69); Dawneagle Jetbike Squadron (p78); Custodian Land Raider Carrier Squadron (p82); Custodian Grav-Raider Carrier (p83); Custodian Land Raider Spartan Assault Tank (p84); Custodian Grav-Spartan Assault Tank (p85)
+
+### LI - Sisters Of Silence (14)
+
+Sikari Dar (p92); Knight Ensign Covenant (p96); Indictor Cadre (p97); Perditor Cadre (p98); Repressor Automata Maniple (p100); Silent Sisterhood Rhino Transport (p104, dedicated transport only); Silent Sisterhood Grav-Rhino Transport (p105, dedicated transport only); Shrike Cadre (p108); Impetor Cadre (p109); Otos Transport Craft (p110); Aymhari Interceptor (p111); Arbiter Cadre (p112); Caedecius Exoframe Cadre (p116); Stymphalia Attack Craft (p117)
+
+### LI - Solar Auxilia (35)
+
+Lord Marshal Ireton Masade (p130); Solar Auxilia Battle Psyker (p132); Solar Auxilia Furibundus Dreadnought Talon (p136); Possessed Auxilia (p137); Solar Auxilia Extremis Boarding Rig Section (p138); Enginseer Auxilia Section (p139); Solar Auxilia Breacher Command Section (p144, inside Tercio only); Solar Auxilia Breacher Section (p146, inside Tercio only); Solar Auxilia Ancillary Command Section (p148, inside Tercio only); Solar Auxilia Pioneer Section (p150, inside Tercio only); Solar Auxilia Special Weapons Section (p152, inside Tercio only); Solar Auxilia Heavy Weapons Section (p153, inside Tercio only); Solar Auxilia Chimera Transport (p154, dedicated transport only); Solar Auxilia Verticalis Drop Command Section (p158, inside Tercio only); Solar Auxilia Verticalis Drop Section (p160, inside Tercio only); Solar Auxilia Verticalis Drop Sentinel Squadron (p161, inside Tercio only); Solar Auxilia Salamander Command Vehicle (p162, inside Tercio only); Solar Auxilia Salamander Scout Squadron (p163, inside Tercio only); Solar Auxilia Pegasus Assault Squadron (p164, inside Tercio only); Solar Auxilia Carnodon Command Section (p165, inside Tercio only); Solar Auxilia Tempestor Land Speeder Squadron (p166); Solar Auxilia Hellhound Flame Tank Squadron (p168); Divisio Aeronautica Avenger Strike Fighter (p169); Solar Auxilia Kelaino Squadron (p170); Solar Auxilia Aello Gunship Squadron (p171); Solar Auxilia Ocypete Gunship Squadron (p172); Solar Auxilia Hades Breaching Drill (p173); Solar Auxilia Macharius Omega Heavy Tank (p178); Solar Auxilia Praetorian Heavy Tank Squadron (p179); Solar Auxilia Hydra Flak Tank Battery (p180); Solar Auxilia Sabre Battery (p181, inside Tercio only); Solar Auxilia Manticore Missile Tank Battery (p182); Solar Auxilia Deathstrike Missile Platform (p183); Divisio Aeronautica Marauder Bomber (p188); Divisio Aeronautica Marauder Destroyer (p189)
+
+### LI - Traders Militant (24)
+
+Adjuevant Medicae (p18, retainer model (Retainers Militant option)); Jokaero Courtier (p19, retainer model (Retainers Militant option)); Navigator Nobilis (p20, retainer model (Retainers Militant option)); Templax Challenger (p21, retainer model (Retainers Militant option)); Astropathica Primus (p22, retainer model (Retainers Militant option)); Primus Psykana (p23, retainer model (Retainers Militant option)); Defensor-Automata (p24, retainer model (Retainers Militant option)); Presage of the Legion (p25, retainer model (Retainers Militant option)); Magos Attendis (p26, retainer model (Retainers Militant option)); Militaris Adjutant (p27, retainer model (Retainers Militant option)); Custodian Observer (p28, retainer model (Retainers Militant option)); Executor of the Black Fleet (p29, retainer model (Retainers Militant option)); Envoy of the Asur (p30, retainer model (Retainers Militant option)); Faceless Delegate (p31, retainer model (Retainers Militant option)); Rogue Trader Militant (p14); Retainers Militant (p16); Voidsmen Cadre (p34); Imperatrix Bondsmen Cadre (p35); Savaris Bondsmen Cadre (p36); Arvus Transport (p40, dedicated transport only); Aurox Transport (p41, dedicated transport only); Land Raider Armoured Carrier (p42, dedicated transport only); Grav-Speeder Squadron (p46); Carnodon Severax Squadron (p50)
+
+### Legiones Astartes (30)
+
+Legion Indomitus Praetor (p6); Legion Indomitus Centurion (p7); Legion Saturnine Centurion (p8); Legion Indomitus Command Squad (p9); Legion Contemptor Centurion (p10); Legion Castra Ferrum Centurion (p11); Legion Land Raider Dionysus (p12); Legion Land Raider Tartaros (p13); Legion Assault Veteran Squad (p19); Legion Contemptor-Cortus Dreadnought Talon (p20); Possessed Legionnaires (p21); Legion Servo-Automata Maniple (p22); Legion Hussar Squadron (p26); Legion Sky-Seeker Squadron (p27); Legion Assault Support Squad (p28); Legion Novicii Squad (p29); Legion Rhino Advancer (p30, dedicated transport only); Legion Whispercutter (p31, dedicated transport only); Mutated Spawn (p36); Legion Storm Eagle Transporter (p37); Legion Sicaran Incinerator Squadron (p42); Legion Vindicator Thunderer Squadron (p43); Legion Fire Raptor Destroyer (p44); Early Great Crusade Havoc Squad (p45); Legion Tartaros Heavy Destroyer Squad (p46); Legion Cataphractii Heavy Destroyer Squad (p48); Legion Banesword (p54); Legion Doomhammer (p55); Legion Orthrus Destroyer Squadron (p56); Basilisk Anti-Air Emplacement Battery (p60)
+
+### Mechanicum (42)
+
+Magos Prime (p6); Magos Prime on Abeyant (p8); Skitarii Centurius (p10); Sicarian Clademaster (p11); Praetorian Servitor Maniple (p12); Arkhan Land (p13); Remiare (p14); Koriel Zeth (p15); Kelbor-Hal (p16); Sarumiat Battle-Automata Maniple (p20); Cydonian Dragoons (p21); Skitarii Liquidator Cohort (p22); Sicarian Kill-Clade (p23); Kataphron Breacher Servitor Maniple (p24); Kataphron Destructor Servitor Maniple (p25); Cydonian Sisterhood Clade (p26); Triaros Guardian (p27); Skitarii Vanguard Cohort (p32); Skitarii Ranger Cohort (p33); Skitarii Decimator Cohort (p34); Electro-Priest Conclave (p35); Kastelan Battle-Automata Maniple (p36); Skorpius Dunerider (p37); Porphetian Armoured Carrier (p38, dedicated transport only); Cyber-Carnivora Pack (p42); Pteraxii Skyhunter Cohort (p43); Serberys Tormentor Conclave (p44); Mechanicum Lightning Strike Fighter (p46); Mechanicum Avenger Strike Fighter (p47); Archaeopter Transvector Squadron (p48); Archaeopter Imperator Squadron (p49); Mechanicum Arvus Lighter (p50); Thanatar-Cynis Siege-Automata Maniple (p54); Kharax Siege-Automata Maniple (p55); Sepketar Siege-Automata Maniple (p56); Onager Dunecrawler Squadron (p58); Skorpius Disintegrator Squadron (p59); Ordinatus-Exemplar War Construct (p60); The Kaban Machine (p64); Hierarch Siege-Automata (p65); Oppressor Super-Heavy Siege Tank (p66); Ordinatus-Minoris Macro Engine (p67)
+
+### Questoris Household (3)
+
+Questoris Knight Moirax Talon (p71); Knight Maeliviax (p72); Knight Dominus (Liber Ingenium) (p73)
+
+### Solar Auxilia Tercios
+
+Auxilia Breacher Tercio (Troops:) ; Auxilia Infantry Support Tercio (Troops:) ; Auxilia Verticalis Drop Tercio (Fast Attack:) ; Auxilia Light Armoured Tercio (Fast Attack:) ; Auxilia Carnodon Tercio (Fast Attack:); Sabre Battery added to the existing Artillery Tercio (0-3).
+
+## Army-level rules added
+
+- Breacher Spearhead -> Horus Heresy.gst group cf3e-1d75-6f91-651f
+- Tactica Obliqua -> Horus Heresy.gst group cf3e-1d75-6f91-651f
+- Storm-Lance Tumen -> Horus Heresy.gst group cf3e-1d75-6f91-651f
+- The Iron Without (IW) -> Horus Heresy.gst group cf3e-1d75-6f91-651f
+- Bolt From Blue Skies (WS) -> Horus Heresy.gst group cf3e-1d75-6f91-651f
+- The Gates of Hel (IH) -> Horus Heresy.gst group cf3e-1d75-6f91-651f
+- The Red Marked (UM) -> Horus Heresy.gst group cf3e-1d75-6f91-651f
+- Rukal Breacher Battalion (SoH) -> Horus Heresy.gst group cf3e-1d75-6f91-651f
+- Acolytes of the Saviour Emperor -> Horus Heresy.gst group 7e02-b66b-55aa-1102
+- Knight World -> Horus Heresy.gst group 7e02-b66b-55aa-1102
+- Mark of the Aeldari -> Horus Heresy.gst group 7e02-b66b-55aa-1102
+- Ratling Enclave -> Horus Heresy.gst group 7e02-b66b-55aa-1102
+- Trailblazers -> Horus Heresy.gst group 7e02-b66b-55aa-1102
+- Voidborne Raiders -> Horus Heresy.gst group 7e02-b66b-55aa-1102
+- Mining Colony -> Horus Heresy.gst group 7e02-b66b-55aa-1102
+- Apostle Pattern Cohorts -> LI - Solar Auxilia.cat group 9da6-635b-fa1d-2c2b
+- Echoes of Lost Glory -> LI - Solar Auxilia.cat group 9da6-635b-fa1d-2c2b
+- Pioneer Companies -> LI - Solar Auxilia.cat group 9da6-635b-fa1d-2c2b
+- Legion-Sworn Cohorts -> LI - Solar Auxilia.cat group 9da6-635b-fa1d-2c2b
+- Linebreaker Pattern Cohorts -> LI - Solar Auxilia.cat group 9da6-635b-fa1d-2c2b
+- Steel Fury Pattern Cohorts -> LI - Solar Auxilia.cat group 9da6-635b-fa1d-2c2b
+- Valkyria Pattern Cohorts -> LI - Solar Auxilia.cat group 9da6-635b-fa1d-2c2b
+- Scourge Pattern Cohorts -> LI - Solar Auxilia.cat group 9da6-635b-fa1d-2c2b
+- Terran-Born Crusader -> Legiones Astartes.cat group 3cbf-9466-2558-2c22
+- Lodge Master -> Legiones Astartes.cat group 3cbf-9466-2558-2c22
+- Skitariiax-Primus -> Mech Library.cat group c36b-a6a2-9cb2-b090
+- Lachrimallion -> Orders of Lesser Techno-Arcana (Mechanicum.cat)
+- Macroteknia -> Orders of Lesser Techno-Arcana (Mechanicum.cat)
+- Malaghrae -> Orders of Lesser Techno-Arcana (Mechanicum.cat)
+- Myrmidae -> Orders of Lesser Techno-Arcana (Mechanicum.cat)
+- Ruinor -> Orders of Lesser Techno-Arcana (Mechanicum.cat)
+- Hykanatoi -> Chamber of the Golden Host (Custodes)
+- Tharanatoi -> Chamber of the Golden Host (Custodes)
+- Kataphraktoi -> Chamber of the Golden Host (Custodes)
+- Moritoi -> Chamber of the Golden Host (Custodes)
+- Aquilan Shield -> Shield-Host (Custodes)
+- Dread Host -> Shield-Host (Custodes)
+- Solar Watch -> Shield-Host (Custodes)
+- Shadow Keepers -> Shield-Host (Custodes)
+- Emissaries Imperatus -> Shield-Host (Custodes)
+
+## Existing units given extra options
+
+- Centura p14 LEGION CATAPHRACTII PRAETOR -> Praetor, Cataphractii (Legiones Astartes.cat): 1 option group(s)
+- Centura p14 LEGION TARTAROS PRAETOR -> Praetor, Tartaros (Legiones Astartes.cat): 1 option group(s)
+- Centura p23 LEGION CASTRAFERRUM DREADNOUGHT TALON -> Castra Ferrum Dreadnought Talon (Legiones Astartes.cat): 4 option group(s)
+- Centura p32 LEGION TERMINATOR INDOMITUS SQUAD -> Terminator Indomitus Squad (Legiones Astartes.cat): 4 option group(s)
+- Centura p38 LEGION SPATHA ATTACK BIKE SQUADRON -> Spatha Attack Bike Squadron (Legiones Astartes.cat): 4 option group(s)
+- Centura p38 LEGION PRIMARIS-LIGHTNING STRIKE FIGHTER -> Legion Primaris-Lightning Strike Fighter (Legiones Astartes.cat): 3 option group(s)
+- Centura p38 LEGION TARANTULA SENTRY GUN BATTERY -> Tarantula Sentry Gun Battery (Legiones Astartes.cat): 3 option group(s)
+- Centura p39 LEGION JAVELIN SQUADRON -> Javelin Squadron (Legiones Astartes.cat): 1 option group(s)
+- Centura p39 LEGION PROTEUS LAND SPEEDER SQUADRON -> Proteus Land Speeder Squadron (Legiones Astartes.cat): 1 option group(s)
+- Centura p50 LEGION DEREDEO DREADNOUGHT TALON -> Deredeo Dreadnought Talon (Legiones Astartes.cat): 1 option group(s)
+- Centura p50 LEGION LAND RAIDER ACHILLES -> Land Raider Achilles Squadron (Legiones Astartes.cat): 1 option group(s)
+- Centura p50 LEGION MINOTAUR BATTERY -> Legion Minotaur Battery (Legiones Astartes.cat): 1 option group(s)
+- Centura p50 LEGION WHIRLWIND -> Whirlwind (Legiones Astartes.cat): 1 option group(s)
+- Centura p50 LEGION MACHARIUS HEAVY TANK SQUADRON -> Legion Macharius Heavy Tank Squadron (Legiones Astartes.cat): 1 option group(s)
+- Centura p57 LEGION MASTODON -> Mastodon (Legiones Astartes.cat): 2 option group(s)
+- Centura p151 MEDUSAN IMMORTAL SQUAD -> Medusan Immortal Squad (LA - Iron Hands.cat): 1 option group(s)
+- Imperatus p70 HETAERON GUARD SQUAD -> Hetaeron Guard Squad (LI - Custodes.cat): 2 option group(s)
+- Imperatus p74 CUSTODIAN GUARD SQUAD -> Custodian Guard Squad (LI - Custodes.cat): 1 option group(s)
+- Imperatus p86 SAGITTARUM GUARD SQUAD -> Sagittarum Guard Squad (LI - Custodes.cat): 1 option group(s)
+- Imperatus p93 KNIGHT ABYSSAL -> Knight Abyssal (LI - Sisters Of Silence.cat): 1 option group(s)
+- Imperatus p93 KNIGHT CENTURA -> Knight Centura (LI - Sisters Of Silence.cat): 1 option group(s)
+- Imperatus p93 QUESTORA CADRE -> Questora Cadre (LI - Sisters Of Silence.cat): 1 option group(s)
+- Imperatus p93 RAPTORA CADRE -> Raptora Cadre (LI - Sisters Of Silence.cat): 1 option group(s)
+- Imperatus p101 KNIGHT VESTAL COVENANT -> Knight Vestal Covenant (LI - Sisters Of Silence.cat): 1 option group(s)
+- Imperatus p101 ERADICATOR CADRE -> Eradicator Cadre (LI - Sisters Of Silence.cat): 1 option group(s)
+- Imperatus p113 SUBJUGATOR CADRE -> Subjugator Cadre (LI - Sisters Of Silence.cat): 1 option group(s)
+- Imperatus p133 SOLAR AUXILIA TACTICAL COMMAND SECTION -> Tactical Command Section (LI - Solar Auxilia.cat): 2 option group(s)
+- Imperatus p133 SOLAR AUXILIA COMPANION SECTION -> Companion Sections (LI - Solar Auxilia.cat): 2 option group(s)
+- Imperatus p140 SOLAR AUXILIA VELETARIS COMMAND SECTION -> Veletaris Command Section (LI - Solar Auxilia.cat): 1 option group(s)
+- Imperatus p140 SOLAR AUXILIA VELETARIS STORM SECTION -> Veletaris Storm Section (LI - Solar Auxilia.cat): 2 option group(s)
+- Imperatus p140 SOLAR AUXILIA VELETARIS VANGUARD SECTION -> Veletaris Vanguard Section (LI - Solar Auxilia.cat): 2 option group(s)
+- Imperatus p174 ARVUS TRANSPORT -> IM - Arvus Transport (Imperialis Militia.cat): 3 option group(s)
+- Imperatus p184 SOLAR AUXILIA ARMOURED COMMAND SECTION -> Armoured Command Section (LI - Solar Auxilia.cat): 1 option group(s)
+- Imperatus p184 SOLAR AUXILIA LEMAN RUSS STRIKE SQUADRON -> Leman Russ Strike Squadron (LI - Solar Auxilia.cat): 1 option group(s)
+- Imperatus p184 SOLAR AUXILIA LEMAN RUSS ASSAULT SQUADRON -> Leman Russ Assault Squadron (LI - Solar Auxilia.cat): 1 option group(s)
+- Imperatus p184 SOLAR AUXILIA MALCADOR HEAVYTANK SQUADRON -> Malcador Heavy Tank Squadron (LI - Solar Auxilia.cat): 2 option group(s)
+- Imperatus p184 SOLAR AUXILIA VALDOR TANK DESTROYER SQUADRON -> Valdor Tank Destroyer Squadron (LI - Solar Auxilia.cat): 2 option group(s)
+- Imperatus p185 SOLAR AUXILIA MACHARIUS HEAVY TANK SQUADRON -> Macharius Heavy Tank Squadron (LI - Solar Auxilia.cat): 3 option group(s)
+- Imperatus p190 SOLAR AUXILIA CRASSUS ARMOURED ASSAULT TRANSPORT -> Crassus Armoured Assault Transport (LI - Solar Auxilia.cat): 1 option group(s)
+- Imperatus p205 IMPERIALIS MILITIA COMMAND CADRE -> IM - Command Cadre (Imperialis Militia.cat): 1 option group(s)
+- Imperatus p214 IMPERIALIS MILITIA MEDICAE DETACHMENT -> IM - Medicae Detachment (Imperialis Militia.cat): 1 option group(s)
+- Imperatus p214 IMPERIALIS MILITIA OGRYN BRUTE SQUAD -> IM - Ogryn Brute Squad (Imperialis Militia.cat): 4 option group(s)
+- Imperatus p225 IMPERIALIS MILITIA FIRE SUPPORT SQUAD -> IM - Fire Support Squad (Imperialis Militia.cat): 1 option group(s)
+- Imperatus p225 IMPERIALIS MILITIA GRENADIER S QUAD -> IM - Grenadier Squad (Imperialis Militia.cat): 3 option group(s)
+- Imperatus p225 IMPERIALIS MILITIA RECONNAISSANCE S QUAD -> IM - Reconnaissance Squad (Imperialis Militia.cat): 1 option group(s)
+- Imperatus p241 IMPERIALIS MILITIA ARVUS TRANSPORT -> IM - Arvus Transport (Imperialis Militia.cat): 2 option group(s)
+- Imperatus p241 IMPERIALIS MILITIA CAVALRY SQUAD -> IM - Cavalry Squad (Imperialis Militia.cat): 1 option group(s)
+- Imperatus p241 IMPERIALIS MILITIA SENTINEL SQUADRON -> IM - Sentinel Squadron (Imperialis Militia.cat): 2 option group(s)
+- Imperatus p257 IMPERIALIS MILITIA RAPIER BATTERY -> IM - Rapier Battery (Imperialis Militia.cat): 1 option group(s)
+- Imperatus p257 IMPERIALIS MILITIA MALCADOR HEAVY TANK -> IM - Malcador Heavy Tank (Imperialis Militia.cat): 1 option group(s)
+- Imperatus p257 IMPERIALIS MILITIA HEAVY ORDNANCE BATTERY -> IM - Heavy Ordnance Battery (Imperialis Militia.cat): 2 option group(s)
+- Ingenium p17 ARCHMAGOS PRIME -> Archmagos Prime (Mechanicum.cat): 1 option group(s)
+- Ingenium p17 ARCHMAGOS PRIME ON ABEYANT -> Archmagos Prime on Abeyant (Mechanicum.cat): 2 option group(s)
+- Ingenium p17 MAGOS DOMINUS -> Magos Dominus (Mechanicum.cat): 1 option group(s)
+- Ingenium p17 MAGOS DOMINUS ON ABEYANT -> Magos Dominus on Abeyant (Mechanicum.cat): 2 option group(s)
+- Ingenium p28 0-1 ARCUITORMAGISTERIUM -> Arcuitor Magisterium (Mechanicum.cat): 2 option group(s)
+- Ingenium p51 VULTARAX STRATOS-AUTOMATA SQUADRON -> Vultarax Stratos-Automata Squadron (Mechanicum.cat): 1 option group(s)
+- Ingenium p51 MECHANICUM TARANTULA SENTRY GUN BATTERY -> Mechanicum Tarantula Sentry Gun Battery (Mechanicum.cat): 3 option group(s)
+- Ingenium p61 ORDO REDUCTOR MINOTAUR BATTERY -> Ordo Reductor Minotaur Battery (Mechanicum.cat): 1 option group(s)
+- Ingenium p74 ARMIGERWARGLAIVETALON -> Armiger Warglaive Talon (Mech Library.cat): 3 option group(s)
+- Ingenium p74 ARMIGERHELVERINTALON -> Armiger Helverin Talon (Mech Library.cat): 3 option group(s)
+- Ingenium p74 KNIGHTQUESTORIS -> Knight Questoris (Mech Library.cat): 3 option group(s)
+- Ingenium p74 KNIGHTLANCER -> Knight Lancer (Mech Library.cat): 1 option group(s)
+- Ingenium p74 KNIGHTCASTIGATOR -> Knight Castigator (Mech Library.cat): 1 option group(s)
+- Ingenium p75 KNIGHTACHERON -> Knight Acheron (Mech Library.cat): 1 option group(s)
+- Ingenium p75 0-1 ACASTUSKNIGHTPORPHYRION -> Acastus Knight Porphyrion (Mech Library.cat): 2 option group(s)
+- Ingenium p78 WARHOUNDSCOUTTITAN -> Warhound Scout Titan (Mech Library.cat): 1 option group(s)
+- Ingenium p78 REAVERBATTLETITAN -> Reaver Battle Titan (Mech Library.cat): 1 option group(s)
+- Ingenium p78 WARLORDBATTLETITAN -> Warlord Battle Titan (Mech Library.cat): 2 option group(s)
+- Panoptica p121 RUINSTORM DAEMON HIERARCH -> Ruinstorm Daemon Hierarch (Daemons - Daemons of the Ruinstorm.cat): 1 option group(s)
+- Panoptica p121 RUINSTORM DAEMON HARBINGER -> Ruinstorm Daemon Harbinger (Daemons - Daemons of the Ruinstorm.cat): 1 option group(s)
+- Panoptica p121 RUINSTORM DAEMON BEHEMOTH -> Ruinstorm Daemon Behemoth (Daemons - Daemons of the Ruinstorm.cat): 1 option group(s)
+
+## Dedicated transports wired in
+
+- Silent Sisterhood Rhino Transport -> Questora Cadre
+- Silent Sisterhood Rhino Transport -> Raptora Cadre
+- Silent Sisterhood Rhino Transport -> Eradicator Cadre
+- Silent Sisterhood Rhino Transport -> Prosecutor Cadre
+- Silent Sisterhood Rhino Transport -> Vigilator Cadre
+- Silent Sisterhood Rhino Transport -> Pursuer Cadre
+- Silent Sisterhood Rhino Transport -> Firebrand Cadre
+- Silent Sisterhood Rhino Transport -> Sanctioner Cadre
+- Silent Sisterhood Rhino Transport -> Expurgator Cadre
+- Silent Sisterhood Grav-Rhino Transport -> Questora Cadre
+- Silent Sisterhood Grav-Rhino Transport -> Raptora Cadre
+- Silent Sisterhood Grav-Rhino Transport -> Eradicator Cadre
+- Silent Sisterhood Grav-Rhino Transport -> Prosecutor Cadre
+- Silent Sisterhood Grav-Rhino Transport -> Vigilator Cadre
+- Silent Sisterhood Grav-Rhino Transport -> Pursuer Cadre
+- Silent Sisterhood Grav-Rhino Transport -> Firebrand Cadre
+- Silent Sisterhood Grav-Rhino Transport -> Sanctioner Cadre
+- Silent Sisterhood Grav-Rhino Transport -> Expurgator Cadre
+- Solar Auxilia Chimera Transport -> Tactical Command Section
+- Solar Auxilia Chimera Transport -> Companion Sections
+- Solar Auxilia Chimera Transport -> Veletaris Command Section
+- Solar Auxilia Chimera Transport -> Veletaris Storm Section
+- Solar Auxilia Chimera Transport -> Veletaris Vanguard Section
+- Solar Auxilia Chimera Transport -> Line Command Section
+- Solar Auxilia Chimera Transport -> Rifle Sections
+- Solar Auxilia Chimera Transport -> Artillery Command Section
+- Solar Auxilia Chimera Transport -> Cyclops Demolition Section
+- Imperialis Militia Aurox Transport -> IM - Command Cadre
+- Imperialis Militia Aurox Transport -> IM - Rogue Psyker
+- Imperialis Militia Aurox Transport -> IM - Grenadier Squad
+- Imperialis Militia Aurox Transport -> IM - Reconnaissance Squad
+- Imperialis Militia Aurox Transport -> IM - Beastmasters
+- Imperialis Militia Aurox Transport -> IM - Fire Support Squad
+- Imperialis Militia Rhino Transport -> IM - Command Cadre
+- Imperialis Militia Rhino Transport -> IM - Rogue Psyker
+- Imperialis Militia Rhino Transport -> IM - Grenadier Squad
+- Imperialis Militia Rhino Transport -> IM - Reconnaissance Squad
+- Imperialis Militia Rhino Transport -> IM - Beastmasters
+- Imperialis Militia Rhino Transport -> IM - Fire Support Squad
+- Imperialis Militia Rhino Advancer -> IM - Command Cadre
+- Imperialis Militia Rhino Advancer -> IM - Rogue Psyker
+- Imperialis Militia Rhino Advancer -> IM - Grenadier Squad
+- Imperialis Militia Rhino Advancer -> IM - Reconnaissance Squad
+- Imperialis Militia Rhino Advancer -> IM - Beastmasters
+- Imperialis Militia Rhino Advancer -> IM - Fire Support Squad
+- Imperialis Militia Termite Assault Drill -> IM - Command Cadre
+- Imperialis Militia Termite Assault Drill -> IM - Rogue Psyker
+- Imperialis Militia Termite Assault Drill -> IM - Grenadier Squad
+- Imperialis Militia Termite Assault Drill -> IM - Reconnaissance Squad
+- Imperialis Militia Termite Assault Drill -> IM - Beastmasters
+- Imperialis Militia Termite Assault Drill -> IM - Fire Support Squad
+- Imperialis Militia Land Raider Proteus Carrier -> IM - Command Cadre
+- Imperialis Militia Land Raider Proteus Carrier -> IM - Rogue Psyker
+- Imperialis Militia Land Raider Proteus Carrier -> IM - Grenadier Squad
+- Legion Rhino Advancer: added alongside Rhino Transport in 14 places in 2022 - Legiones Astartes.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 2 places in 2022 - LA - Dark Angels.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 3 places in 2022 - LA - Emperor's Children.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 1 places in 2022 - LA - Iron Warriors.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 0 places in 2022 - LA - White Scars.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 4 places in 2022 - LA - Space Wolves.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 2 places in 2022 - LA - Imperial Fists.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 1 places in 2022 - LA - Night Lords.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 0 places in 2022 - LA - Blood Angels.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 0 places in 2022 - LA - Iron Hands.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 0 places in 2022 - LA - World Eaters.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 1 places in 2022 - LA - Ultramarines.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 1 places in 2022 - LA - Death Guard.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 2 places in 2022 - LA - Thousand Sons.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 1 places in 2022 - LA - Sons of Horus.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 1 places in 2022 - LA - Word Bearers.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 1 places in 2022 - LA - Salamanders.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 1 places in 2022 - LA - Raven Guard.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 1 places in 2022 - LA - Alpha Legion.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 0 places in 2022 - BG - Blackshields.cat
+- Legion Rhino Advancer: added alongside Rhino Transport in 0 places in Shattered Legions.cat
+- Rhino Castellan: added alongside Rhino Transport in 1 places in 2022 - LA - Iron Warriors.cat
+- Imperialis Militia Rhino Transport -> Imperialis Militia Ascendant Rogue Psyker (new unit)
+- Imperialis Militia Rhino Transport -> Enginseer Auxilia Detachment (new unit)
+- Imperialis Militia Rhino Advancer -> Imperialis Militia Ascendant Rogue Psyker (new unit)
+- Imperialis Militia Rhino Advancer -> Enginseer Auxilia Detachment (new unit)
+- Imperialis Militia Termite Assault Drill -> Imperialis Militia Ascendant Rogue Psyker (new unit)
+- Imperialis Militia Termite Assault Drill -> Enginseer Auxilia Detachment (new unit)
+- Imperialis Militia Land Raider Proteus Carrier -> Imperialis Militia Ascendant Rogue Psyker (new unit)
+
+## Deliberately skipped
+
+- Already in the repo, so not duplicated: Legion Terminator Saturnine Squad, Solar Auxilia Aethon Heavy Sentinel Squadron, Herax Battle-Automata Maniple, Ironstrider Ballistarii, Destroyer Company Rite of War.
+- Ingenium's Knight Dominus was added as **Knight Dominus (Liber Ingenium)** so it doesn't clash with your own Knight Dominus.
+- Liber Panoptica v5.3 missions, Decurion/Centurion/Praetorian game modes, and the community FAQ/errata/balance changes: not army-list data, so not applied. Its weapon profiles are used wherever a unit references them.
+- "Modifications to existing" Rites of War / Provenances / Cohort Doctrines, Solar Auxilia and Skitarii Warlord Traits, Imperatus psychic disciplines, Archaeotechnological Relics, the Questoris Crusader Host force org chart, and legion wargear pages that only add options to old units (e.g. Power Tulwars, Helfrost Pistol, Angelus Jump Pack) were not imported.
+
+## Known approximations (worth checking in New Recruit)
+
+- Datasheets were parsed automatically from the PDFs. Profiles, points, composition and options are faithful in the large majority of cases, but option *logic* is simplified: exchanges are modelled as one-of groups with the original weapon as default; "one in every N models" options are unit-level groups whose max scales with model count; two-item exchanges sometimes sit in the first item's group.
+- Options added to existing units are additive groups — they don't remove the weapon being exchanged.
+- Rule-like option text that couldn't be parsed cleanly sometimes appears as an odd choice name (e.g. `Option 1`, `Up to 9 Militia Wardens`).
+- Points for Legion Indomitus/Saturnine Centurion consul upgrades use the existing shared Legiones Consularis group's costs.
+- Legion Land Raider Tartaros is a 250-point HQ (Damocles 150 + 100 upgrade) rather than an upgrade of the Damocles.
+- Whispercutter isn't auto-offered as a transport (its eligibility is by unit type, not by name).
+
+### Rules created as stubs (named but not defined in the books)
+
+Beastmasters, Chosen Warrior, Cohort Doctrines, Command Protocols (Kill-Clade), Command Protocols (Skitarius), Corax's Shame, Deathshroud Retinue, Dirty Fighter, Ferromantic Deflector, Greuso Protocol, Household Retinue, Huscarl Retinue, Independent Character, Iron Bulwark, Legiones Astartes (X), Lords of the Night, Lordsbane, Master of the Shield Hosts, Moirax Talon, Order Exemplars, Provenance (Kinfolk Helots), Provenance (Survivors of the Dark Age), Provenance (Tainted Flesh), Silent Sisterhood (Chamber Militant is the same as that of, Techo-Arcana: Enginseer, Thanatar Maniple, Those Once Honoured, Void Shields (X), Warrants of Trade, Warriors of the Khenetai
+
+### Wargear created without a profile
+
+Achea Pattern Force Weapon, Aether-Fire Pistol, Age of Darkness rulebook, page 322), Airburst Shells) Fire Point (One Per Hull Arc, 4), Allarus Terminator Armour, Aquilan Shield, Aquilon Terminator Armour, Araneae Gigantis, Belleros Energy Cannon, Co-axial Autocannon, Combi-Weapon (Any Type), Conversion Destructor, Corvae Las-Pulser, Crocodylliad, Custodes Gyrfalcon Jetbike, Cyber-Carnivora Pack, Deep Strike, Demagogue, Domitar Battle-Automata Maniple, Dread Host, Earthshaker Cannon (with Earthshaker, Electrocoil Whip, Emissaries Imperatus, Encarmine Sword or Encarmine Axe, Enhanced Arachnus Blaze Cannon, Enhanced Data Tether, Eradication Beam Cannon, Ferromantic Deflector, Force Weapon, Frost Weapon (Frost Axe, Frost Sword, or Frost Claw), Godspear Warhead, Greater Annelid, Greater Possessed Auxilia, Heavy Flamer...................................................................... Free, Heavy Mesh Armour, Hydra's Spite, Iliastus Accelerator Cannon, Incendiary Shells, Karkinos, Kataphron Breacherplate, Kataphron Demiplate, Kinetic Destroyer, Kraken Penetrator Missile, Legion Spatha Attack Bike Sergeant, Legion Veteran Sergeant, Legion Warhawk Jump Packs, Macroacteniceride, Master-Crafted, Mauler Bolt Cannon Arrays, Mauler Hound, Militia Cavalry Mount, Militia Jet Pack, Militia Jet Pack (and the Light Sub-type), Militia Lieutenant, Missile Launcher with Eclipse Missiles, Module Slot, Mortar, Of the following: Frost Axe, Frost Sword, or Frost Claw, Option 1, Option 2, Ordinatus Dispersion Shield, Pater Consularis: Armistos, Pater Consularis: Chaplain, Pater Consularis: Forge Lord, Pater Consularis: Herald, Pater Consularis: Librarian, Pater Consularis: Master of Signals, Pater Consularis: Siege Breaker, Pathfinder, Phosphex Canister Shot, Phosphor Incendiary Missile, Plasma Warhead, Proteus Plasma Projector, Psi-Jammer, Psyk-Out Grenades, Pytherite Spear, Quad Launcher, Quad Launcher with Frag Shells, Reinforced Superstructure, Rhinox, Sabrefang, Sarumiat Battle-Automata Maniple, Shadow Keepers, Shatter Shells, Single Caedere Weapon (or a pair of Falax Blades), Single Psychic Discipline from the Core Psychic Discipline list, Single Surgical Augment (All Terata must have the same Augment), Solar Watch, Solarite Power Lance, Solutus Chem Missile, Sonic Shrieker Surgical Augment, Spiculus Bolt Launcher, Splinter Shells, Storm Eagle Missile, Sunfury Missile, Supercharged Reactor, Tactical Nuclear Warhead, Thermal Lance, Twin-Linked, Twin-Linked Adrathic Devastator, Twin-Linked Corvae Las-Pulser, Twin-Linked Graviton Ruinator, Twin-Linked Heavy Bolters, Twin-Linked Heavy Flamers, Twin-Linked Phosphor Cannon, Twin-Linked Plasma Culverin, Twin-linked Spiculus Bolt Launcher, Up to 1 additional Valdor Tank Destroyer, Up to 2 Pioneer Weapons Teams, Up to 9 Militia Wardens, Up to two additional Legion Whirlwinds, Up to two additional Malcador Heavy Tanks, Venatari Jump Harnesses, Venatarii Lance, Vengeance Launcher with Eclipse Missiles, Void Shield (1), Vortex Warhead, Wyvern

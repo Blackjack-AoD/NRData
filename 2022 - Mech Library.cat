@@ -1024,6 +1024,96 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
+      <selectionEntryGroups>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="f15d-6561-248c-b77d" name="Liber Panoptica: A Reaver Battle Titan may exchange its Carapace Moun…" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="29d4-c24e-0779-a93e" name="Carapace Mounted Inferno Gun" hidden="false" collective="false" import="true" targetId="aa57-fc73-86fe-217c" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Inferno Gun"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3a37-14cf-f8e4-89fb"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="9dbb-e9fb-8c85-d637" name="Carapace Mounted Volkite Eradicator" hidden="false" collective="false" import="true" targetId="4236-af52-314d-a510" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Volkite Eradicator"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2ee2-4324-6273-b9b1"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="28e0-27d5-e014-7029" name="Carapace Mounted Graviton Destructor" hidden="false" collective="false" import="true" targetId="de1e-d618-5593-3816" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Graviton Destructor"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5e5a-3979-fa90-a7ef"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="dcc4-fe25-4e81-b137" name="Carapace Mounted Vulcan Mega-Bolter" hidden="false" collective="false" import="true" targetId="b953-83d7-6cc1-5695" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Vulcan Mega-Bolter"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cd5b-e4d1-3000-4c4a"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="a93e-807a-107f-adf3" name="Carapace Mounted Plasma Blastgun" hidden="false" collective="false" import="true" targetId="c666-29f6-42da-2e07" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Plasma Blastgun"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0f3b-95fb-63ae-570a"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="c275-fb58-7650-f81b" name="Carapace Mounted Twin-Linked Turbo Laser Destructor" hidden="false" collective="false" import="true" targetId="f947-d7f1-40bd-f425" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Twin-Linked Turbo Laser Destructor"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="50d3-5624-72ec-ddae"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="9f79-662c-d690-e27c" name="Carapace Mounted Vortex Missile" hidden="false" collective="false" import="true" targetId="e5f5-1d5a-9efc-9734" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Vortex Missile"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5018-21b9-3a37-d2df"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3dd1-77d8-4289-b745" name="Warbringer Nemesis Titan" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
@@ -1368,6 +1458,52 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
+      <selectionEntryGroups>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="bcb6-4d8c-1be3-6109" name="Liber Panoptica:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="19cd-3376-67a9-bd29" name="Arm Mounted Ursus Claw" hidden="false" collective="false" import="true" targetId="e325-c025-fa30-a857" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Arm Mounted Ursus Claw"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8363-1803-eb3c-6bc0"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="29f1-1ef6-7e1f-16ba" name="Arm Mounted Volkite Eradicator" hidden="false" collective="false" import="true" targetId="4236-af52-314d-a510" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Arm Mounted Volkite Eradicator"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4c79-ac01-a52b-2d49"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="c001-bf75-1ad9-ff24" name="Arm Mounted Graviton Destructor" hidden="false" collective="false" import="true" targetId="de1e-d618-5593-3816" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Arm Mounted Graviton Destructor"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1230-10ce-3f17-423b"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="d737-baca-32e7-8da6" name="Warlord Battle Titan" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
@@ -1553,6 +1689,96 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
+      <selectionEntryGroups>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="31b4-e865-f20f-c04d" name="Liber Panoptica:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="1e03-8d67-c4c0-e84b" name="Carapace Mounted Twin-Linked Vulcan Mega-Bolters" hidden="false" collective="false" import="true" targetId="b953-83d7-6cc1-5695" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Twin-Linked Vulcan Mega-Bolters"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c248-1cb5-06d7-5501"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="0f5f-f2c1-e8ee-d5c5" name="Carapace Mounted Plasma Blastguns" hidden="false" collective="false" import="true" targetId="c666-29f6-42da-2e07" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Plasma Blastguns"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3ba2-456f-1efe-2464"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="43dd-8d4b-bedf-c7a1" name="Carapace Mounted Melta Cannons" hidden="false" collective="false" import="true" targetId="7a16-0e23-c633-c668" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Melta Cannons"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0328-5c75-d975-4d12"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="61e2-51dd-4aad-d5fa" name="Carapace Mounted Gatling Blasters" hidden="false" collective="false" import="true" targetId="12c4-10db-40e2-04c4" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Gatling Blasters"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e498-bbbc-b6e3-0b23"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="bdbd-ffd4-9301-a778" name="Carapace Mounted Vortex Missiles" hidden="false" collective="false" import="true" targetId="a9d5-2714-9da3-b69e" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Carapace Mounted Vortex Missiles"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6b95-07aa-cafc-d22c"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0c89-a578-47e3-c9e9" name="Liber Panoptica:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="7ee0-2b4d-0581-ef40" name="Arm Mounted Twin-Linked Graviton Ruinator" hidden="false" collective="false" import="true" targetId="eeab-aea7-7405-d646" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Arm Mounted Twin-Linked Graviton Ruinator"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ec21-4984-b6cb-5b56"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="8cb2-7235-fc34-9983" name="Acastus Knight Porphyrion" publicationId="bde1-6db1-163b-3b76" page="83" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
@@ -1776,6 +2002,58 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="3115-9954-55f4-c5f8" name="Liber Panoptica: The Acastus Knight Porphyrion may purchase:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="f578-d660-c87f-9d9c" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="858a-8c89-de11-2af6"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="69a3-8c0d-b808-186c" name="Liber Panoptica: following options:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="b6ea-06bf-4eba-2ecf" name="Two Hull (Front) Mounted Volkite Carronades" hidden="false" collective="false" import="true" targetId="1dd6-131a-0cbb-2682" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Two Hull (Front) Mounted Volkite Carronades"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="772d-416d-bfc6-694a"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="9147-6895-ab4a-946d" name="Two Hull (Front) Mounted Arkadia Plasma Array" hidden="false" collective="false" import="true" targetId="1544-8ad7-3b0a-3080" type="selectionEntry">
+              <ns0:modifiers>
+                <ns0:modifier type="set" field="name" value="Two Hull (Front) Mounted Arkadia Plasma Array"/>
+              </ns0:modifiers>
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d87a-d855-ef71-0824"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="add4-73dd-48c1-cb34" name="Household Ranks" hidden="false" collective="false" import="true" targetId="1b29-a58e-296c-3946" type="selectionEntryGroup"/>
@@ -1964,6 +2242,81 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
       <entryLinks>
         <entryLink import="true" name="Heedless Slaughter (Unit)" hidden="false" type="selectionEntry" id="6f45-1f64-3b35-2abe" targetId="7282-cf21-e30d-73fe"/>
       </entryLinks>
+      <selectionEntryGroups>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="d934-f3c0-9e92-cd6e" name="Liber Panoptica: Any Armiger Helverin in the Talon may purchase:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="38bf-df0f-2e6a-827a" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bc1d-4e6e-0809-aa59"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="d74f-583f-3cab-fe2a" name="Liber Panoptica:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="f1c1-a9c6-6a7b-9a4c" name="Punisher Chaincannon" hidden="false" collective="false" import="true" targetId="6464-bc99-3059-30f4" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f8f-83ac-987d-5c5f"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="0ce4-f84e-de8b-ef29" name="Hurricane Missile Pod" hidden="false" collective="false" import="true" targetId="091e-fc4e-fcfd-5601" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="66f4-4c55-8df2-db85"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="9bfd-c156-a45a-c617" name="Thermal Lance" hidden="false" collective="false" import="true" targetId="a144-7f52-9dd6-b019" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c9ed-1725-09ae-aad1"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="fa77-af8a-2c54-ec4d" name="Liber Panoptica:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="201f-2073-7b99-14da" name="Hyperion Multi-Launcher" hidden="false" collective="false" import="true" targetId="8c4c-551a-9ef4-bb12" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ef2c-d7ab-da50-8021"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="df92-71d6-bf1a-d62e" name="Armiger Warglaive Talon" publicationId="bde1-6db1-163b-3b76" page="76" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
@@ -2117,6 +2470,127 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
       <entryLinks>
         <entryLink import="true" name="Heedless Slaughter (Unit)" hidden="false" type="selectionEntry" id="530e-7511-951c-ef26" targetId="7282-cf21-e30d-73fe"/>
       </entryLinks>
+      <selectionEntryGroups>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="2252-6535-4c69-7e68" name="Liber Panoptica:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="03ff-62f2-076e-c927" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3397-67e1-78cb-b653"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="bd53-b61e-8efa-38a2" name="Liber Panoptica: Any Armiger Warglaive in the Talon may replace its R…" hidden="false" collective="false" import="true">
+          <ns0:constraints>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="56fb-921e-83d0-5ae6"/>
+          </ns0:constraints>
+          <ns0:entryLinks>
+            <ns0:entryLink id="8f10-2587-096f-fbf3" name="Armiger Breaker-Claw" hidden="false" collective="false" import="true" targetId="e469-da09-d395-287d" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d76f-5b07-35e2-0b75"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="41e0-5995-e152-fe58" name="Armiger Siege Maul" hidden="false" collective="false" import="true" targetId="0ea1-f71b-d1ad-a1ef" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aa56-ed30-e380-3c6c"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="25c9-0c57-076b-73f2" name="Armiger Harvest Scythe" hidden="false" collective="false" import="true" targetId="cf1f-f375-8cff-e79b" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="abe5-143f-b8a8-d1c9"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="c2cd-d1cf-12d1-2232" name="Armiger Stormwrought Warblade" hidden="false" collective="false" import="true" targetId="c943-97c8-3975-b86e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1b77-b7be-236c-ba35"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="0769-3e89-d156-0341" name="Liber Panoptica: Any Armiger Warglaive in the Talon may replace its T…" hidden="false" collective="false" import="true">
+          <ns0:constraints>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3753-3253-678a-43a0"/>
+          </ns0:constraints>
+          <ns0:entryLinks>
+            <ns0:entryLink id="ee7b-5c39-4282-cb22" name="Reaper Chainblade" hidden="false" collective="false" import="true" targetId="e06e-cc1c-01bc-e8c4" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e136-229b-6722-18b2"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="6729-773a-7685-1f59" name="Armiger Breaker-Claw" hidden="false" collective="false" import="true" targetId="e469-da09-d395-287d" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="129b-dfe7-0168-0c4a"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="6cbd-94ec-0870-b6c5" name="Flamestorm Cannon" hidden="false" collective="false" import="true" targetId="af97-b307-a484-4fbe" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2263-df9c-449e-760e"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="bcfb-e90d-4231-2475" name="Punisher Chaincannon" hidden="false" collective="false" import="true" targetId="6464-bc99-3059-30f4" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a111-9afe-96f4-5fae"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="32c6-5ac1-efd1-4c6e" name="Gravis Plasma Cannon" hidden="false" collective="false" import="true" targetId="32ad-6250-29c7-5466" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3365-9d41-51d0-e8e5"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="f971-ef52-5344-0b26" name="Knight Acheron" publicationId="bde1-6db1-163b-3b76" page="82" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
@@ -2381,6 +2855,25 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             <entryLink import="true" name="Ionic lash" hidden="false" type="selectionEntry" id="8681-fb80-79a9-9905" targetId="23cf-fac2-4878-aeff"/>
           </entryLinks>
         </selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="bf5e-a7cb-4706-bec5" name="Liber Panoptica: The Knight Questoris may purchase:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="810e-e35b-ede6-9b05" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="46da-d41d-e967-e17c"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
       </selectionEntryGroups>
       <categoryLinks>
         <categoryLink targetId="437f-7773-a0d0-6061" id="9c09-e1f6-c364-8cb8" primary="false" name="Knight Sub-type"/>
@@ -2661,6 +3154,25 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             <entryLink import="true" name="Ionic lash" hidden="false" type="selectionEntry" id="3ec7-6093-8bb2-a08c" targetId="23cf-fac2-4878-aeff"/>
           </entryLinks>
         </selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="870f-4f94-5a34-ad43" name="Liber Panoptica: The Knight Castigator may purchase:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="1813-8216-fc01-63d1" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d000-9597-9ab4-26d5"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
       </selectionEntryGroups>
       <categoryLinks>
         <categoryLink targetId="437f-7773-a0d0-6061" id="ef18-a873-c9ac-c547" primary="false" name="Knight Sub-type"/>
@@ -2928,6 +3440,25 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             <entryLink import="true" name="Ionic lash" hidden="false" type="selectionEntry" id="2f87-51c-8b52-2129" targetId="23cf-fac2-4878-aeff"/>
           </entryLinks>
         </selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="b82b-8333-ddff-1070" name="Liber Panoptica: The Knight Lancer may purchase:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="f6a9-4767-a1c5-ac10" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fe2c-9545-df3d-082a"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
       </selectionEntryGroups>
       <categoryLinks>
         <categoryLink targetId="437f-7773-a0d0-6061" id="cf43-9ff1-8b7f-da37" primary="false" name="Knight Sub-type"/>
@@ -3180,6 +3711,82 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             <entryLink id="e054-aa4f-7961-930f" name="Twin-Linked Icarus Autocannon" hidden="false" collective="false" import="true" targetId="bd87-e395-1602-d73a" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="ca9b-b796-0bdd-def4" name="Liber Panoptica:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="6b8d-e569-fcbb-7796" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f275-c0a4-b0cd-7277"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="3c30-d728-5e29-6769" name="Liber Panoptica: The Knight Questoris may exchange an Arm Mounted Rea…" hidden="false" collective="false" import="true">
+          <ns0:constraints>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c2ea-6437-8940-a89b"/>
+          </ns0:constraints>
+          <ns0:entryLinks>
+            <ns0:entryLink id="bf83-abe1-dfda-2838" name="Laser Lance" hidden="false" collective="false" import="true" targetId="4562-c5bc-59bb-426e" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e468-6133-b305-ea4f"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="1fb3-7b9a-c1e8-375b" name="Questoris Breacher Maul" hidden="false" collective="false" import="true" targetId="47ef-7e7f-c4e0-4e47" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7ec1-f4ce-e151-16f1"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+              </ns0:costs>
+            </ns0:entryLink>
+            <ns0:entryLink id="72c5-c74a-a400-9939" name="Draconis Glaive" hidden="false" collective="false" import="true" targetId="915d-e9d0-24e5-324a" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2765-5298-16dc-efa2"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
+        <ns0:selectionEntryGroup xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="3788-23c8-0e10-1476" name="Liber Panoptica: following Arm Mounted weapon:" hidden="false" collective="false" import="true">
+          <ns0:entryLinks>
+            <ns0:entryLink id="62b7-4f59-9429-33a7" name="Dual Vulcanis Blades" hidden="false" collective="false" import="true" targetId="0a8f-13bf-9a50-2dc6" type="selectionEntry">
+              <ns0:constraints>
+                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b0d1-882a-d248-ba36"/>
+              </ns0:constraints>
+              <ns0:costs>
+                <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </ns0:costs>
+            </ns0:entryLink>
+          </ns0:entryLinks>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="207f-a6a9-6823-2423" name="Household Ranks" hidden="false" collective="false" import="true" targetId="1b29-a58e-296c-3946" type="selectionEntryGroup"/>
@@ -9459,6 +10066,26 @@ abomination blades for +10 points per model.</description>
             </modifier>
           </modifiers>
         </selectionEntry>
+        <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="b142-b390-f0df-6d8a" name="Skitariiax-Primus" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="87">
+          <ns0:constraints>
+            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c2a3-c5d1-e418-9b49"/>
+          </ns0:constraints>
+          <ns0:rules>
+            <ns0:rule id="b50f-1913-8b24-0e50" name="Skitariiax-Primus" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="87">
+              <ns0:description>Although almost unspeakably rare, there were recorded instances of particularly militant forge worlds and their resident Skitarii Cohorts growing so intertwined that some Skitarii began to travel a more learned path of Techno-Arcana than ordinarily seen. These Skitarii were revered by their brethren as they climbed the complex social, political, and dogmatic ladders of Mechanicum society, eventually rising as Tech-Lords; some of the only of their kind to reach the esteemed rank of Magos. An Archmagos Prime may select this option instead of the Orders of Higher Techno-Arcana upgrades found elsewhere. A model with this Special Rule gains the Skitariiax-Protectorate and Data Inviolate Special Rules. Skitariiax-Protectorate The Archmagos Prime gains the Datasphere Uplink, Command Node, and Feel No Pain (5+) Special Rules. They also gain the Skitarii Unit Sub-Type. A Detachment which contains an Archmagos Prime with the Skitariiax-Primus Order of Higher Techno-Arcana must have its Compulsory Troops Choices composed of Skitarii Ranger Cohorts or Skitarii Vanguard Cohorts. In addition, any Triaros Armoured Conveyors or Tech-Priest Auxilia units taken in a Detachment which contains an Archmagos Prime with the Skitariiax-Primus gain the Datasphere Uplink Special Rule. Data Inviolate When selecting the Datasphere Uplink Protocols to use before the battle begins, you may select two instead of the normal one permitted; you may activate both during the battle, but these may not be activated during the same Game Turn. You cannot select the same protocol twice.</ns0:description>
+            </ns0:rule>
+          </ns0:rules>
+          <ns0:costs>
+            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </ns0:costs>
+          <ns0:modifiers>
+            <ns0:modifier type="set" value="true" field="hidden">
+              <ns0:conditions>
+                <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </ns0:conditions>
+            </ns0:modifier>
+          </ns0:modifiers>
+        </ns0:selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
     <selectionEntryGroup id="bd27-d2a1-da2b-f649" name="Cybertheurgic Arcana" publicationId="bde1-6db1-163b-3b76" page="94" hidden="false" collective="false" import="true">
