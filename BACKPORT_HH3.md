@@ -107,6 +107,13 @@ These are in the game system's *Rites of War* group. They are hidden unless both
   * The six Dark Angels Wing detachments (= the 2e Hexagrammaton rites), Dreadnought Talon (≈ Fury of the Ancients), Recon Demi-Company (≈ Recon Company), Techmarine Covenant, Primacy Wing (likely the 3e Maru Skara).
 * **Whole 3e subsystems, not ported:** Prime Advantages, Gambits, Assets, Cybertheurgic Rites, the reworked psychic disciplines, and the Mechanicum/SA/Militia/Custodes/Knight detachments. 2e has no Rite of War slot for those armies.
 
+## Toggle housekeeping for content already on `main`
+
+* **3rd Edition Units:** Saturnine Dreadnought Talon, and the disintegrator rifle, blaster and heavy disintegrator options on the Veteran Squad. The Veteran Assault Squad is now linked into every Legion (plus Blackshields and Shattered Legions) as an Elites choice, and shows when 3rd Edition Units is on.
+* **40k Units:** Onager Dunecrawler Talon, Sydonian Dragoon, Sicarian Infiltrators, Venomcrawler.
+* **Liber Panoptica:** Herax Battle-Automata Maniple, Accipiter Pattern-Automata Squadron.
+* Toggle defaults are unchanged.
+
 ## Known gaps / to-do
 
 * All costs and the 15 Rites of War need playtesting.

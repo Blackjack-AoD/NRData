@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="c247-da79-1654-d39e" name="Mechanicum" revision="61" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue" publicationId="3886-76e5-438f-159f">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="c247-da79-1654-d39e" name="Mechanicum" revision="62" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue" publicationId="3886-76e5-438f-159f">
   <entryLinks>
     <entryLink id="29c6-0ec7-0162-e817" name="Mechanicum" hidden="false" collective="false" import="false" targetId="ddf5-d792-3146-6e9a" type="selectionEntry">
       <modifiers>
@@ -7247,6 +7247,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
       </costs>
     </selectionEntry>
     <selectionEntry id="a7dc-8ecb-c2dc-39b6" name="Onager Dunecrawler Talon" publicationId="e1ebd931--pubd1e17749" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="1e8b-bbba-e168-86b1" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <selectionEntries>
         <selectionEntry id="9789-6109-d93b-962b" name="Onager Dunecrawler" publicationId="e1ebd931--pubd1e17749" hidden="false" collective="false" import="true" type="model">
           <constraints>
@@ -7476,6 +7483,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Sydonian Dragoon" hidden="false" id="77b8-0325-d1bf-1cc6" publicationId="e1ebd931--pubd1e17749">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="1e8b-bbba-e168-86b1" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Sydonian Dragoon" hidden="false" id="6ee3-340e-b341-9e4d">
           <costs>
@@ -7600,6 +7614,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
       </profiles>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Sicarian Infiltrators" hidden="false" id="f583-4035-8639-1a0a" publicationId="e1ebd931--pubd1e17749">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="1e8b-bbba-e168-86b1" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Sicarian Infiltrator" hidden="false" id="4aa8-9756-c50b-88a7">
           <profiles>
@@ -7944,6 +7965,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <entryLinks>
         <entryLink import="true" name="Ruinous Cybernetica" hidden="false" id="967d-c5b6-7cfe-4775" type="selectionEntry" targetId="c7f4-8f4e-f31d-5323"/>
@@ -8101,6 +8127,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
               </conditions>
             </conditionGroup>
           </conditionGroups>
+        </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
         </modifier>
       </modifiers>
       <entryLinks>

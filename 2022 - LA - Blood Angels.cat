@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="cd4d-8765-5387-8409" name="LA -  IX: Blood Angels" revision="64" battleScribeVersion="2.03" authorName="Jon K &quot;Alphalas&quot;" authorContact="Twitter: Alphalas_ Discord: Alphalas#8789" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="cd4d-8765-5387-8409" name="LA -  IX: Blood Angels" revision="65" battleScribeVersion="2.03" authorName="Jon K &quot;Alphalas&quot;" authorContact="Twitter: Alphalas_ Discord: Alphalas#8789" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="1900-3f09-f47b-bed2" name="Praetor" hidden="false" collective="false" import="false" targetId="03be-5d55-d05a-771d" type="selectionEntry">
       <comment>template_id_5798-3fc7-4d4c-ad41</comment>
@@ -3126,6 +3126,13 @@
     <entryLink import="true" name="Veteran Breacher Squad" hidden="false" id="18f4-69f0-1d81-aea8" type="selectionEntry" targetId="d79d-f5a4-7ac5-a64a">
       <categoryLinks>
         <categoryLink targetId="7aee-565f-b0ae-294e" id="c58f-bf00-6148-68d8" primary="true" name="Elites:"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="c60a-3484-ec76-8ac8" name="Veteran Assault Squad" hidden="false" collective="false" import="true" targetId="9610-7f5e-00aa-54d2" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="69f1-7edd-33b5-f22c" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="a299-3dc1-226b-e4d4" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+        <categoryLink id="8895-02f6-0c4d-67c9" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="f69f-a63d-d0a4-e2fa" name="Augur Command and Control Squad" hidden="false" collective="false" import="true" targetId="96d4-c471-34ee-9d22" type="selectionEntry">
