@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" name="BlackJack AoD" revision="14" battleScribeVersion="2.03" type="gameSystem">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" name="BlackJack AoD" revision="17" battleScribeVersion="2.03" type="gameSystem">
   <publications>
     <publication name="Github" hidden="false" id="4ccbb79d-4a99-4828-af69-e600b4c38743" publisherUrl="https://github.com/Blackjack-AoD/NRData" shortName="Blackjack-AoD/NRData"/>
     <publication id="e77a-823a-da94-16b9" name="Warhammer: The Horus Heresy - Age of Darkness Rulebook" shortName="Main Rules" publicationDate="June 2022"/>
@@ -3055,6 +3055,12 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
         <categoryLink id="eec3-bfaa-9984-36f1" name="Fortification:" hidden="false" targetId="a24f-12d8-36c1-f477" primary="true"/>
         <categoryLink targetId="9f1e-fbf0-3032-32fe" id="fd14-fe07-a8d1-6de3" primary="false" name="Building Sub-type"/>
         <categoryLink targetId="3eeb-b4b8-3d85-245a" id="3e79-3259-21e-6162" primary="false" name="Emplacement Sub-type"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="5f47-cb4c-0d74-24ca" name="Aegis Defense Line" hidden="false" collective="false" import="true" targetId="2bc8-db4b-384c-1749" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="3f87-0901-2800-0379" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="2f23-79a3-3ef1-56bb" name="Fortification:" hidden="false" targetId="a24f-12d8-36c1-f477" primary="true"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
@@ -14873,6 +14879,1033 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
+    <selectionEntry id="2bc8-db4b-384c-1749" name="Aegis Defense Line" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry id="4ced-ce8c-3f97-b4b8" name="Aegis Defence Line" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e480-be7f-9a5f-a773" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f2b5-9c73-1d71-41cf" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="79aa-875f-5fa0-29ab" name="Aegis Defence Line" hidden="false" typeId="eeec-bde3-8ee4-35b0" typeName="Fortification">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="61e0-0fff-1638-759c">Fortification (Building)</characteristic>
+                <characteristic name="BS" typeId="728e-b496-e2b2-ca81">-</characteristic>
+                <characteristic name="Front" typeId="d8de-057f-70b2-4a08">11</characteristic>
+                <characteristic name="Side" typeId="bf04-0a1d-3347-3320">11</characteristic>
+                <characteristic name="Rear" typeId="5915-639f-15d6-230e">11</characteristic>
+                <characteristic name="HP" typeId="3ec4-e581-338c-dfb1">2</characteristic>
+                <characteristic name="Transport Capacity" typeId="6faf-828d-4a08-151d">-</characteristic>
+                <characteristic name="Fire Points" typeId="9d06-02d5-cc06-9698">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <rules>
+            <rule id="fbe7-b1be-d96f-5119" name="Armoured Platform" hidden="false">
+              <description>Models may move onto and end their move on top of this fortification, treating it as Difficult Terrain that grants a 5+ cover save. Line of sight may be drawn into and out of the platform but not through it.</description>
+            </rule>
+            <rule id="d87d-4f0d-2517-b4ee" name="Aegis Barricade" hidden="false">
+              <description>Barricades are not models: they have no characteristics, cannot be targeted or damaged and remain in play if their Core Platform is destroyed. They count as Difficult Terrain and do not block line of sight. Each barricade must be deployed touching a Core Platform or another barricade in a chain linked to a Core Platform. Infantry and Monstrous Creatures in base contact with a barricade gain a 5+ cover save.</description>
+            </rule>
+          </rules>
+          <selectionEntries>
+            <selectionEntry id="556a-90e4-22b1-8ac4" name="Core Platform" hidden="false" collective="false" import="true" type="upgrade">
+              <modifiers>
+                <modifier type="set" field="99fc-d0bc-f24f-5845" value="2">
+                  <conditions>
+                    <condition field="selections" scope="unit" value="1" shared="true" includeChildSelections="true" childId="1088-60ff-2687-e494" type="atLeast"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="9421-ebde-b965-dc11" value="2">
+                  <conditions>
+                    <condition field="selections" scope="unit" value="1" shared="true" includeChildSelections="true" childId="1088-60ff-2687-e494" type="atLeast"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="99fc-d0bc-f24f-5845" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9421-ebde-b965-dc11" type="max"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="674e-2395-19b0-0bdc" name="Barricades" hidden="false" collective="false" import="true" type="upgrade">
+              <modifiers>
+                <modifier type="set" field="6338-12cf-f195-dfa2" value="12">
+                  <conditions>
+                    <condition field="selections" scope="unit" value="1" shared="true" includeChildSelections="true" childId="1088-60ff-2687-e494" type="atLeast"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="2c32-e2f3-c927-bbe5" value="12">
+                  <conditions>
+                    <condition field="selections" scope="unit" value="1" shared="true" includeChildSelections="true" childId="1088-60ff-2687-e494" type="atLeast"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6338-12cf-f195-dfa2" type="min"/>
+                <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2c32-e2f3-c927-bbe5" type="max"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="1088-60ff-2687-e494" name="Additional Core Platform and 6 more Barricades" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="070e-8734-1faf-d517" type="max"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <categoryLinks>
+            <categoryLink id="3864-81f8-2ea4-c7cb" name="Fortification:" hidden="false" targetId="a24f-12d8-36c1-f477" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="c5bb-35ea-eb74-b00a" name="Fortification:" hidden="false" targetId="a24f-12d8-36c1-f477" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="70"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="8f96-d225-a700-0c73" name="Heavy chainaxe" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="8516-6443-6fff-69fb" name="Heavy chainaxe" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+3</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Shred</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="fef0-1d3e-b84d-a0d9" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Shred (6+)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="dac7-ce24-55b2-688f" name="Vexilla" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="457a-1984-0bdd-534d" name="Vexilla" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">When working out combat resolution, add +1 to the controlling player's total for each unit in the combat that contains a model with a vexilla.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="b6cd-deac-c4ed-849c" name="Destroyer Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="f3c0-7523-fb02-64f1" name="Rad Missile" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">24&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 2, Poisoned (2+), Fleshbane</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="e489-9dfb-8124-f774" name="Poisoned (X)" hidden="false" targetId="e70e-23ea-3251-0edb" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Poisoned (2+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="5c74-0f0a-1598-0ba7" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3c13-63ac-7f4e-8110" name="Warpfire Mantle" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="f1f3-9471-4dc8-0de0" name="Warpfire Mantle" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">At the end of any Shooting phase in which a unit containing models with warpfire mantles passed at least one armour or invulnerable save against a Shooting Attack, every other unit within 8&quot; (other than units with warpfire mantles) must take a Toughness test; each unit that fails suffers D3 Strength 4, AP 2 hits.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="8207-de61-cdc2-e505" name="Saturnine Teleport Synchroniser" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="9818-d6b5-5b6d-90ad" name="Saturnine Teleport Synchroniser" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">A model with a Saturnine teleport synchroniser that is in Reserves has the Deep Strike special rule if its unit has been joined by a model with a Saturnine teleportation transponder.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="fab2-efd8-d248-0e26" name="Paired Saturnine Disruption Fists" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="d5b5-6904-4e61-1abd" name="Paired Saturnine Disruption Fists" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Brutal (2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3ff4-1115-de19-46e0" name="Servo-harness" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="9773-b263-1b4b-d2d3" name="Servo-harness" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+3</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="6394-e48b-e00d-959d" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="50a8-fa95-a5b9-c5ad" name="Purge Incinerator" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="6991-ed96-cacb-e49a" name="Purge Incinerator" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Breaching (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="1524-fa49-ae15-97a0" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e40e-3374-8f9e-f92a" name="Pair of power blades" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="203c-00a1-c03a-b532" name="Pair of power blades" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (5+), Shred</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="a5c5-a5ea-3c98-1215" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (5+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="3028-986f-dab8-65f9" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Shred (5+)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="597f-5935-f930-ebee" name="Rad Charges" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="0fc7-3cfa-0fbb-3b42" name="Rad Charges" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">8&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Fleshbane</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="ff85-96d1-c624-58c9" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="ffae-2626-8431-540e" name="Haywire grenades" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="ae3a-864d-e0da-c629" name="Haywire grenades" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">8&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Concussive (1)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="0814-cbf9-48ac-b7a2" name="Concussive (X)" hidden="false" targetId="7ce5-1bfb-64e6-f826" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Concussive (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="36fd-a07a-8c83-3d41" name="Voltlock handgun" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="4688-b066-4696-9319" name="Voltlock handgun" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">10&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Pistol 1, Deflagrate</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="efaa-693f-2576-dcb9" name="Deflagrate" hidden="false" targetId="60bc-f79a-67ae-be4f" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="eac7-b277-8972-6c62" name="Voltlock arquebus" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="22de-67e5-be7e-04dc" name="Voltlock arquebus" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">20&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 2, Deflagrate</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="cfc4-abec-ed27-39a4" name="Voltlock arquebus" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="9c5b-815a-c738-bae6" name="Deflagrate" hidden="false" targetId="60bc-f79a-67ae-be4f" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="1599-7a1b-d20e-11b4" name="Auctorit sceptre" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="d5e3-7c7d-a674-de56" name="Auctorit sceptre" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (6+), Icon of Authority</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="ecc7-7e61-8851-4c12" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+        <infoLink id="718e-e4e8-2b96-3555" name="Icon of Authority" hidden="false" targetId="5228-c1b6-7ad9-12b9" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="9045-c8d4-bcb6-f5aa" name="Phase claw" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="d6b0-0c3f-3a47-cd94" name="Phase claw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+3</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Rending (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="b53e-cc55-5e19-236b" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="77b1-c843-f2e7-a42d" name="Razorclaw" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="216b-e523-bac9-d565" name="Razorclaw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (6+), Breaching (6+), Fleshbane</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="8277-5261-cdf9-0c37" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+        <infoLink id="cfb2-84f7-186f-1851" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+        <infoLink id="dd97-89cf-d18e-8a96" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="fba5-3dcb-56b1-4f7d" name="Hooklash" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="ebbe-6870-d6db-5abe" name="Hooklash" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Fleshbane</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="21a3-ad3d-2ed6-e148" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e0fb-d0ec-5484-fd00" name="Totem of Dominion" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="82da-fd5f-3262-2b14" name="Totem of Dominion" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">A Daemon unit that includes a model with a Totem of Dominion that would fail a Morale check may instead choose to suffer a single Wound, with no saves of any kind allowed, and pass the test.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6988-35e3-81e4-8e78" name="Storm Maul" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="98d4-28a0-7edf-a82b" name="Storm Maul" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Breaching (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="2670-4d79-245c-ca06" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="19f6-9b83-fbb7-db50" name="Breaching shotgun" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="ed9a-9970-e2b9-b490" name="Breaching shotgun" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">10&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Concussive (1)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="7885-4d8a-05e5-5f68" name="Concussive (X)" hidden="false" targetId="7ce5-1bfb-64e6-f826" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Concussive (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="2000-7209-1fde-2b43" name="Shock maul" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="4abe-7fb6-ed86-291c" name="Shock maul" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6044-c713-2c7f-e9cc" name="Tainted implements" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="feda-0ba1-f8e9-1847" name="Tainted implements" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="2577-3379-37f4-437f" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Rending (6+)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="8fde-d7e8-fbc8-2cf4" name="Militia longrifle" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="9218-574b-b1ec-f554" name="Militia longrifle" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Breaching (6+), Sniper, Pinning</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="b3cd-b219-2647-1ca8" name="Needle rifle" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="4f9a-5ca5-90d1-ad42" name="Needle rifle" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">2</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Poisoned (2+), Sniper, Breaching (6+), Pinning</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7d55-d31a-3ce1-6fed" name="Mining laser" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="23cd-29aa-d311-6755" name="Mining laser" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">6&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3bc5-cb6e-2d9d-7c04" name="Seismic cannon" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="8ae9-985e-8b3b-8a03" name="Seismic cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Breaching (6+), Concussive (1)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="66e7-2dcc-c3e1-35e2" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="7db4-762c-1344-453e" name="Concussive (X)" hidden="false" targetId="7ce5-1bfb-64e6-f826" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Concussive (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="0c9e-f82e-1c13-0b40" name="Webber" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="763f-0ac7-e556-a223" name="Webber" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Pinning</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="6186-f56f-a964-ac8c" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Pinning (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7206-1d96-a62a-ab79" name="Heavy mining laser" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="b044-a257-1504-c217" name="Heavy mining laser" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">9&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="1f66-10df-48ca-b1b5" name="Heavy seismic cannon" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="07aa-c5b7-558b-b493" name="Heavy seismic cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Breaching (5+), Concussive (1)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="4d2d-8cf5-56a6-076f" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (5+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="ea0a-b4ce-a588-f364" name="Concussive (X)" hidden="false" targetId="7ce5-1bfb-64e6-f826" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Concussive (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="cf96-606d-6f63-1923" name="Twin seismic cannon" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="f368-3d6f-1fbb-5bb4" name="Twin seismic cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Breaching (6+), Concussive (1)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="fd6e-4ce1-7ec6-416a" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="d67a-bfe2-015e-20a0" name="Concussive (X)" hidden="false" targetId="7ce5-1bfb-64e6-f826" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Concussive (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="facb-d50b-dc1f-1766" name="Sentinel chainblade" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="e39d-7f82-b828-e0c6" name="Sentinel chainblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Reaping Blow (2), Shred</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="f41c-b8ef-74ca-4c95" name="Reaping Blow (X)" hidden="false" targetId="bd8c-4f52-d682-1b40" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Reaping Blow (2)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="1f8e-047d-a697-b45e" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Shred (5+)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="547a-bd10-5127-4e52" name="Vaultsword" hidden="false" collective="false" import="true" type="upgrade">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3b70-b80e-5e1e-82ad" type="min"/>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="69e8-9b8d-b9c9-67b1" type="max"/>
+      </constraints>
+      <profiles>
+        <profile id="3a4d-7ae8-b42c-9585" name="Vaultsword" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Duellist's Edge (1), Precision Strikes (4+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="bed1-ce92-012c-3358" name="Duellist’s Edge (X)" hidden="false" targetId="7bf3-86ce-04c2-e6ba" type="rule"/>
+        <infoLink id="01a1-8243-2dc8-74a4" name="Sniper" hidden="false" targetId="9cd8-e726-5dbe-b106" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="c004-ac32-8304-fbcf" name="Neutronium cascade mine" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="5c0e-fc83-bcf2-6797" name="Neutronium cascade mine" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Armourbane (Melee), Annihilation Cascade (9), Detonation, Brutal (2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="2b3c-3e6e-3c23-49b1" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule"/>
+        <infoLink id="c7d0-0c0f-32ae-3595" name="Annihilation Cascade (X)" hidden="false" targetId="0a1a-80ba-9a1a-b780" type="rule"/>
+        <infoLink id="5123-30bf-2d51-4199" name="Detonation" hidden="false" targetId="8a47-9fc5-16fb-b46e" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="0385-9b61-1f90-f0a0" name="Kinetic destroyer" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="52fa-d900-6db1-3604" name="Kinetic destroyer" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 3, Breaching (5+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="660f-88e4-e407-4b53" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (5+)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="05d1-e658-322e-df5b" name="Razorclaws" hidden="false" collective="false" import="true" type="upgrade">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ebaf-9c76-4616-1cda" type="min"/>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="92df-f3a5-1c24-1a23" type="max"/>
+      </constraints>
+      <profiles>
+        <profile id="c0fe-9f6d-c834-1dfd" name="Razorclaws" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (6+), Breaching (6+), Fleshbane</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="114a-ee80-79a0-3787" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+        <infoLink id="68e9-0457-7cec-bc5b" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+        <infoLink id="30e2-591d-f6a0-d469" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5f4f-225b-e9ce-4a1d" name="Daemon claws" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="50e9-2de9-7ddf-b771" name="Daemon claws" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Shred</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="4dea-1b21-143d-bf45" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="13db-210d-f55b-711d" name="Infernal blade" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="ef03-b365-aa02-511c" name="Infernal blade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="94aa-a4d9-b617-8ae0" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="ad03-720e-83d2-c70e" name="Infernal lance" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="9ffa-f38a-9677-aaa1" name="Infernal lance" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="da1f-0f54-0437-3362" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="327f-da86-9ac5-ebbc" name="Mole mortar" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="6ed1-2bd6-1106-6faf" name="Mole mortar" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Barrage, Armourbane (Ranged), Pinning, Subterranean Blast</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="2ca3-9bd4-77c1-a89c" name="Barrage" hidden="false" targetId="7255-b5ee-c3f4-3037" type="rule"/>
+        <infoLink id="9044-2283-a744-1247" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule"/>
+        <infoLink id="d1b8-17a7-558a-3a61" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="a9fc-1815-163e-da79" name="Charonite blade" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="5671-39d0-b2d6-d987" name="Charonite blade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (6+), Reaping Blow (2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="d497-5992-c779-941c" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="6451-2eec-71c6-061e" name="Reaping Blow (X)" hidden="false" targetId="bd8c-4f52-d682-1b40" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="0915-6e33-5dd0-bb4c" name="Charonite crusher" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="684f-3f89-6d22-0b49" name="Charonite crusher" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Armourbane (Melee), Sunder</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="7a97-a73d-60bc-cba3" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule"/>
+        <infoLink id="bd2c-c567-8258-1d7c" name="Sunder" hidden="false" targetId="20e2-75cf-bc16-cd8f" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d1d6-534b-3cb6-6e40" name="Charonite shredder" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="f7c2-45ca-1f9d-2683" name="Charonite shredder" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Shred, Rending (4+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="6616-ff38-21c9-2504" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
+        <infoLink id="40a7-0646-de87-56b5" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5f88-60c9-0015-a7fe" name="Siege mortar" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="07b4-afee-b74c-a3f9" name="Siege mortar" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5&quot;), Barrage, Breaching (6+), Pinning</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4371-42e9-9ca8-486d" name="Heavy quad launcher" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="bf0f-24c9-0fe8-da36" name="Heavy quad launcher" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 4, Barrage, Armourbane (Ranged), Breaching (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="25f4-8dd6-6f68-98b9" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule"/>
+        <infoLink id="9bc1-a1ac-4d2a-e54d" name="Barrage" hidden="false" targetId="7255-b5ee-c3f4-3037" type="rule"/>
+        <infoLink id="c798-9484-92f1-6153" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7fce-ba9d-714a-f8c9" name="Heavy rocket bombard" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="412e-1322-97a7-b9c7" name="Heavy rocket bombard" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Massive Blast (7&quot;), Barrage, Pinning</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="7777-6129-acd8-9c2e" name="Barrage" hidden="false" targetId="7255-b5ee-c3f4-3037" type="rule"/>
+        <infoLink id="3b2a-33e0-9646-c0c8" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="b2c0-143f-c2b0-1efa" name="Heavy industrial weapon" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="4169-71d9-aaa5-b497" name="Heavy industrial weapon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">x2</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Specialist Weapon, Sunder</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="d6eb-5a33-6482-0689" name="Sunder" hidden="false" targetId="20e2-75cf-bc16-cd8f" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5dc4-f2de-868c-d4da" name="Neutron wave battery" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="1671-2f47-1c52-f5ce" name="Neutron wave battery" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">120&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">12</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 4, Armourbane (Ranged), Concussive (1), Sunder</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="3f13-9b02-6c59-03f8" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule"/>
+        <infoLink id="ff7a-39a4-dc36-3933" name="Concussive (X)" hidden="false" targetId="7ce5-1bfb-64e6-f826" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Concussive (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup id="4a48-4935-246d-0c2e" name="Legion" hidden="false" collective="false" import="true">
@@ -18830,6 +19863,520 @@ Detachment.
               </conditions>
             </modifier>
           </modifiers>
+        </selectionEntry>
+        <selectionEntry id="f233-07d5-08b5-25b7" name="Atramentar Hunt (NL)" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b28b-71f7-e4f4-8f9c" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c0df-c1fa-5ddc-9ee5" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="b352-f511-ad34-de0b" name="Atramentar Hunt" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Apex - Atramentar Hunt&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Legion Terminator Squads (Cataphractii or Tartaros) and Atramentar Squads may be taken as Troops choices in a Detachment using this Rite of War.
+• Models with the Legiones Astartes (Night Lords) special rule and Terminator Armour in this Detachment gain the Fear (1) special rule.
+• One Terminator unit in this Detachment may be deployed using the Deep Strike rules and does not scatter if it arrives within 12&quot; of an enemy unit that is Falling Back or Pinned.
+Limitations
+• The Detachment must include a Command Squad in Cataphractii or Tartaros Terminator Armour.
+• At least two compulsory Troops choices must be Terminator Squads or Atramentar Squads.
+• The Detachment may not include any Fast Attack choices.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="dd6b-98db-2289-64a9" name="Exalted Conclave (WB)" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9dbf-0760-d7ae-f125" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c0df-c1fa-5ddc-9ee5" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="b13d-0bf9-ddd2-f6ac" name="Exalted Conclave" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Apex - Exalted Conclave&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Gal Vorbak Squads and Phraetus Anointed Conclaves may be taken as Troops choices.
+• Infantry units with the Legiones Astartes (Word Bearers) special rule in this Detachment gain the Zealot special rule while within 12&quot; of a Chaplain, Dark Apostle or Diabolist consul.
+Limitations
+• Traitor allegiance only.
+• The Detachment must include at least two Elites choices.
+• The Detachment may not include any Lords of War or models with the Super-heavy sub-type.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="d851-4cde-4ab8-a62a" name="Medusan Vanguard (IH)" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="bfc9-c99c-bf8a-3917" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c0df-c1fa-5ddc-9ee5" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="9b4b-b743-3b50-d3fd" name="Medusan Vanguard" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Apex - Medusan Vanguard&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Gorgon Terminator Squads and Medusan Immortals Squads may be taken as Troops choices.
+• A Praevian consul in this Detachment and any Dreadnought or Automata unit within 6&quot; of him gains the Feel No Pain (6+) special rule.
+Limitations
+• The army must include Ferrus Manus or a Centurion/Praetor with the Iron-Father consul upgrade as its Warlord.
+• The Detachment must include a Praevian consul and at least one Dreadnought.
+• Units in this Detachment may not Run.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="aada-1d5a-4f20-7b80" name="Spearhead Phalanx (IH)" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="bfc9-c99c-bf8a-3917" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c0df-c1fa-5ddc-9ee5" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="b2a0-5385-f9ba-9afd" name="Spearhead Phalanx" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Spearhead Phalanx&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Legion Land Raider Proteus Carriers and Land Raider Spartans in this Detachment may be taken as Troops choices if they have an embarked unit at deployment.
+• Vehicles in this Detachment gain the It Will Not Die special rule.
+Limitations
+• The Detachment must include at least one Land Raider Proteus Carrier or Land Raider Spartan, one Heavy Support choice with the Vehicle unit type and one Elites choice in Terminator Armour.
+• Infantry units in this Detachment must begin the game embarked on a Transport vehicle if able.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="e235-4219-6c5d-8459" name="Sons of Bodt (WE)" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="90ee-77dd-1b7f-ddfe" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c0df-c1fa-5ddc-9ee5" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="5b76-65a6-c550-bedb" name="Sons of Bodt" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Sons of Bodt&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Apothecaries may be taken as Troops choices and do not use up Elites slots in a Detachment using this Rite of War.
+• Infantry units with the Legiones Astartes (World Eaters) special rule that are joined by an Apothecary gain the Rage special rule.
+Limitations
+• The Detachment must include at least two Apothecaries and three Troops choices.
+• The Detachment may not include any Heavy Support choices with the Artillery sub-type.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6235-2cab-d911-e1e9" name="Immolation Covenant (SAL)" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c805-ca3a-ff93-5e2f" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c0df-c1fa-5ddc-9ee5" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="66b4-2f68-5cd8-65eb" name="Immolation Covenant" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Immolation Covenant&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Legion Predator and Vindicator Squadrons may be taken as Troops choices.
+• Flame weapons (Template or Hellstorm) mounted on vehicles in this Detachment gain the Shred special rule.
+Limitations
+• The Detachment must include at least two Heavy Support choices that are Predator or Vindicator Squadrons and two Elites or Heavy Support choices with the Artillery or Support role.
+• The Detachment may not include any Fast Attack choices with the Flyer type.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="9cd6-016f-7287-8652" name="Primus Demi-Company (UM)" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8e0f-3552-8842-f281" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c0df-c1fa-5ddc-9ee5" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="5392-78c5-f8d6-ad0e" name="Primus Demi-Company" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Primus Demi-Company&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• A Centurion with the Optae upgrade (or equivalent HQ) counts as a compulsory HQ choice and may be taken without using a force organisation slot.
+• Troops units in this Detachment within 12&quot; of the Optae may re-roll failed Morale and Pinning tests.
+Limitations
+• The Detachment must include an Optae, two Troops choices, one Heavy Support choice and one Fast Attack choice.
+• The Detachment may not include more than one Lord of War choice.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6365-562a-3175-30fa" name="Prosperine Convocation (TS)" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="21c3-2f28-7820-e51a" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c0df-c1fa-5ddc-9ee5" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="72fb-f1bd-6c09-3315" name="Prosperine Convocation" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Prosperine Convocation&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Prosperine Sorcerers may be taken as Elites choices in addition to their normal role.
+• Units in this Detachment that include a model with a Prosperine Arcana or Psyker upgrade gain the Adamantium Will special rule.
+Limitations
+• The Detachment must include one Troops choice, one Fast Attack choice, one Elites choice and one Dedicated Transport or Heavy Support choice with the Transport sub-type.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="ccba-4f2d-2fc2-8163" name="Supremacy Cadre (SoH)" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="01b4-57c7-bf61-2abf" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c0df-c1fa-5ddc-9ee5" type="equalTo"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="bcc8-1a46-335f-d128" name="Supremacy Cadre" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Supremacy Cadre&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Reaver Attack Squads and Justaerin Terminator Squads may be taken as Troops choices.
+• Units with the Legiones Astartes (Sons of Horus) special rule in this Detachment gain the Furious Charge special rule on the turn they charge an enemy unit that is already locked in combat.
+Limitations
+• Traitor allegiance only.
+• The Detachment must include two Troops choices, one Elites choice in Terminator Armour and one other Elites choice.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="a5e8-2f1e-5c34-4e4b" name="Planetfall Speartip" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="e1a4-eee6-031c-8f8e" name="Planetfall Speartip" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Planetfall Speartip&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Veteran Assault Squads may be taken as Troops choices.
+• Units with Jump Packs in this Detachment may be placed in Deep Strike Reserve and may arrive from the first Game Turn.
+Limitations
+• The Detachment must include a Centurion with the Master of Descent consul upgrade and a Command Squad with Jump Packs.
+• Only units equipped with Jump Packs may be included in this Detachment.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="f642-681f-4998-185e" name="Storm Battery" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="c068-1bd3-cbb1-3c44" name="Storm Battery" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Storm Battery&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Rapier Batteries may be taken as Troops choices.
+• Arquitor and Vindicator units in this Detachment may fire their Bombard or Demolisher weapons as if they had not moved if they moved 6&quot; or less.
+Limitations
+• The Detachment must include a Centurion with the Siege Breaker consul upgrade, two Rapier Batteries and two Arquitor or Vindicator Squadrons.
+• The Detachment may not include any Fast Attack choices.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="78ad-9c90-4665-e8ac" name="Veteran Cadre" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="e28a-89d8-9941-14be" name="Veteran Cadre" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Veteran Cadre&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Veteran Squads and Veteran Assault Squads may be taken as Troops choices.
+• A Legion Champion consul in this Detachment and the unit he joins gain the Stubborn special rule.
+Limitations
+• The Detachment must include a Centurion with the Champion consul upgrade, one Command Squad, one Veteran Squad or Veteran Assault Squad and one Dedicated Transport.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="be7b-8ed0-aae5-bb83" name="Maelstrom Sentry Battery" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="8732-88d4-ef03-e1b7" name="Maelstrom Sentry Battery" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Maelstrom Sentry Battery&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Tarantula Sentry Gun Batteries may be taken as Troops choices.
+• Tarantula and Araknae units in this Detachment deployed within 12&quot; of the Master of Signals gain the Interceptor special rule.
+Limitations
+• The Detachment must include a Centurion with the Master of Signals consul upgrade, two Araknae Quad Accelerator Platforms and three Tarantula Sentry Gun Batteries.
+• The Detachment may not include any vehicles other than Dedicated Transports.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="0c43-919e-3a50-e0ac" name="Apothecarion Delegation" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="dabb-de40-1f78-6f80" name="Apothecarion Delegation" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Auxiliary - Apothecarion Delegation&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Apothecaries do not use up force organisation slots in a Detachment using this Rite of War (up to six may be taken).
+• Each Apothecary may be attached to a different unit before deployment and must remain with it.
+Limitations
+• Apothecaries are the only units that may be selected for the additional slots granted by this Rite of War.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="2f8e-6db1-5279-b3d8" name="Linebreaker Echelon" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d6b1-2e3b-f86b-9f54" type="lessThan"/>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d82b-1980-74f8-5dac" type="equalTo"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="d643-6612-3ca4-97a4" name="Linebreaker Echelon" hidden="false">
+              <description>[DRAFT backport from HH3 detachment &quot;Apex - Linebreaker Echelon&quot; – 2nd edition effects are new and unplaytested]
+Effects
+• Terminator units of the chosen pattern (Cataphractii, Tartaros or Saturnine) may be taken as Troops choices.
+• Units of the chosen pattern in this Detachment gain the Relentless special rule (if they do not already have it) and may Run.
+Limitations
+• Choose Cataphractii, Tartaros or Saturnine when this Rite of War is selected; all Infantry units must wear that pattern of Terminator Armour.
+• The Detachment must include two Elites/Troops Terminator units, one Command Squad of the chosen pattern and one Dreadnought.</description>
+            </rule>
+          </rules>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <modifiers>
@@ -22843,6 +24390,15 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
     </rule>
     <rule id="fe78-99f7-0fc2-8018" name="Moirax Talon" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="71">
       <description>Special rule referenced by Liber Ingenium v1.3 (Liber Panoptica) p.71. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+    </rule>
+    <rule id="5228-c1b6-7ad9-12b9" name="Icon of Authority" hidden="false">
+      <description>At the start of the controlling player's turn, a unit containing a model armed with this weapon automatically regroups if it is Falling Back and ceases to be Pinned.</description>
+    </rule>
+    <rule id="0a1a-80ba-9a1a-b780" name="Annihilation Cascade (X)" hidden="false">
+      <description>For each Hull Point a vehicle loses to a weapon with this special rule, it suffers one further hit at Strength X, AP -, resolved immediately against the same armour facing. These additional hits do not themselves cause further hits.</description>
+    </rule>
+    <rule id="ffee-ce45-19fe-4f2e" name="Subterranean Blast" hidden="false">
+      <description>[DRAFT backport from HH3] A weapon with this special rule may target units that are not in line of sight and that are within its range. Cover saves may not be taken against Wounds or Penetrating Hits caused by this weapon, and any unit hit by it must take a Pinning test even if it has the Fearless special rule.</description>
     </rule>
   </sharedRules>
   <sharedProfiles>

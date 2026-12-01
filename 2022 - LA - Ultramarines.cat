@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="68ae-9855-b56a-95e6" name="LA -  XIII: Ultramarines" revision="55" battleScribeVersion="2.03" authorName="Mr_Dark, Alphalas, UrsinePatriarch" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="68ae-9855-b56a-95e6" name="LA -  XIII: Ultramarines" revision="58" battleScribeVersion="2.03" authorName="Mr_Dark, Alphalas, UrsinePatriarch" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="76b3-52d9-a195-2b31" name="XIII: Ultramarines" hidden="false" collective="false" import="false" targetId="8e0f-3552-8842-f281" type="selectionEntry">
       <modifiers>
@@ -3079,6 +3079,34 @@
       <categoryLinks>
         <categoryLink id="09a8-46fa-7bdf-d239" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="fba7-6d73-a341-821f" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="29ad-19ae-7555-9778" name="Veteran Assault Squad" hidden="false" collective="false" import="true" targetId="9610-7f5e-00aa-54d2" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="0c88-b4d2-ff44-92c5" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="fe1f-fab9-5693-350a" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+        <categoryLink id="b8c5-fc6d-0c0a-f53a" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="26ae-63c6-9d11-f2f5" name="Augur Command and Control Squad" hidden="false" collective="false" import="true" targetId="96d4-c471-34ee-9d22" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="6f37-e156-e58b-6b41" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="d91f-e8eb-b6a8-bc11" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+        <categoryLink id="40de-8284-e6cf-291f" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="ce5a-1218-44de-4d66" name="Veteran Despoiler Squad" hidden="false" collective="false" import="true" targetId="45a9-85d2-90c4-0f1e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="4f7c-f6ac-125c-6b41" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="58cb-c1d3-d198-2619" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+        <categoryLink id="1581-9f43-1480-dc36" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="1c28-bbcb-1385-a55c" name="Spartan Prometheus Command Tank" hidden="false" collective="false" import="true" targetId="2dbd-605e-7d35-0322" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="ee56-639d-d9c8-2cd8" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="04ad-756c-6320-586e" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="96ea-a48d-7c5f-e0a2" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
