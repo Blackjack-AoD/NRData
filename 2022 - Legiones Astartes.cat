@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6393-649c-7213-a327" name="Legions Astartes" revision="250" battleScribeVersion="2.03" authorName="Various" authorUrl="https://github.com/BlackJack-AoD/NRData" library="true" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6393-649c-7213-a327" name="Legions Astartes" revision="251" battleScribeVersion="2.03" authorName="Various" authorUrl="https://github.com/BlackJack-AoD/NRData" library="true" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <publications>
     <publication id="0594-a9b0-6f10-090e" name="Legion Javelin Squadron update" publisher="Warhammer Community Downloads" publicationDate="May 2023" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2023/05/hd7WOnm2lKCHkskG.pdf"/>
     <publication id="acdb-27b7-6b7e-932f" name="Legion Mastodon update" publisher="Warhammer Community Downloads" publicationDate="May 2023" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2023/05/AopGHpxowuowkwJw.pdf"/>
@@ -22315,6 +22315,7 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink id="2a73-b84c-a391-3e43" name="Astartes Shotgun" hidden="false" collective="false" import="true" targetId="6f79-5cf4-a689-7269" type="selectionEntry"/>
               </entryLinks>
               <modifiers>
                 <modifier type="set" value="533f-7a1c-adfb-afe4" field="defaultSelectionEntryId">
@@ -23038,6 +23039,7 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                         </modifier>
                       </modifiers>
                     </entryLink>
+                    <entryLink id="e975-4b1b-6807-07ff" name="Astartes Shotgun" hidden="false" collective="false" import="true" targetId="6f79-5cf4-a689-7269" type="selectionEntry"/>
                   </entryLinks>
                   <modifiers>
                     <modifier type="set" value="3f6d-d160-31b7-7c23" field="defaultSelectionEntryId">
@@ -23346,6 +23348,7 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                         </modifier>
                       </modifiers>
                     </entryLink>
+                    <entryLink id="5feb-5bf8-86ad-123f" name="Astartes Shotgun" hidden="false" collective="false" import="true" targetId="6f79-5cf4-a689-7269" type="selectionEntry"/>
                   </entryLinks>
                   <modifiers>
                     <modifier type="set" value="533f-7a1c-adfb-afe4" field="defaultSelectionEntryId">
@@ -73018,6 +73021,14 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                       </costs>
                     </entryLink>
+                    <entryLink import="true" name="Saturnine Concussion Hammer" hidden="false" id="ce0c-fe59-74b7-dc24" type="selectionEntry" targetId="7b41-fef3-c81f-9dfc">
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e69b-c8a2-c125-0595"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
                     <entryLink import="true" name="Saturnine Disruption fist" hidden="false" id="d5b5-020c-81c9-2427" type="selectionEntry" targetId="ee82-cfc5-dbd3-2532">
                       <costs>
                         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
@@ -73168,6 +73179,14 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                   <constraints>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="b14c-ce32-d3d4-d966"/>
                   </constraints>
+                </entryLink>
+                <entryLink import="true" name="Saturnine Concussion Hammer" hidden="false" id="7db2-f68f-8217-fcb9" type="selectionEntry" targetId="7b41-fef3-c81f-9dfc">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3bb9-56d5-6be9-5b5d"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
                 </entryLink>
               </entryLinks>
               <costs>
@@ -74849,7 +74868,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                     </entryLink>
                     <entryLink id="dde8-5411-bdfb-33d4" name="Astartes Shotgun" hidden="false" collective="false" import="true" targetId="6f79-5cf4-a689-7269" type="selectionEntry">
                       <costs>
-                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                       </costs>
                     </entryLink>
                     <entryLink id="7cc9-269a-2449-6973" name="Minor Combi-Weapon" hidden="false" collective="false" import="true" targetId="605e-1b86-ca08-9226" type="selectionEntry">
@@ -75663,7 +75682,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                     </entryLink>
                     <entryLink id="aa28-80ca-2a14-dc91" name="Astartes Shotgun" hidden="false" collective="false" import="true" targetId="6f79-5cf4-a689-7269" type="selectionEntry">
                       <costs>
-                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                       </costs>
                     </entryLink>
                     <entryLink id="f7a0-79c0-76df-ee56" name="Bolter" hidden="false" collective="false" import="true" targetId="1ade-0c02-5612-252b" type="selectionEntry">
