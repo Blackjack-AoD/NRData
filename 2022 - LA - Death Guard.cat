@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="d228-55e8-b58c-1b77" name="LA -  XIV: Death Guard" revision="51" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="d228-55e8-b58c-1b77" name="LA -  XIV: Death Guard" revision="53" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="fb89-32c1-bdc5-2e3d" name="Mortarion" hidden="false" collective="false" import="false" targetId="7427-bdfa-c359-ebb8" type="selectionEntry">
       <modifiers>
@@ -3099,6 +3099,34 @@
     <entryLink import="true" name="Veteran Breacher Squad" hidden="false" id="89d4-3355-4e30-2085" type="selectionEntry" targetId="d79d-f5a4-7ac5-a64a">
       <categoryLinks>
         <categoryLink targetId="7aee-565f-b0ae-294e" id="6bb2-9818-ffac-b659" primary="true" name="Elites:"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="6797-3de1-7204-901f" name="Veteran Assault Squad" hidden="false" collective="false" import="true" targetId="9610-7f5e-00aa-54d2" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="bea0-bcdd-1906-8edf" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="cbbc-0230-da9a-266d" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+        <categoryLink id="c9e9-5b0d-f667-47c0" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="4886-96f7-b840-dc8f" name="Augur Command and Control Squad" hidden="false" collective="false" import="true" targetId="96d4-c471-34ee-9d22" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="1519-eec9-0527-3008" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="8ec8-2e79-942a-b827" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+        <categoryLink id="37ba-d061-b660-cd9b" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="05ae-6044-0ca4-3f49" name="Veteran Despoiler Squad" hidden="false" collective="false" import="true" targetId="45a9-85d2-90c4-0f1e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="1959-c7f3-05c3-e668" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="c3ed-2a78-b3c7-425d" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+        <categoryLink id="4a00-8482-624a-e1d0" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="cbd2-e6af-980e-573a" name="Spartan Prometheus Command Tank" hidden="false" collective="false" import="true" targetId="2dbd-605e-7d35-0322" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="1191-04b9-a4af-a948" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="3b12-e08d-30e6-b057" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="be16-bf1b-c36f-8022" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>

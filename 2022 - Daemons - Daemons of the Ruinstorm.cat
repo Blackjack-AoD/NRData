@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="ac63-5340-2e9e-1eb6" name="Daemons - Daemons of the Ruinstorm" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" revision="15" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="ac63-5340-2e9e-1eb6" name="Daemons - Daemons of the Ruinstorm" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" revision="17" battleScribeVersion="2.03" type="catalogue">
   <entryLinks>
     <entryLink import="false" name="Daemons of the Ruinstorm" hidden="false" type="selectionEntry" id="e271-f450-1c28-5b7b" targetId="afca-3047-fb26-d097">
       <constraints>
@@ -133,6 +133,97 @@
     <entryLink import="false" name="Cults Abominatio" hidden="false" type="selectionEntry" id="5b8b-6c4f-15ec-ba95" targetId="4a00-03d4-a850-884b">
       <categoryLinks>
         <categoryLink targetId="4f85-eb33-30c9-8f51" id="5f61-7027-ca66-53d3" primary="true" name="HQ:"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="fba0-3a94-e6d7-e8a2" name="Ascendant Lord of Slaanesh" hidden="false" collective="false" import="true" targetId="c4b5-f64b-d926-3ecf" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="8d77-808d-51c4-2bda" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="0d04-e4e7-c597-539e" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="cd46-473a-ebb3-ba77" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="74b0-2f63-094a-2e05" name="Ascendant Lord of Tzeentch" hidden="false" collective="false" import="true" targetId="61d9-b6d3-ca7a-2d68" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="03d4-0a33-1521-daba" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="fff1-05c4-ce2d-52ed" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="be3b-4b7f-345e-3cec" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="8252-04a1-4ad2-ab9e" name="Herald of Slaanesh" hidden="false" collective="false" import="true" targetId="e723-b0fb-bd60-21df" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="1efd-50a0-4590-b023" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="faa1-cb15-a704-528e" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="e384-e3be-a604-ee9e" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="2f95-a38c-c6e5-c86f" name="Herald of Tzeentch" hidden="false" collective="false" import="true" targetId="33ec-2ce2-5381-1ffe" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="09a3-5767-0fef-50ac" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="5e98-1733-1588-7e0a" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="8c03-c636-555b-90d3" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="e065-9ef4-5515-3c60" name="Keeper of Secrets" hidden="false" collective="false" import="true" targetId="083b-68c8-2499-53a1" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="cacb-d71c-ddff-389c" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="09c4-82ad-1b66-62ce" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="5288-4e52-c533-5d91" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="d916-39ea-719f-7606" name="Lord of Change" hidden="false" collective="false" import="true" targetId="3f3c-830f-626a-e718" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="b770-6c18-7910-b60d" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="dfa2-7f12-29a2-f81c" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="8e83-04f7-ebff-d2f7" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="0406-d35d-d6de-e264" name="Daemonettes" hidden="false" collective="false" import="true" targetId="364e-260f-19b5-40b0" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="1c80-6792-9b9f-1fec" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="8746-410f-130e-1f63" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="827a-4776-6fc3-0432" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="364d-533b-3107-be41" name="Horrors of Tzeentch" hidden="false" collective="false" import="true" targetId="b150-71bd-5ff8-1817" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="491a-6cb1-4b6f-46c3" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="369d-eec6-b42f-889a" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="b368-f12c-1ac9-fabe" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="a52a-fd29-7df4-b5fa" name="Flamers of Tzeentch" hidden="false" collective="false" import="true" targetId="234e-42fd-99a8-3e19" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="2a56-f2e5-7812-dbfc" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="640c-b08a-6d19-b49d" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+        <categoryLink id="20cf-33d6-9680-0575" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="fa0a-fa12-7b6f-6cf9" name="Screamers of Tzeentch" hidden="false" collective="false" import="true" targetId="a8f1-308a-efa1-bdc3" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="0c1e-86cb-5273-09a1" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="0a67-b50f-bc57-865c" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
+        <categoryLink id="c8fe-8aac-8ac3-a824" name="Compulsory Fast Attack:" hidden="false" targetId="3c75-d5f8-1ad4-24e5" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="6490-e33a-8d5e-de9a" name="Slaaneshi Seekers" hidden="false" collective="false" import="true" targetId="4efd-1a73-33ab-41c1" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="c6fd-182b-bca7-b79b" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="d1bf-e80f-d916-65e3" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
+        <categoryLink id="47b2-d902-8c03-c79e" name="Compulsory Fast Attack:" hidden="false" targetId="3c75-d5f8-1ad4-24e5" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="515c-b2a6-a452-357c" name="Slaaneshi Fiends" hidden="false" collective="false" import="true" targetId="dc25-2363-f99d-4312" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="b691-f2a8-b10a-3e0a" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="7489-db7d-0c82-adec" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+        <categoryLink id="fec7-5f61-dc7a-be5f" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="0ec0-37f0-6b00-af35" name="Ruinstorm Daemon Riders" hidden="false" collective="false" import="true" targetId="1e6b-6449-0bda-b2c5" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="54d3-abc2-e70f-6123" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="91a9-b3d6-a006-f555" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
+        <categoryLink id="bc7e-1a8c-07b4-f30d" name="Compulsory Fast Attack:" hidden="false" targetId="3c75-d5f8-1ad4-24e5" primary="false"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
@@ -3312,6 +3403,1400 @@ During a Reaction made in any Phase, a player may not choose to activate a model
         <infoLink name="Daemon Armaments" hidden="false" type="profile" id="fb6b-ee76-5c1f-e38d" targetId="3b36-b584-cab7-db91"/>
       </infoLinks>
     </selectionEntry>
+    <selectionEntry id="c4b5-f64b-d926-3ecf" name="Ascendant Lord of Slaanesh" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="698d-8062-e77c-0c25" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+        <infoLink id="1604-64e8-c9da-4d94" name="Champion of the Dark Gods" hidden="false" targetId="6f2a-cd15-08fd-c964" type="rule"/>
+        <infoLink id="bd96-942b-84a6-7311" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule"/>
+        <infoLink id="9420-5bdc-9af9-3d25" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="72fc-aef4-6351-9fc3" name="Hedonists" hidden="false" targetId="536a-27e0-5227-d72f" type="rule"/>
+        <infoLink id="7faf-b482-43ed-a3cd" name="Soporific Musk" hidden="false" targetId="daf1-f781-70d7-45fe" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="1a38-046d-eb0d-2917" name="Ascendant Lord of Slaanesh" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9972-bcc9-c010-bf08" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="086d-8411-b248-550a" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="1f14-da47-2df3-7139" name="Ascendant Lord of Slaanesh" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">6</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">6</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">6</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+ / 4++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry id="30c7-ff78-50c3-319d" name="Wings" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a36a-2deb-dc36-efc8" type="max"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="f1e4-c37e-dcd5-6884" name="Weapon" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7e97-0981-ddfc-112c" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f365-0e68-61e3-f903" type="max"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="e69e-2c0f-6a14-955f" name="Tormentor Blade" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="430c-a195-d4a0-252e" name="Tormentor Blade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                        <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                        <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Duellist's Edge (1), Murderous Strike (6+), Fleshbane</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <infoLinks>
+                    <infoLink id="8650-2d41-bc66-3e01" name="Duellist’s Edge (X)" hidden="false" targetId="7bf3-86ce-04c2-e6ba" type="rule"/>
+                    <infoLink id="5e99-b116-43c1-1d01" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+                    <infoLink id="d721-28d7-bf76-2718" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="5871-44cd-6060-5d8b" name="Tormentor Greatblade" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="351e-8984-ca19-9192" name="Tormentor Greatblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                        <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+                        <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Murderous Strike (5+), Fleshbane</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <infoLinks>
+                    <infoLink id="7d09-c59c-a64b-31e8" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+                    <infoLink id="cd2d-f32a-5b3c-210f" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <categoryLinks>
+            <categoryLink id="1155-6edb-7a0e-064a" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="3117-916a-a2ba-82d9" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="b16c-583f-771a-3f24" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="300"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="61d9-b6d3-ca7a-2d68" name="Ascendant Lord of Tzeentch" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="6f77-24da-76ef-ddc5" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+        <infoLink id="898e-aba5-904a-e77a" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule"/>
+        <infoLink id="cb8c-4717-6f08-3df5" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="ee43-e9fc-8d3f-779d" name="Champion of the Dark Gods" hidden="false" targetId="6f2a-cd15-08fd-c964" type="rule"/>
+        <infoLink id="34f5-366c-99ba-dd01" name="Convocators" hidden="false" targetId="ed86-ac37-46ad-b594" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="83f8-5505-ce6b-43bc" name="Ascendant Lord" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="eceb-cb49-e60f-30fc" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e32b-8a33-f2ad-5434" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="340f-580f-f880-a92c" name="Ascendant Lord" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">6</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">6</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">6</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+ / 4++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry id="07d7-f4e9-d7c6-de0b" name="Wings" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bbbd-8b47-674f-97d8" type="max"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="b6bf-8185-aaeb-2b31" name="Weapon" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e8aa-b4d4-a5b7-9efe" type="max"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3084-8969-9298-660a" type="min"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="3f8d-7982-8c4a-b20f" name="Changeblade" hidden="false" collective="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c008-da51-a14f-3be2" type="max"/>
+                  </constraints>
+                  <profiles>
+                    <profile id="0290-90ee-2a8f-4ad6" name="Changeblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                        <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                        <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Duellist's Edge (1), Murderous Strike (6+)</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <infoLinks>
+                    <infoLink id="eeca-7782-5e13-ea77" name="Duellist’s Edge (X)" hidden="false" targetId="7bf3-86ce-04c2-e6ba" type="rule"/>
+                    <infoLink id="2fac-9d44-04da-fe14" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="b64e-f5a8-616c-5f88" name="Great Changeblade" hidden="false" collective="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7aa4-a60f-15a1-569a" type="max"/>
+                  </constraints>
+                  <profiles>
+                    <profile id="f5e6-d82f-4335-54c3" name="Great Changeblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                        <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+                        <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Murderous Strike (5+)</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <infoLinks>
+                    <infoLink id="3729-e858-8f9a-6bdd" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <categoryLinks>
+            <categoryLink id="8342-560d-36e9-ef1a" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="5999-0270-18f7-3439" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="282b-ccdf-e22b-8ae4" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="300"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e723-b0fb-bd60-21df" name="Herald of Slaanesh" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="e418-3ec8-11be-f927" name="Herald of Unreality" hidden="false" targetId="76ba-1913-c091-2860" type="rule"/>
+        <infoLink id="d072-77ff-7dbe-6a3b" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="500d-b6e0-df4b-d8be" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule"/>
+        <infoLink id="5fff-9327-1db9-0c44" name="Hedonists" hidden="false" targetId="536a-27e0-5227-d72f" type="rule"/>
+        <infoLink id="750a-d455-89ad-b5ec" name="Soporific Musk" hidden="false" targetId="daf1-f781-70d7-45fe" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="338a-6682-c24e-6b90" name="Herald of Slaanesh" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="548b-85ee-9db1-17c4" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b490-b74f-16f1-a703" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="3367-59c8-2985-42fe" name="Herald of Slaanesh" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">8</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry id="4deb-5a81-6aff-78f7" name="Ripclaws" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7583-0dec-630f-024e" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9dc1-61e8-8089-d838" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="118e-f849-c337-4d0f" name="Ripclaws" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (6+), Breaching (6+), Force, Fleshbane</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink id="ee3b-d68c-d6fd-e0bb" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+                <infoLink id="a5ad-e32a-115e-ff96" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+                <infoLink id="a835-cef2-3917-6a46" name="Force" hidden="false" targetId="f39e-4c3b-38e0-0050" type="rule"/>
+                <infoLink id="9a06-f1a1-05e3-3dc3" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <categoryLinks>
+            <categoryLink id="ba53-ba31-8af3-1e19" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="ab94-5590-7581-207a" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="0c14-55d3-870f-72f9" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="135"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="33ec-2ce2-5381-1ffe" name="Herald of Tzeentch" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="0cdd-15fa-63da-7d3c" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+        <infoLink id="43cd-cbbf-92d2-c1d3" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule"/>
+        <infoLink id="ba0f-6d40-9d3a-21b1" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="fec0-1a27-79ff-89a0" name="Herald of Unreality" hidden="false" targetId="76ba-1913-c091-2860" type="rule"/>
+        <infoLink id="4bb9-23e6-d16e-2972" name="Convocators" hidden="false" targetId="ed86-ac37-46ad-b594" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="4264-d37c-0544-7aba" name="Herald of Tzeentch" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4705-125c-cbe9-0c29" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="34f9-a3fa-1b48-4036" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="76fb-a1e9-fbb9-189f" name="Herald of Tzeentch" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">8</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry id="d6a8-4966-719e-a0a4" name="Ætherblade" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c39c-7c67-d9b2-0883" type="max"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d539-6f92-6547-ba24" type="min"/>
+              </constraints>
+              <profiles>
+                <profile id="554a-f61e-b81c-7ea8" name="Ætherblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (5+), Force</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink id="96f5-fe2d-d302-6c3c" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+                <infoLink id="48ac-99be-7df4-a5d2" name="Force" hidden="false" targetId="f39e-4c3b-38e0-0050" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="ae47-26cc-9635-85ac" name="Staff of Change" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3265-f8e2-4a2c-744b" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="09e2-6731-798a-52fe" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="0cfa-6a2d-3fc9-e1eb" name="Staff of Change" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+3</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Warpdoom</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <rules>
+                <rule id="7824-809d-2f32-4543" name="Warpdoom" hidden="false">
+                  <description>If a model loses its last Wound or Hull Point to an attack made with a weapon with this special rule, before it is removed as a casualty it explodes: every unit within D6&quot; suffers D6 Strength 4, AP - hits.</description>
+                </rule>
+              </rules>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <categoryLinks>
+            <categoryLink id="141a-62db-b77a-df2e" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="1cf8-1fa5-4879-a022" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="fff4-b78b-8ac6-08a8" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="135"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="083b-68c8-2499-53a1" name="Keeper of Secrets" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="4037-0058-51c3-22e8" type="max"/>
+      </constraints>
+      <infoLinks>
+        <infoLink id="6dc2-964c-a51f-79f1" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+        <infoLink id="e22f-a173-97de-b98e" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule"/>
+        <infoLink id="06e8-9ab7-a89d-0a1d" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="6139-c4aa-d439-85ab" name="Primal Terror" hidden="false" targetId="3e6f-15e2-f02b-a2e8" type="rule"/>
+        <infoLink id="0f7d-66db-1fb3-2531" name="Hedonists" hidden="false" targetId="536a-27e0-5227-d72f" type="rule"/>
+        <infoLink id="69d4-59cf-6c31-df14" name="Soporific Musk" hidden="false" targetId="daf1-f781-70d7-45fe" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="0d6e-0112-fea0-ba35" name="Keeper of Secrets" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3660-7927-2a0b-7728" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a5b2-fbc4-268b-0590" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="cb3a-a1a0-898f-2fd2" name="Keeper of Secrets" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Monstrous, Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">10&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">6</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">6</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">6</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">7</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">6</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+ / 4++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="07d8-6d6a-ecb9-29f5" name="Options" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3546-05d0-5440-358f" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0719-37ea-38e4-baa1" type="max"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="940d-fb81-8e27-d9df" name="Shimmerblade" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="c3bd-6dca-09d3-5662" name="Shimmerblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                        <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                        <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Murderous Strike (5+), Force, Fleshbane</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <infoLinks>
+                    <infoLink id="9392-af82-f13a-8a35" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+                    <infoLink id="bdc6-808e-8abf-7cfd" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+                    <infoLink id="cef0-0486-cc9c-31ca" name="Force" hidden="false" targetId="f39e-4c3b-38e0-0050" type="rule"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="1655-a1d8-7c5d-4df1" name="Shimmerspear and shield" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="d390-4ce2-83cd-443f" name="Shimmerspear and shield" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                        <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                        <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Murderous Strike (6+), Force, Fleshbane, Deflect</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule id="3775-3c51-daf5-97f8" name="Deflect" hidden="false">
+                      <description>While a model armed with this weapon is fighting in a Challenge, its opponent must re-roll successful To Hit rolls of 6.</description>
+                    </rule>
+                  </rules>
+                  <infoLinks>
+                    <infoLink id="885c-0b7b-e183-6778" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+                    <infoLink id="f674-b0e5-d5e3-66ad" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+                    <infoLink id="31f4-05ac-58c2-a577" name="Force" hidden="false" targetId="f39e-4c3b-38e0-0050" type="rule"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <categoryLinks>
+            <categoryLink id="bc1f-d3cd-14da-bc6a" name="Monstrous Sub-type" hidden="false" targetId="7d95-f9d1-440a-67bd" primary="false"/>
+            <categoryLink id="32a3-21bb-a6fa-864e" name="Unique Sub-type" hidden="false" targetId="aa94-5c65-d1f1-46a4" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="bb3d-1011-2e7f-d680" name="Monstrous Sub-type" hidden="false" targetId="7d95-f9d1-440a-67bd" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="400"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3f3c-830f-626a-e718" name="Lord of Change" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="2765-8ebe-3d49-f199" type="max"/>
+      </constraints>
+      <rules>
+        <rule id="bc8c-598a-9322-9728" name="Tides of Change" hidden="false">
+          <description>At the start of each of the opposing player's turns, roll a D6 for an army that includes a model with this special rule: on a 4+ the army may make one additional Reaction that turn; on a 1 it may make one fewer Reaction that turn (to a minimum of 1).</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="911e-3fd2-7a0b-c7e7" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+        <infoLink id="5d41-ae84-ed00-ca1b" name="Eternal Warrior" hidden="false" targetId="000b-fe96-31f8-c0ad" type="rule"/>
+        <infoLink id="81c0-321e-e42f-e725" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="fa6e-faae-5dcd-6334" name="Primal Terror" hidden="false" targetId="3e6f-15e2-f02b-a2e8" type="rule"/>
+        <infoLink id="2cd3-c52f-a495-eea4" name="Convocators" hidden="false" targetId="ed86-ac37-46ad-b594" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="ce4c-2385-494c-1798" name="Lord of Change" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d697-8018-c245-b2f1" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6084-2e21-4f5f-ec62" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="6ec4-9417-a5a6-4f93" name="Lord of Change" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Monstrous, Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">10&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">6</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">6</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">6</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">7</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">6</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+ / 4++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry id="d996-dce2-f58b-be8f" name="Staff of Tzeentch" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="73d1-80ce-97e1-0556" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1fcb-2d1d-7051-18a0" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="6c87-632b-7e0f-85d1" name="Staff of Tzeentch" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Reaping Blow (3), Force, Murderous Strike (6+)</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink id="e97c-4706-eda3-3f24" name="Reaping Blow (X)" hidden="false" targetId="bd8c-4f52-d682-1b40" type="rule"/>
+                <infoLink id="5cea-9f0a-abde-a795" name="Force" hidden="false" targetId="f39e-4c3b-38e0-0050" type="rule"/>
+                <infoLink id="0837-86ca-fc7a-9177" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="207b-9632-b175-72e9" name="Baleful glare" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8e51-7248-f3df-4e82" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="738c-1f1d-7194-ba57" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="e357-3e3b-39fb-6955" name="Baleful glare" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Breaching (4+), Force, Warpblaze</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <rules>
+                <rule id="73af-0af0-7c51-39e5" name="Warpblaze" hidden="false">
+                  <description>A model that suffers an unsaved Wound from a weapon with this special rule loses D3 Wounds instead of 1. Special rules such as Eternal Warrior still apply.</description>
+                </rule>
+              </rules>
+              <infoLinks>
+                <infoLink id="c378-8f36-c86f-2c4c" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+                <infoLink id="136a-18a4-6e7f-d567" name="Force" hidden="false" targetId="f39e-4c3b-38e0-0050" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <categoryLinks>
+            <categoryLink id="5601-1039-d3be-83bd" name="Monstrous Sub-type" hidden="false" targetId="7d95-f9d1-440a-67bd" primary="false"/>
+            <categoryLink id="28e1-2d72-5b22-b8d6" name="Unique Sub-type" hidden="false" targetId="aa94-5c65-d1f1-46a4" primary="false"/>
+            <categoryLink id="03db-8d8b-cc8d-d8ef" name="Hover Sub-type" hidden="false" targetId="3a7a-8bb7-b0d3-e2e7" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="006f-d500-2bb7-2ac4" name="Monstrous Sub-type" hidden="false" targetId="7d95-f9d1-440a-67bd" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="400"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="364e-260f-19b5-40b0" name="Daemonettes" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="8548-938a-49e4-e789" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="783e-2564-dabc-ada4" name="Exquisite Suffering" hidden="false" targetId="3f09-9f9e-98d6-81ff" type="rule"/>
+        <infoLink id="eab9-093c-ab0d-7c43" name="Hedonists" hidden="false" targetId="536a-27e0-5227-d72f" type="rule"/>
+        <infoLink id="5469-15b6-c266-0f39" name="Soporific Musk" hidden="false" targetId="daf1-f781-70d7-45fe" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="1257-4361-4ece-2126" name="Daemonette" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c486-f983-9bf0-ca1e" type="min"/>
+            <constraint field="selections" scope="parent" value="20" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ff4c-4fc8-c1f7-5f72" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="0076-ec26-6cda-4142" name="Daemonette" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">1</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="7ec1-2e7b-6691-35f5" name="One may take" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="009a-7198-7a6f-f69c" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="1e9c-8a69-dfb3-9e8f" name="Totem of Dominion" hidden="false" collective="false" import="true" targetId="e0fb-d0ec-5484-fd00" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f13f-6dcb-37be-bb40" type="max"/>
+                    <constraint field="selections" scope="unit" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="c1de-b571-697b-47f7" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="3fcd-35f8-161c-3cea" name="Razorclaws" hidden="false" collective="false" import="true" targetId="05d1-e658-322e-df5b" type="selectionEntry">
+            </entryLink>
+          </entryLinks>
+          <categoryLinks>
+            <categoryLink id="1a37-f2f6-0bf4-f9f7" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="8a86-f3a1-dcbc-177d" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="b150-71bd-5ff8-1817" name="Horrors of Tzeentch" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <rules>
+        <rule id="3f6f-7d8f-0467-9b31" name="Infernal Mitosis" hidden="false">
+          <description>The first time in each Assault phase that one or more Pink Horrors in this unit are removed as casualties, roll a D6 for each model removed: on a 4+ place one Blue Horror (using the Blue Horror profile) in unit coherency. Blue Horrors may never take the unit above its starting size.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="43e5-76b1-c8e2-0d21" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="8151-5034-6a91-3146" name="Convocators" hidden="false" targetId="ed86-ac37-46ad-b594" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="2209-38a8-18b3-5a16" name="Pink Horror" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a08b-32b1-83a9-8e88" type="min"/>
+            <constraint field="selections" scope="parent" value="20" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d46d-273d-af5d-4e76" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="97e2-3db1-d4b6-2b16" name="Pink Horror" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">1</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+            <profile id="d5ac-f608-dcb0-8ce9" name="Blue Horror (after Infernal Mitosis)" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">1</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">1</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+ / 6++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry id="7cbe-74c9-07fb-f796" name="Warpfire" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="506b-c126-2fad-caad" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="217c-6a5b-d042-a46b" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="9060-127a-3810-0f9e" name="Warpfire" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">15&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Deflagrate</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink id="a689-6bc4-ffe1-8276" name="Deflagrate" hidden="false" targetId="60bc-f79a-67ae-be4f" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="c6d9-6caf-2c7b-bd5c" name="Coruscating grasp" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0797-4a05-2228-f5e6" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f7cb-9eff-4f53-ef9d" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="0272-ba81-b2ae-fefe" name="Coruscating grasp" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (6+), Shred</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink id="e59b-cd46-9a0b-5a6a" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+                <infoLink id="6409-cc70-7515-32d3" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="f284-0051-c89f-9816" name="One may take" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0d2b-48ef-d718-d4bb" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="092b-2db7-6a53-146a" name="Totem of Dominion" hidden="false" collective="false" import="true" targetId="e0fb-d0ec-5484-fd00" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e3c5-8833-69f0-ca07" type="max"/>
+                    <constraint field="selections" scope="unit" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="3bb5-c423-aab7-390b" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <categoryLinks>
+            <categoryLink id="ecc5-357f-cb88-763e" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="2f74-97c0-86c1-26a4" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="234e-42fd-99a8-3e19" name="Flamers of Tzeentch" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="ed9e-2745-01c6-2fa4" name="Move Through Cover" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
+        <infoLink id="b452-12fd-35ce-29b6" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="27b4-7dc7-551a-b863" name="Convocators" hidden="false" targetId="ed86-ac37-46ad-b594" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="03a4-6f90-1f41-af04" name="Flamer of Tzeentch" hidden="false" collective="false" import="true" type="model">
+          <modifiers>
+            <modifier type="set" field="4f59-c2b7-3e25-42f6" value="3">
+              <conditions>
+                <condition field="selections" scope="unit-self" value="0" shared="true" includeChildSelections="true" childId="065a-7ac8-36f3-b315" type="equalTo"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="c091-4fc6-c1d7-1ec8" value="8">
+              <conditions>
+                <condition field="selections" scope="unit" value="1" shared="true" includeChildSelections="true" childId="065a-7ac8-36f3-b315" type="atLeast"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4f59-c2b7-3e25-42f6" type="min"/>
+            <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c091-4fc6-c1d7-1ec8" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="2c6f-dc46-c24f-e05f" name="Flamer of Tzeentch" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">10&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">2</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">2</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">1</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="5586-aa08-efbf-b646" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+          </infoLinks>
+          <selectionEntries>
+            <selectionEntry id="a13f-1c26-84b3-1815" name="Changefire" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="891e-4108-e0b2-06b0" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6d0e-a2c5-a81f-d459" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="b688-914a-f696-4534" name="Changefire" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <categoryLinks>
+            <categoryLink id="b485-5856-3c4a-584f" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="065a-7ac8-36f3-b315" name="Exalted Flamer of Tzeentch" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="69bc-aa0b-65c2-f60c" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="6eb2-4078-d6ec-7629" name="Exalted Flamer of Tzeentch" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">10&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">2</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">2</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">5</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="707d-9b0c-1e6e-b8de" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+          </infoLinks>
+          <selectionEntries>
+            <selectionEntry id="6778-5526-f008-b2db" name="Changefire" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1ee4-8a8d-a6da-028c" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3774-16d5-516b-497a" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="be26-5e64-6004-76ed" name="Changefire" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <categoryLinks>
+            <categoryLink id="dfc0-8d2d-7854-2797" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="584a-f6b0-d72f-075e" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="45"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="c641-7216-3219-d12d" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="a8f1-308a-efa1-bdc3" name="Screamers of Tzeentch" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="434a-aeb3-14de-0516" name="Outflank" hidden="false" targetId="bfbf-e75c-49a2-0285" type="rule"/>
+        <infoLink id="d0b5-1158-e3d2-e625" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="fa13-c023-89ea-dca5" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+        <infoLink id="dbec-3d76-d87e-8b0b" name="Convocators" hidden="false" targetId="ed86-ac37-46ad-b594" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="5b42-2987-6600-b40b" name="Screamer of Tzeentch" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f77d-076e-ed53-1e14" type="min"/>
+            <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="10f4-0f04-d89e-98df" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="b49b-2739-eae3-a996" name="Screamer of Tzeentch" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Skirmish)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">12&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">2</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry id="a93a-8199-c134-bec0" name="Razorspines" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8618-553d-e925-be1d" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9ab9-2ed4-c6af-15ab" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="4a6f-1d43-b7f0-933f" name="Razorspines" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (6+)</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink id="1fbf-d9d0-e1e5-49c1" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <categoryLinks>
+            <categoryLink id="6d1c-2e9d-dd43-ba72" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+            <categoryLink id="4951-6aca-984e-d68b" name="Hover Sub-type" hidden="false" targetId="3a7a-8bb7-b0d3-e2e7" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="198b-5a8d-561f-2c8d" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4efd-1a73-33ab-41c1" name="Slaaneshi Seekers" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="046c-dbf9-7fd3-ecb6" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+        <infoLink id="cd29-486d-2d33-7610" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="1c2f-18d9-d26e-4bd9" name="Outflank" hidden="false" targetId="bfbf-e75c-49a2-0285" type="rule"/>
+        <infoLink id="a8fe-42f3-90ce-339c" name="Exquisite Suffering" hidden="false" targetId="3f09-9f9e-98d6-81ff" type="rule"/>
+        <infoLink id="cdd2-c247-ba89-ccd9" name="Hedonists" hidden="false" targetId="536a-27e0-5227-d72f" type="rule"/>
+        <infoLink id="42ae-604e-1e67-f74e" name="Soporific Musk" hidden="false" targetId="daf1-f781-70d7-45fe" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="1146-db5f-552c-8ded" name="Slaaneshi Seeker" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8dbd-1936-2d4c-4387" type="min"/>
+            <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="10ff-cd27-aae0-87cd" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="98e1-9215-6ae0-b8fa" name="Slaaneshi Seeker" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Skirmish)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">12&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="acda-6226-700d-79c6" name="One may take" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c08c-223c-76bd-5803" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="931c-3298-6435-7ff4" name="Totem of Dominion" hidden="false" collective="false" import="true" targetId="e0fb-d0ec-5484-fd00" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="860a-69b2-e832-5c1b" type="max"/>
+                    <constraint field="selections" scope="unit" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="a4b7-e085-e76f-6ea6" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="642c-6d6c-27c3-7f68" name="Razorclaws" hidden="false" collective="false" import="true" targetId="05d1-e658-322e-df5b" type="selectionEntry">
+            </entryLink>
+          </entryLinks>
+          <categoryLinks>
+            <categoryLink id="c17e-72e2-e45b-18c2" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="18"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="722f-0c3c-3470-1912" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="dc25-2363-f99d-4312" name="Slaaneshi Fiends" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="e264-9cf1-9212-4fd4" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+        <infoLink id="f312-57ce-ee7c-a6ea" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+        <infoLink id="21f3-2ddd-43d7-4d1e" name="Hedonists" hidden="false" targetId="536a-27e0-5227-d72f" type="rule"/>
+        <infoLink id="e41c-c269-b774-2865" name="Soporific Musk" hidden="false" targetId="daf1-f781-70d7-45fe" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="d2ab-7dcc-f81c-8513" name="Slaaneshi Fiend" hidden="false" collective="false" import="true" type="model">
+          <modifiers>
+            <modifier type="set" field="9ae4-f250-e958-f574" value="2">
+              <conditions>
+                <condition field="selections" scope="parent" value="1" shared="true" includeChildSelections="true" childId="0424-58ad-3fdc-9108" type="atLeast"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="a813-4c29-5360-c15c" value="2">
+              <conditions>
+                <condition field="selections" scope="parent" value="1" shared="true" includeChildSelections="true" childId="0424-58ad-3fdc-9108" type="atLeast"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9ae4-f250-e958-f574" type="min"/>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a813-4c29-5360-c15c" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="df9d-ef87-2637-6b21" name="Slaaneshi Fiend" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">2</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">5</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry id="e019-3d87-9b99-7f3e" name="Great Razorclaws" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1de0-e275-2ea8-95c5" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="04f7-a36f-33cc-7a59" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="0637-6952-f664-b923" name="Great Razorclaws" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (6+), Breaching (6+), Fleshbane</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink id="aed6-9368-99ff-2e9e" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+                <infoLink id="01d7-b094-6dc4-14d1" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+                <infoLink id="708e-0436-6088-8855" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <categoryLinks>
+            <categoryLink id="2910-b517-87e0-0c20" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="0424-58ad-3fdc-9108" name="Slaaneshi Fiendlord" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fe0d-c79d-b6ef-f3e5" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="0a4f-f581-f362-d0ac" name="Slaaneshi Fiendlord" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">2</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">5</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry id="afdf-2a07-f753-c711" name="Great Razorclaws" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8f96-af63-2eea-50c2" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="63e6-93d3-dbe6-36e5" type="max"/>
+              </constraints>
+              <profiles>
+                <profile id="0c27-c2c4-72ef-a88f" name="Great Razorclaws" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (6+), Breaching (6+), Fleshbane</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink id="3b38-5b36-d8b5-4d0f" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule"/>
+                <infoLink id="03ed-53c9-003c-1d70" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+                <infoLink id="3735-bef9-c06b-8d80" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <categoryLinks>
+            <categoryLink id="d13a-185a-b0ac-5b8f" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="2166-72e6-72c6-58f4" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="70"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <categoryLinks>
+        <categoryLink id="6c67-58a1-9039-19f1" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="1e6b-6449-0bda-b2c5" name="Ruinstorm Daemon Riders" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="67e9-753f-5e27-b266" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule"/>
+        <infoLink id="91ce-c921-9b77-4af7" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="c7c8-a5f6-1520-7021" name="Daemon Riders" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aa57-8eba-b3ec-e984" type="min"/>
+            <constraint field="selections" scope="parent" value="12" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c514-64f4-ad4b-229e" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="e218-fd10-b46d-7d51" name="Daemon Riders" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Skirmish)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">12&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="e663-a7e4-2982-5dda" name="Weapon" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a886-8f4a-92e7-ac26" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c8b1-fabf-950a-bd3b" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="0f4d-9da5-ba77-b985" name="Daemon claws" hidden="false" collective="false" import="true" targetId="5f4f-225b-e9ce-4a1d" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a539-cfeb-0e8c-0a68" type="max"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="d0f8-5785-ddc8-469d" name="Infernal blade" hidden="false" collective="false" import="true" targetId="13db-210d-f55b-711d" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6652-5de9-f174-1159" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="1"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="0b99-7e47-3962-577c" name="Infernal lance" hidden="false" collective="false" import="true" targetId="ad03-720e-83d2-c70e" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3858-6adb-7c97-eb8c" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="1"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <categoryLinks>
+            <categoryLink id="9ce8-1ed5-4e62-c9bd" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+          </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="efe8-a260-0884-38ac" name="All may take" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5d6e-bd58-1e15-1251" type="max"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="95bf-2cfe-b3f8-dc42" name="Immaterial Projectiles" hidden="false" collective="false" import="true" targetId="b485-4c34-151f-e7f3" type="selectionEntry">
+              <modifiers>
+                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="2">
+                  <repeats>
+                    <repeat field="selections" scope="unit" value="1" shared="true" includeChildSelections="true" childId="model" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8cbd-2d2f-b28a-9652" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <categoryLinks>
+        <categoryLink id="6261-470c-359c-bd99" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="60"/>
+      </costs>
+    </selectionEntry>
   </sharedSelectionEntries>
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Daemon Library" id="6a4d-7b3c-1cc1-591e" targetId="31bf-eb23-33a-3d65"/>
@@ -3332,6 +4817,24 @@ For example, an army with three models with the Herald of Unreality special rule
 The model’s controlling player may then choose to move one of the Daemon units that were placed into Reserves using this special rule onto the battlefield. That unit moves onto the battlefield from any point along the edge of the Blast marker placed to represent the Warp Rift as if it was entering play from Reserves, treating the Warp Rift marker as though it was the controlling player’s battlefield edge (note that it is not treated as the controlling player’s battlefield edge for any other purposes).
 
 Once all models in the selected units have moved onto the battlefield, the Warp Rift marker is removed from play. The Daemon unit brought into play by use of this power may act as normal in the Shooting phase in which it arrives and may declare a Charge in the Assault phase of the turn in which it enters play.</description>
+    </rule>
+    <rule id="6f2a-cd15-08fd-c964" name="Champion of the Dark Gods" hidden="false">
+      <description>A model with this special rule must issue or accept a Challenge whenever it is able to. If it refuses a Challenge, it is removed from play and placed in Ongoing Reserves instead of being prevented from attacking.</description>
+    </rule>
+    <rule id="536a-27e0-5227-d72f" name="Hedonists" hidden="false">
+      <description>At the end of each of the controlling player's turns, if an enemy non-vehicle unit within 18&quot; and line of sight of this unit is Pinned or Falling Back, this unit counts as a Scoring unit until the end of the following turn.</description>
+    </rule>
+    <rule id="daf1-f781-70d7-45fe" name="Soporific Musk" hidden="false">
+      <description>An enemy unit that loses a combat against a unit with this special rule must take its Morale check on 3D6, discarding the lowest result. If it passes, it may not make a Sweeping Advance or Consolidate and must remain locked in combat.</description>
+    </rule>
+    <rule id="ed86-ac37-46ad-b594" name="Convocators" hidden="false">
+      <description>Once per turn, at the start of the controlling player's turn, a Psyker with this special rule that is not locked in combat may take a Psychic check. If passed, one friendly unit within 12&quot; counts as a Scoring unit until the start of the controlling player's next turn. If failed, the Psyker suffers Perils of the Warp.</description>
+    </rule>
+    <rule id="3e6f-15e2-f02b-a2e8" name="Primal Terror" hidden="false">
+      <description>An enemy unit that declares a Charge or a Reaction targeting a unit with this special rule must first take a Leadership test. If it fails, the Charge or Reaction is not made (no Reaction is spent) and the unit counts as Pinned until the end of the phase.</description>
+    </rule>
+    <rule id="3f09-9f9e-98d6-81ff" name="Exquisite Suffering" hidden="false">
+      <description>When working out combat resolution, add +1 to the controlling player's total for each Feel No Pain roll of 1 made against Wounds caused by models with this special rule in that combat.</description>
     </rule>
   </sharedRules>
   <selectionEntries>
