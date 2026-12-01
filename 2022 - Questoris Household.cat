@@ -379,35 +379,35 @@
         <entryLink import="true" name="Warlord Traits" hidden="false" id="88f3-a167-cedf-ddae" type="selectionEntryGroup" targetId="ae4b-a6f9-e93b-0e46"/>
       </entryLinks>
     </entryLink>
-    <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="ae08-44d4-3551-758d" name="Questoris Knight Moirax Talon" hidden="false" collective="false" import="true" targetId="1cdf-ec21-02bf-6b1a" type="selectionEntry">
-      <ns0:modifiers>
-        <ns0:modifier type="set" value="true" field="hidden">
-          <ns0:conditions>
-            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
-          </ns0:conditions>
-        </ns0:modifier>
-      </ns0:modifiers>
-      <ns0:constraints>
-        <ns0:constraint type="max" value="3" field="selections" scope="force" shared="true" id="09ef-2f7f-24fb-cd28" includeChildSelections="false" includeChildForces="false"/>
-      </ns0:constraints>
-      <ns0:categoryLinks>
-        <ns0:categoryLink id="c685-fe57-bbc9-25e4" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <ns0:categoryLink id="289a-0efc-a441-b954" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
-      </ns0:categoryLinks>
-    </ns0:entryLink>
-    <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="68de-926e-68f7-efdc" name="Knight Maeliviax" hidden="false" collective="false" import="true" targetId="42e7-243a-86c0-0e58" type="selectionEntry">
-      <ns0:modifiers>
-        <ns0:modifier type="set" value="true" field="hidden">
-          <ns0:conditions>
-            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
-          </ns0:conditions>
-        </ns0:modifier>
-      </ns0:modifiers>
-      <ns0:categoryLinks>
-        <ns0:categoryLink id="7254-8c48-56da-740f" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <ns0:categoryLink id="15e1-8b73-66c3-d05a" name="Lords of War:" hidden="false" targetId="c658-dc6b-727b-c488" primary="true"/>
-      </ns0:categoryLinks>
-    </ns0:entryLink>
+    <entryLink id="ae08-44d4-3551-758d" name="Questoris Knight Moirax Talon" hidden="false" collective="false" import="true" targetId="1cdf-ec21-02bf-6b1a" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="3" field="selections" scope="force" shared="true" id="09ef-2f7f-24fb-cd28" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="c685-fe57-bbc9-25e4" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="289a-0efc-a441-b954" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="68de-926e-68f7-efdc" name="Knight Maeliviax" hidden="false" collective="false" import="true" targetId="42e7-243a-86c0-0e58" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="7254-8c48-56da-740f" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="15e1-8b73-66c3-d05a" name="Lords of War:" hidden="false" targetId="c658-dc6b-727b-c488" primary="true"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <catalogueLinks>
     <catalogueLink id="f98f-e172-8ed2-4bef" name="Mech Library" targetId="3129-da35-55e0-642d" type="catalogue" importRootEntries="true"/>
@@ -491,341 +491,341 @@
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedSelectionEntries>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="1cdf-ec21-02bf-6b1a" name="Questoris Knight Moirax Talon" hidden="false" collective="false" import="true" type="unit" publicationId="bec5-3f6f-4d35-e82f" page="71">
-      <ns0:modifiers>
-        <ns0:modifier type="set" value="true" field="hidden">
-          <ns0:conditions>
-            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
-          </ns0:conditions>
-        </ns0:modifier>
-      </ns0:modifiers>
-      <ns0:infoLinks>
-        <ns0:infoLink id="2fca-3059-5767-168d" name="Fleet (2)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
-          <ns0:modifiers>
-            <ns0:modifier type="set" field="name" value="Fleet (2)"/>
-          </ns0:modifiers>
-        </ns0:infoLink>
-        <ns0:infoLink id="dd1f-99e3-d522-3973" name="Greuso Protocol" hidden="false" targetId="e733-829a-9f32-dc32" type="rule"/>
-        <ns0:infoLink id="b53a-0182-5238-bb1a" name="Moirax Talon" hidden="false" targetId="fe78-99f7-0fc2-8018" type="rule"/>
-        <ns0:infoLink id="35e5-ed4b-5cb3-768b" name="Move Through Cover" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
-        <ns0:infoLink id="98f2-6efe-87d0-c5a5" name="Night Vision" hidden="false" targetId="683e-b4f2-f032-d31b" type="rule"/>
-        <ns0:infoLink id="c767-d1cb-7657-6e1d" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
-      </ns0:infoLinks>
-      <ns0:categoryLinks>
-        <ns0:categoryLink id="8ea3-bacd-d6a7-0310" name="Armiger Unit Type" hidden="false" targetId="41ff-7fc9-d4a0-da2" primary="false"/>
-      </ns0:categoryLinks>
-      <ns0:selectionEntries>
-        <ns0:selectionEntry id="b14e-e978-18ff-947b" name="Questoris Knight Moirax" hidden="false" collective="false" import="true" type="model">
-          <ns0:constraints>
-            <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0b5e-afc2-57b9-b42d"/>
-            <ns0:constraint type="max" value="4" field="selections" scope="parent" shared="true" id="c247-e674-183c-3f12"/>
-          </ns0:constraints>
-          <ns0:profiles>
-            <ns0:profile id="91c7-e292-6e00-6519" name="Questoris Knight Moirax" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="bec5-3f6f-4d35-e82f" page="71">
-              <ns0:characteristics>
-                <ns0:characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Armiger</ns0:characteristic>
-                <ns0:characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</ns0:characteristic>
-                <ns0:characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</ns0:characteristic>
-                <ns0:characteristic name="BS" typeId="74ae-c840-0036-d244">4</ns0:characteristic>
-                <ns0:characteristic name="S" typeId="e478-41d4-a092-48a8">7</ns0:characteristic>
-                <ns0:characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">7</ns0:characteristic>
-                <ns0:characteristic name="W" typeId="57ee-1126-32a9-5672">6</ns0:characteristic>
-                <ns0:characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</ns0:characteristic>
-                <ns0:characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</ns0:characteristic>
-                <ns0:characteristic name="Ld" typeId="e8a6-1da9-d384-8727">8</ns0:characteristic>
-                <ns0:characteristic name="Save" typeId="e593-6b3c-f169-04f0">3+</ns0:characteristic>
-              </ns0:characteristics>
-            </ns0:profile>
-          </ns0:profiles>
-          <ns0:entryLinks>
-            <ns0:entryLink id="bc59-eb3c-f7b2-98ec" name="Ionic Deflector" hidden="false" collective="false" import="true" targetId="c587-8d02-aaba-ce19" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1b69-3030-eb82-37e5"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2f76-3df4-a079-d201"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-            <ns0:entryLink id="621f-9276-f9ae-101a" name="Rad Furnace" hidden="false" collective="false" import="true" targetId="18da-a26c-bdd4-8a5f" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0952-89c6-3065-65c3"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7e6d-db0b-d264-cfb6"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-          </ns0:entryLinks>
-          <ns0:selectionEntryGroups>
-            <ns0:selectionEntryGroup id="c7d8-1ad7-ca40-bbce" name="Exchange Siege Claw with in-built Irad-Cleanser" hidden="false" collective="false" import="true" defaultSelectionEntryId="72f0-5075-9bbb-af31">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="095f-4ae8-0e59-e12c"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c30c-249a-d964-300f"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="72f0-5075-9bbb-af31" name="Siege Claw with In-Built Irad-Cleanser" hidden="false" collective="false" import="true" targetId="6a06-cbf5-fbbf-85fe" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b420-7e82-bece-fb9f"/>
-                  </ns0:constraints>
-                </ns0:entryLink>
-                <ns0:entryLink id="39cc-65af-de15-fbb3" name="Volkite Veuglaire" hidden="false" collective="false" import="true" targetId="0dd0-0edf-9526-cc6b" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6bf8-d14d-0fb1-81e7"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="1abf-c8bb-59c3-9ddd" name="Lightning Lock" hidden="false" collective="false" import="true" targetId="dd74-951d-8540-5ea1" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="caa3-4b6e-5e47-079e"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="bfdf-80c0-b990-3d0f" name="Conversion Beam Cannon" hidden="false" collective="false" import="true" targetId="5775-0d94-8e13-8c1f" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="af63-12db-b041-1244"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="55b0-f1f1-d581-cbe9" name="Graviton Pulsar" hidden="false" collective="false" import="true" targetId="115a-86e7-896f-b872" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d9da-0455-a330-55b1"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="7382-fc3c-8c4c-9747" name="Exchange Volkite Veuglaire" hidden="false" collective="false" import="true" defaultSelectionEntryId="2b40-82ac-9725-69c8">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5af2-9952-3c67-c981"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f935-bcac-b2da-bf33"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="2b40-82ac-9725-69c8" name="Volkite Veuglaire" hidden="false" collective="false" import="true" targetId="0dd0-0edf-9526-cc6b" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="278f-68a4-8622-2316"/>
-                  </ns0:constraints>
-                </ns0:entryLink>
-                <ns0:entryLink id="0d09-b29f-083a-f5b8" name="Siege Claw with In-Built Irad-Cleanser" hidden="false" collective="false" import="true" targetId="6a06-cbf5-fbbf-85fe" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aad6-cc6c-6754-b8e7"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="6cdd-da94-ee3a-973c" name="Lightning Lock" hidden="false" collective="false" import="true" targetId="dd74-951d-8540-5ea1" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="43d9-a32e-0bb0-8569"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="0130-ef8e-ecdf-a1e3" name="Conversion Beam Cannon" hidden="false" collective="false" import="true" targetId="5775-0d94-8e13-8c1f" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e62b-e3bf-644e-ab7c"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="aab7-cc9d-e1ef-b0e0" name="Graviton Pulsar" hidden="false" collective="false" import="true" targetId="115a-86e7-896f-b872" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="33d1-0009-281a-2856"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-          </ns0:selectionEntryGroups>
-          <ns0:costs>
-            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="225"/>
-          </ns0:costs>
-        </ns0:selectionEntry>
-      </ns0:selectionEntries>
-      <ns0:costs>
-        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-      </ns0:costs>
-    </ns0:selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="42e7-243a-86c0-0e58" name="Knight Maeliviax" hidden="false" collective="false" import="true" type="unit" publicationId="bec5-3f6f-4d35-e82f" page="72">
-      <ns0:modifiers>
-        <ns0:modifier type="set" value="true" field="hidden">
-          <ns0:conditions>
-            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
-          </ns0:conditions>
-        </ns0:modifier>
-      </ns0:modifiers>
-      <ns0:infoLinks>
-        <ns0:infoLink id="ea29-f4c1-3145-6512" name="Fleet (3)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
-          <ns0:modifiers>
-            <ns0:modifier type="set" field="name" value="Fleet (3)"/>
-          </ns0:modifiers>
-        </ns0:infoLink>
-      </ns0:infoLinks>
-      <ns0:categoryLinks>
-        <ns0:categoryLink id="f3c4-ada0-71d3-538c" name="Vehicle:" hidden="false" targetId="e2b6-b770-784c-9e95" primary="false"/>
-        <ns0:categoryLink id="c884-627e-a91f-f91a" name="Knight Sub-type" hidden="false" targetId="437f-7773-a0d0-6061" primary="false"/>
-      </ns0:categoryLinks>
-      <ns0:selectionEntries>
-        <ns0:selectionEntry id="1eb5-e07b-6816-52a9" name="Knight Maeliviax" hidden="false" collective="false" import="true" type="model">
-          <ns0:constraints>
-            <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c2f8-a747-c458-c6bb"/>
-            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a17c-42da-91dc-080a"/>
-          </ns0:constraints>
-          <ns0:profiles>
-            <ns0:profile id="3e09-9acf-50f6-d57c" name="Knight Maeliviax" hidden="false" typeId="75b5-9f7a-156e-6889" typeName="Knights and Titans" publicationId="bec5-3f6f-4d35-e82f" page="72">
-              <ns0:characteristics>
-                <ns0:characteristic name="Unit Type" typeId="3c44-1e2a-23fe-c9e0">Vehicle (Knight)</ns0:characteristic>
-                <ns0:characteristic name="Move" typeId="7f12-0cc3-9dcd-25bc">-</ns0:characteristic>
-                <ns0:characteristic name="WS" typeId="4227-8eed-0c5c-a2d9">4</ns0:characteristic>
-                <ns0:characteristic name="BS" typeId="6c5a-df71-fefa-2ee3">4</ns0:characteristic>
-                <ns0:characteristic name="S" typeId="02ba-082e-e385-1ede">8</ns0:characteristic>
-                <ns0:characteristic name="Front" typeId="0d00-68d8-0535-e898">13</ns0:characteristic>
-                <ns0:characteristic name="Side" typeId="cb92-5809-d327-6981">12</ns0:characteristic>
-                <ns0:characteristic name="Rear" typeId="8fa4-6e34-29c4-d8c6">12</ns0:characteristic>
-                <ns0:characteristic name="I" typeId="91b3-4335-71bf-3fa9">4</ns0:characteristic>
-                <ns0:characteristic name="A" typeId="d54a-56a6-68c5-ae72">3</ns0:characteristic>
-                <ns0:characteristic name="HP" typeId="2490-aa2f-f5db-6070">6</ns0:characteristic>
-              </ns0:characteristics>
-            </ns0:profile>
-          </ns0:profiles>
-          <ns0:entryLinks>
-            <ns0:entryLink id="1e6e-8eed-0b5b-56c5" name="Ion Shield" hidden="false" collective="false" import="true" targetId="dde9-961b-5765-21a2" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e3bd-827a-3857-ed46"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="538e-e01d-b4ea-1152"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-          </ns0:entryLinks>
-          <ns0:selectionEntryGroups>
-            <ns0:selectionEntryGroup id="731f-ac67-cef0-cad9" name="Exchange Arm Mounted Reaper Chainsword" hidden="false" collective="false" import="true" defaultSelectionEntryId="a9f8-de39-557f-d1a2">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4ea5-45af-4758-9caf"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5ef0-8fea-9f9b-091c"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="a9f8-de39-557f-d1a2" name="Arm Mounted Reaper Chainsword" hidden="false" collective="false" import="true" targetId="2164-1725-d032-ed49" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="Arm Mounted Reaper Chainsword"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d5cc-bdc7-7d95-a3e1"/>
-                  </ns0:constraints>
-                </ns0:entryLink>
-                <ns0:entryLink id="b705-02c6-cec6-0f30" name="Thunderstrike Gauntlet" hidden="false" collective="false" import="true" targetId="923a-c8cb-bcf8-b530" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6376-c1f7-80e7-5887"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="34d9-70a7-3ebc-5cc9" name="Electroscourge Flail" hidden="false" collective="false" import="true" targetId="2ff6-98e6-b751-99b3" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="55c1-d225-f465-3f68"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="bfe1-e4d5-00c0-2bb9" name="Exchange Arm Mounted Avenger Gatling Cannon" hidden="false" collective="false" import="true" defaultSelectionEntryId="7c65-c2f5-b4c3-1305">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d5a3-b4d1-948b-6c7c"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e58c-255d-1be8-7137"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="7c65-c2f5-b4c3-1305" name="Arm Mounted Avenger Gatling Cannon" hidden="false" collective="false" import="true" targetId="13f4-be52-e1a7-4e51" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="Arm Mounted Avenger Gatling Cannon"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f0dd-ebc2-66c9-ce8f"/>
-                  </ns0:constraints>
-                </ns0:entryLink>
-                <ns0:entryLink id="b571-34d7-0ba4-9cea" name="Volkite Combustor" hidden="false" collective="false" import="true" targetId="1b60-d60e-6398-b6c1" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b1ea-aa24-f452-cc9e"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="a51f-bdf7-c317-f167" name="Neutron Spear" hidden="false" collective="false" import="true" targetId="34fd-baec-62ad-6147" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6a5c-ea07-244c-e480"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="617c-8eea-a76b-d9a0" name="Exchange Hull (Front) Mounted Heavy Stubber" hidden="false" collective="false" import="true" defaultSelectionEntryId="2e89-a14d-31fc-5a9d">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2483-0fbe-bd2e-ad89"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="50c8-55b6-cc4c-4193"/>
-              </ns0:constraints>
-              <ns0:entryLinks>
-                <ns0:entryLink id="2e89-a14d-31fc-5a9d" name="Hull (Front) Mounted Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="Hull (Front) Mounted Heavy Stubber"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c3e4-b481-1019-88d5"/>
-                  </ns0:constraints>
-                </ns0:entryLink>
-                <ns0:entryLink id="2fdb-446a-ba6b-c285" name="Hull (Front) Mounted Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="Hull (Front) Mounted Multi-Laser"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bbed-7992-1920-f564"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-                <ns0:entryLink id="aaad-37a1-bc90-c6ad" name="Hull (Front) Mounted Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
-                  <ns0:modifiers>
-                    <ns0:modifier type="set" field="name" value="Hull (Front) Mounted Meltagun"/>
-                  </ns0:modifiers>
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2f6d-74f1-bb98-2722"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-            <ns0:selectionEntryGroup id="64b6-b0da-a2e4-69dc" name="Any Knight Maeliviax may purchase:" hidden="false" collective="false" import="true">
-              <ns0:entryLinks>
-                <ns0:entryLink id="cc39-9f2b-1257-bb67" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
-                  <ns0:constraints>
-                    <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8856-5e82-2af8-08a8"/>
-                  </ns0:constraints>
-                  <ns0:costs>
-                    <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </ns0:costs>
-                </ns0:entryLink>
-              </ns0:entryLinks>
-            </ns0:selectionEntryGroup>
-          </ns0:selectionEntryGroups>
-          <ns0:costs>
-            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-          </ns0:costs>
-        </ns0:selectionEntry>
-      </ns0:selectionEntries>
-      <ns0:costs>
-        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="400"/>
-      </ns0:costs>
-    </ns0:selectionEntry>
+    <selectionEntry id="1cdf-ec21-02bf-6b1a" name="Questoris Knight Moirax Talon" hidden="false" collective="false" import="true" type="unit" publicationId="bec5-3f6f-4d35-e82f" page="71">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="2fca-3059-5767-168d" name="Fleet (2)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fleet (2)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="dd1f-99e3-d522-3973" name="Greuso Protocol" hidden="false" targetId="e733-829a-9f32-dc32" type="rule"/>
+        <infoLink id="b53a-0182-5238-bb1a" name="Moirax Talon" hidden="false" targetId="fe78-99f7-0fc2-8018" type="rule"/>
+        <infoLink id="35e5-ed4b-5cb3-768b" name="Move Through Cover" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
+        <infoLink id="98f2-6efe-87d0-c5a5" name="Night Vision" hidden="false" targetId="683e-b4f2-f032-d31b" type="rule"/>
+        <infoLink id="c767-d1cb-7657-6e1d" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="8ea3-bacd-d6a7-0310" name="Armiger Unit Type" hidden="false" targetId="41ff-7fc9-d4a0-da2" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="b14e-e978-18ff-947b" name="Questoris Knight Moirax" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0b5e-afc2-57b9-b42d"/>
+            <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="c247-e674-183c-3f12"/>
+          </constraints>
+          <profiles>
+            <profile id="91c7-e292-6e00-6519" name="Questoris Knight Moirax" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="bec5-3f6f-4d35-e82f" page="71">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Armiger</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">7</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">7</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">6</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">8</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">3+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <entryLinks>
+            <entryLink id="bc59-eb3c-f7b2-98ec" name="Ionic Deflector" hidden="false" collective="false" import="true" targetId="c587-8d02-aaba-ce19" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1b69-3030-eb82-37e5"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2f76-3df4-a079-d201"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="621f-9276-f9ae-101a" name="Rad Furnace" hidden="false" collective="false" import="true" targetId="18da-a26c-bdd4-8a5f" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0952-89c6-3065-65c3"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7e6d-db0b-d264-cfb6"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="c7d8-1ad7-ca40-bbce" name="Exchange Siege Claw with in-built Irad-Cleanser" hidden="false" collective="false" import="true" defaultSelectionEntryId="72f0-5075-9bbb-af31">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="095f-4ae8-0e59-e12c"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c30c-249a-d964-300f"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="72f0-5075-9bbb-af31" name="Siege Claw with In-Built Irad-Cleanser" hidden="false" collective="false" import="true" targetId="6a06-cbf5-fbbf-85fe" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b420-7e82-bece-fb9f"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="39cc-65af-de15-fbb3" name="Volkite Veuglaire" hidden="false" collective="false" import="true" targetId="0dd0-0edf-9526-cc6b" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6bf8-d14d-0fb1-81e7"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="1abf-c8bb-59c3-9ddd" name="Lightning Lock" hidden="false" collective="false" import="true" targetId="dd74-951d-8540-5ea1" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="caa3-4b6e-5e47-079e"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="bfdf-80c0-b990-3d0f" name="Conversion Beam Cannon" hidden="false" collective="false" import="true" targetId="5775-0d94-8e13-8c1f" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="af63-12db-b041-1244"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="55b0-f1f1-d581-cbe9" name="Graviton Pulsar" hidden="false" collective="false" import="true" targetId="115a-86e7-896f-b872" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d9da-0455-a330-55b1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="7382-fc3c-8c4c-9747" name="Exchange Volkite Veuglaire" hidden="false" collective="false" import="true" defaultSelectionEntryId="2b40-82ac-9725-69c8">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5af2-9952-3c67-c981"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f935-bcac-b2da-bf33"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="2b40-82ac-9725-69c8" name="Volkite Veuglaire" hidden="false" collective="false" import="true" targetId="0dd0-0edf-9526-cc6b" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="278f-68a4-8622-2316"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="0d09-b29f-083a-f5b8" name="Siege Claw with In-Built Irad-Cleanser" hidden="false" collective="false" import="true" targetId="6a06-cbf5-fbbf-85fe" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aad6-cc6c-6754-b8e7"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="6cdd-da94-ee3a-973c" name="Lightning Lock" hidden="false" collective="false" import="true" targetId="dd74-951d-8540-5ea1" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="43d9-a32e-0bb0-8569"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="0130-ef8e-ecdf-a1e3" name="Conversion Beam Cannon" hidden="false" collective="false" import="true" targetId="5775-0d94-8e13-8c1f" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e62b-e3bf-644e-ab7c"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="aab7-cc9d-e1ef-b0e0" name="Graviton Pulsar" hidden="false" collective="false" import="true" targetId="115a-86e7-896f-b872" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="33d1-0009-281a-2856"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="225"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="42e7-243a-86c0-0e58" name="Knight Maeliviax" hidden="false" collective="false" import="true" type="unit" publicationId="bec5-3f6f-4d35-e82f" page="72">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="ea29-f4c1-3145-6512" name="Fleet (3)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fleet (3)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="f3c4-ada0-71d3-538c" name="Vehicle:" hidden="false" targetId="e2b6-b770-784c-9e95" primary="false"/>
+        <categoryLink id="c884-627e-a91f-f91a" name="Knight Sub-type" hidden="false" targetId="437f-7773-a0d0-6061" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="1eb5-e07b-6816-52a9" name="Knight Maeliviax" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c2f8-a747-c458-c6bb"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a17c-42da-91dc-080a"/>
+          </constraints>
+          <profiles>
+            <profile id="3e09-9acf-50f6-d57c" name="Knight Maeliviax" hidden="false" typeId="75b5-9f7a-156e-6889" typeName="Knights and Titans" publicationId="bec5-3f6f-4d35-e82f" page="72">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="3c44-1e2a-23fe-c9e0">Vehicle (Knight)</characteristic>
+                <characteristic name="Move" typeId="7f12-0cc3-9dcd-25bc">-</characteristic>
+                <characteristic name="WS" typeId="4227-8eed-0c5c-a2d9">4</characteristic>
+                <characteristic name="BS" typeId="6c5a-df71-fefa-2ee3">4</characteristic>
+                <characteristic name="S" typeId="02ba-082e-e385-1ede">8</characteristic>
+                <characteristic name="Front" typeId="0d00-68d8-0535-e898">13</characteristic>
+                <characteristic name="Side" typeId="cb92-5809-d327-6981">12</characteristic>
+                <characteristic name="Rear" typeId="8fa4-6e34-29c4-d8c6">12</characteristic>
+                <characteristic name="I" typeId="91b3-4335-71bf-3fa9">4</characteristic>
+                <characteristic name="A" typeId="d54a-56a6-68c5-ae72">3</characteristic>
+                <characteristic name="HP" typeId="2490-aa2f-f5db-6070">6</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <entryLinks>
+            <entryLink id="1e6e-8eed-0b5b-56c5" name="Ion Shield" hidden="false" collective="false" import="true" targetId="dde9-961b-5765-21a2" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e3bd-827a-3857-ed46"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="538e-e01d-b4ea-1152"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="731f-ac67-cef0-cad9" name="Exchange Arm Mounted Reaper Chainsword" hidden="false" collective="false" import="true" defaultSelectionEntryId="a9f8-de39-557f-d1a2">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4ea5-45af-4758-9caf"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5ef0-8fea-9f9b-091c"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="a9f8-de39-557f-d1a2" name="Arm Mounted Reaper Chainsword" hidden="false" collective="false" import="true" targetId="2164-1725-d032-ed49" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Arm Mounted Reaper Chainsword"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d5cc-bdc7-7d95-a3e1"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="b705-02c6-cec6-0f30" name="Thunderstrike Gauntlet" hidden="false" collective="false" import="true" targetId="923a-c8cb-bcf8-b530" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6376-c1f7-80e7-5887"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="34d9-70a7-3ebc-5cc9" name="Electroscourge Flail" hidden="false" collective="false" import="true" targetId="2ff6-98e6-b751-99b3" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="55c1-d225-f465-3f68"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="bfe1-e4d5-00c0-2bb9" name="Exchange Arm Mounted Avenger Gatling Cannon" hidden="false" collective="false" import="true" defaultSelectionEntryId="7c65-c2f5-b4c3-1305">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d5a3-b4d1-948b-6c7c"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e58c-255d-1be8-7137"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="7c65-c2f5-b4c3-1305" name="Arm Mounted Avenger Gatling Cannon" hidden="false" collective="false" import="true" targetId="13f4-be52-e1a7-4e51" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Arm Mounted Avenger Gatling Cannon"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f0dd-ebc2-66c9-ce8f"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="b571-34d7-0ba4-9cea" name="Volkite Combustor" hidden="false" collective="false" import="true" targetId="1b60-d60e-6398-b6c1" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b1ea-aa24-f452-cc9e"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="a51f-bdf7-c317-f167" name="Neutron Spear" hidden="false" collective="false" import="true" targetId="34fd-baec-62ad-6147" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6a5c-ea07-244c-e480"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="617c-8eea-a76b-d9a0" name="Exchange Hull (Front) Mounted Heavy Stubber" hidden="false" collective="false" import="true" defaultSelectionEntryId="2e89-a14d-31fc-5a9d">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2483-0fbe-bd2e-ad89"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="50c8-55b6-cc4c-4193"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="2e89-a14d-31fc-5a9d" name="Hull (Front) Mounted Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Front) Mounted Heavy Stubber"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c3e4-b481-1019-88d5"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="2fdb-446a-ba6b-c285" name="Hull (Front) Mounted Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Front) Mounted Multi-Laser"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bbed-7992-1920-f564"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="aaad-37a1-bc90-c6ad" name="Hull (Front) Mounted Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Front) Mounted Meltagun"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2f6d-74f1-bb98-2722"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="64b6-b0da-a2e4-69dc" name="Any Knight Maeliviax may purchase:" hidden="false" collective="false" import="true">
+              <entryLinks>
+                <entryLink id="cc39-9f2b-1257-bb67" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8856-5e82-2af8-08a8"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="400"/>
+      </costs>
+    </selectionEntry>
   </sharedSelectionEntries>
 </catalogue>

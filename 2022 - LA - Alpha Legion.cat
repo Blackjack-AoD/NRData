@@ -5516,19 +5516,19 @@
         <categoryLink targetId="7aee-565f-b0ae-294e" id="e24a-b0cd-50f0-ec37" primary="true" name="Elites:"/>
       </categoryLinks>
     </entryLink>
-    <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="7488-17f6-5f44-1574" name="Omegon" hidden="false" collective="false" import="true" targetId="eb41-a4fd-a2c2-b497" type="selectionEntry">
-      <ns0:modifiers>
-        <ns0:modifier type="set" value="true" field="hidden">
-          <ns0:conditions>
-            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
-          </ns0:conditions>
-        </ns0:modifier>
-      </ns0:modifiers>
-      <ns0:categoryLinks>
-        <ns0:categoryLink id="3f37-3426-c703-f05d" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <ns0:categoryLink id="12d2-f032-208c-8b47" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
-      </ns0:categoryLinks>
-    </ns0:entryLink>
+    <entryLink id="7488-17f6-5f44-1574" name="Omegon" hidden="false" collective="false" import="true" targetId="eb41-a4fd-a2c2-b497" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="3f37-3426-c703-f05d" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="12d2-f032-208c-8b47" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry id="6161-d387-f086-0958" name="Lernaean Terminator Squad" publicationId="09c5-eeae-f398-b653" page="338" hidden="false" collective="false" import="true" type="unit">
@@ -6561,15 +6561,15 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <ns0:entryLink xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="f026-f020-1517-0e3b" name="Legion Rhino Advancer" hidden="false" collective="false" import="true" targetId="0fef-aee7-5d64-06f1" type="selectionEntry">
-              <ns0:modifiers>
-                <ns0:modifier type="set" value="true" field="hidden">
-                  <ns0:conditions>
-                    <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
-                  </ns0:conditions>
-                </ns0:modifier>
-              </ns0:modifiers>
-            </ns0:entryLink>
+            <entryLink id="f026-f020-1517-0e3b" name="Legion Rhino Advancer" hidden="false" collective="false" import="true" targetId="0fef-aee7-5d64-06f1" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -7341,126 +7341,126 @@ A weapon with this special rule may not be used to make Shooting Attacks as part
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <ns0:selectionEntry xmlns:ns0="http://www.battlescribe.net/schema/catalogueSchema" id="eb41-a4fd-a2c2-b497" name="Omegon" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="213">
-      <ns0:modifiers>
-        <ns0:modifier type="set" value="true" field="hidden">
-          <ns0:conditions>
-            <ns0:condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
-          </ns0:conditions>
-        </ns0:modifier>
-      </ns0:modifiers>
-      <ns0:infoLinks>
-        <ns0:infoLink id="cac4-634f-6213-0093" name="Legiones Astartes (Alpha Legion)" hidden="false" targetId="2a9e-be1f-d6c1-0ec4" type="rule"/>
-        <ns0:infoLink id="0254-566a-d6db-8941" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
-        <ns0:infoLink id="95fb-e5d9-1b31-6dc3" name="Adamantium Will (3+)" hidden="false" targetId="4380-44a5-f01a-d964" type="rule">
-          <ns0:modifiers>
-            <ns0:modifier type="set" field="name" value="Adamantium Will (3+)"/>
-          </ns0:modifiers>
-        </ns0:infoLink>
-        <ns0:infoLink id="567a-72b5-aadb-eed9" name="Pathfinder" hidden="false" targetId="ec97-7aa8-49f5-b298" type="rule"/>
-        <ns0:infoLink id="2061-fa47-fd8e-0b52" name="Move Through Cover" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
-        <ns0:infoLink id="be46-7f63-c959-c4b8" name="Shrouded (5+)" hidden="false" targetId="10c3-fdb0-089f-ca65" type="rule">
-          <ns0:modifiers>
-            <ns0:modifier type="set" field="name" value="Shrouded (5+)"/>
-          </ns0:modifiers>
-        </ns0:infoLink>
-        <ns0:infoLink id="f3e4-9184-2cc7-d6f0" name="Walker in Shadow" hidden="false" targetId="671f-2208-f329-ec00" type="rule"/>
-      </ns0:infoLinks>
-      <ns0:categoryLinks>
-        <ns0:categoryLink id="5ba9-ca9c-8c98-51ae" name="Primarch Unit Type" hidden="false" targetId="ad5f-31db-8bc7-5c46" primary="false"/>
-        <ns0:categoryLink id="b0b1-363d-82cb-7d7c" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
-      </ns0:categoryLinks>
-      <ns0:selectionEntries>
-        <ns0:selectionEntry id="4419-86d3-b7b2-57c2" name="Omegon" hidden="false" collective="false" import="true" type="model">
-          <ns0:constraints>
-            <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0b98-8f56-dc64-0ded"/>
-            <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e7cd-8116-8172-8df8"/>
-          </ns0:constraints>
-          <ns0:profiles>
-            <ns0:profile id="1ff9-5c6e-c3b3-9b87" name="Omegon" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="213">
-              <ns0:characteristics>
-                <ns0:characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Primarch (Skirmish, Unique*)</ns0:characteristic>
-                <ns0:characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</ns0:characteristic>
-                <ns0:characteristic name="WS" typeId="cc42-7ed5-7092-5c84">7</ns0:characteristic>
-                <ns0:characteristic name="BS" typeId="74ae-c840-0036-d244">7</ns0:characteristic>
-                <ns0:characteristic name="S" typeId="e478-41d4-a092-48a8">6</ns0:characteristic>
-                <ns0:characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">6</ns0:characteristic>
-                <ns0:characteristic name="W" typeId="57ee-1126-32a9-5672">6</ns0:characteristic>
-                <ns0:characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</ns0:characteristic>
-                <ns0:characteristic name="A" typeId="f111-2ce5-dd12-d6b0">6</ns0:characteristic>
-                <ns0:characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</ns0:characteristic>
-                <ns0:characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</ns0:characteristic>
-              </ns0:characteristics>
-            </ns0:profile>
-          </ns0:profiles>
-          <ns0:entryLinks>
-            <ns0:entryLink id="c588-89a2-67cb-4cf5" name="The Basilisk's Raiment" hidden="false" collective="false" import="true" targetId="578f-fdb1-0942-28c9" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8a6a-8f3b-4388-bcd6"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ea17-ddb5-137e-4553"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-            <ns0:entryLink id="88a5-f157-3003-55bb" name="The Whispering Death" hidden="false" collective="false" import="true" targetId="7a9b-f422-9718-94a4" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="eef7-3115-6228-ddaf"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c544-f3e0-35b5-46ee"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-            <ns0:entryLink id="b130-76a1-068a-ee08" name="The Pale Sword" hidden="false" collective="false" import="true" targetId="c718-08ff-8f51-f910" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="49f5-318d-5a42-b599"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3079-93c8-e0d7-7d53"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-            <ns0:entryLink id="2c8d-a013-4d05-e765" name="The Hydra's Spite" hidden="false" collective="false" import="true" targetId="5e96-7440-51bf-c8f3" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="256c-1a62-773e-15b3"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="08cb-d1eb-026e-f108"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-            <ns0:entryLink id="332f-4770-4f09-d74c" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="bcd0-d3db-98de-27a4"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="10ff-4d17-b591-1adf"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-            <ns0:entryLink id="7e72-7884-49fd-830d" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0668-ee1a-c148-d8bc"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="221d-eee6-86b2-d90f"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-            <ns0:entryLink id="dca6-1c18-2027-5ec9" name="Meltabombs" hidden="false" collective="false" import="true" targetId="b9dd-3b21-f3f8-78e3" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="312d-f359-66b1-0b8e"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="56b0-8b48-a8ae-a78e"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-            <ns0:entryLink id="2a79-0f05-d0d4-a01d" name="Shroud Bombs" hidden="false" collective="false" import="true" targetId="5d4d-36b7-6bf5-fc92" type="selectionEntry">
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="bfaf-7439-e9b6-f15f"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="85a4-850d-f619-a526"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-            <ns0:entryLink id="f5bf-6e18-c9e7-27fc" name="Three Venom Spheres" hidden="false" collective="false" import="true" targetId="82f5-cca1-51a0-31dd" type="selectionEntry">
-              <ns0:modifiers>
-                <ns0:modifier type="set" field="name" value="Three Venom Spheres"/>
-              </ns0:modifiers>
-              <ns0:constraints>
-                <ns0:constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9363-a779-9d25-b826"/>
-                <ns0:constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bd8b-48c8-e50a-f061"/>
-              </ns0:constraints>
-            </ns0:entryLink>
-          </ns0:entryLinks>
-          <ns0:costs>
-            <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-          </ns0:costs>
-        </ns0:selectionEntry>
-      </ns0:selectionEntries>
-      <ns0:costs>
-        <ns0:cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="450"/>
-      </ns0:costs>
-    </ns0:selectionEntry>
+    <selectionEntry id="eb41-a4fd-a2c2-b497" name="Omegon" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="213">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="cac4-634f-6213-0093" name="Legiones Astartes (Alpha Legion)" hidden="false" targetId="2a9e-be1f-d6c1-0ec4" type="rule"/>
+        <infoLink id="0254-566a-d6db-8941" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
+        <infoLink id="95fb-e5d9-1b31-6dc3" name="Adamantium Will (3+)" hidden="false" targetId="4380-44a5-f01a-d964" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Adamantium Will (3+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="567a-72b5-aadb-eed9" name="Pathfinder" hidden="false" targetId="ec97-7aa8-49f5-b298" type="rule"/>
+        <infoLink id="2061-fa47-fd8e-0b52" name="Move Through Cover" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
+        <infoLink id="be46-7f63-c959-c4b8" name="Shrouded (5+)" hidden="false" targetId="10c3-fdb0-089f-ca65" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Shrouded (5+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="f3e4-9184-2cc7-d6f0" name="Walker in Shadow" hidden="false" targetId="671f-2208-f329-ec00" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="5ba9-ca9c-8c98-51ae" name="Primarch Unit Type" hidden="false" targetId="ad5f-31db-8bc7-5c46" primary="false"/>
+        <categoryLink id="b0b1-363d-82cb-7d7c" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="4419-86d3-b7b2-57c2" name="Omegon" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0b98-8f56-dc64-0ded"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e7cd-8116-8172-8df8"/>
+          </constraints>
+          <profiles>
+            <profile id="1ff9-5c6e-c3b3-9b87" name="Omegon" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="213">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Primarch (Skirmish, Unique*)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">7</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">7</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">6</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">6</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">6</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">6</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <entryLinks>
+            <entryLink id="c588-89a2-67cb-4cf5" name="The Basilisk's Raiment" hidden="false" collective="false" import="true" targetId="578f-fdb1-0942-28c9" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8a6a-8f3b-4388-bcd6"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ea17-ddb5-137e-4553"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="88a5-f157-3003-55bb" name="The Whispering Death" hidden="false" collective="false" import="true" targetId="7a9b-f422-9718-94a4" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="eef7-3115-6228-ddaf"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c544-f3e0-35b5-46ee"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="b130-76a1-068a-ee08" name="The Pale Sword" hidden="false" collective="false" import="true" targetId="c718-08ff-8f51-f910" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="49f5-318d-5a42-b599"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3079-93c8-e0d7-7d53"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="2c8d-a013-4d05-e765" name="The Hydra's Spite" hidden="false" collective="false" import="true" targetId="5e96-7440-51bf-c8f3" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="256c-1a62-773e-15b3"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="08cb-d1eb-026e-f108"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="332f-4770-4f09-d74c" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="bcd0-d3db-98de-27a4"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="10ff-4d17-b591-1adf"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="7e72-7884-49fd-830d" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0668-ee1a-c148-d8bc"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="221d-eee6-86b2-d90f"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="dca6-1c18-2027-5ec9" name="Meltabombs" hidden="false" collective="false" import="true" targetId="b9dd-3b21-f3f8-78e3" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="312d-f359-66b1-0b8e"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="56b0-8b48-a8ae-a78e"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="2a79-0f05-d0d4-a01d" name="Shroud Bombs" hidden="false" collective="false" import="true" targetId="5d4d-36b7-6bf5-fc92" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="bfaf-7439-e9b6-f15f"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="85a4-850d-f619-a526"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="f5bf-6e18-c9e7-27fc" name="Three Venom Spheres" hidden="false" collective="false" import="true" targetId="82f5-cca1-51a0-31dd" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" field="name" value="Three Venom Spheres"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9363-a779-9d25-b826"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bd8b-48c8-e50a-f061"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="450"/>
+      </costs>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup id="a1f6-6ccd-6b3e-aba2" name="Warlord Traits" hidden="false" collective="false" import="true">
