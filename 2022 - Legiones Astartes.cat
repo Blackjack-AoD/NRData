@@ -73050,7 +73050,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e69b-c8a2-c125-0595"/>
                       </constraints>
                       <costs>
-                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
                       </costs>
                     </entryLink>
                     <entryLink import="true" name="Saturnine Disruption fist" hidden="false" id="d5b5-020c-81c9-2427" type="selectionEntry" targetId="ee82-cfc5-dbd3-2532">
@@ -73198,19 +73198,28 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                   <constraints>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="62ac-9f3b-7c00-f763"/>
                   </constraints>
+                  <entryLinks>
+                    <entryLink import="true" name="Saturnine Concussion Hammer" hidden="false" id="7db2-f68f-8217-fcb9" type="selectionEntry" targetId="7b41-fef3-c81f-9dfc">
+                      <modifiers>
+                        <modifier type="set" value="0" field="3bb9-56d5-6be9-5b5d">
+                          <conditions>
+                            <condition type="atLeast" value="1" field="selections" scope="parent" childId="640d-7a5a-ff5e-a53b" shared="true" includeChildSelections="true"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3bb9-56d5-6be9-5b5d"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
                 </entryLink>
                 <entryLink import="true" name="Saturnine Ranged Weapon" hidden="false" id="c9ac-d5ab-1f2b-3c56" type="selectionEntryGroup" targetId="338d-1216-201c-38ac">
                   <constraints>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="b14c-ce32-d3d4-d966"/>
                   </constraints>
-                </entryLink>
-                <entryLink import="true" name="Saturnine Concussion Hammer" hidden="false" id="7db2-f68f-8217-fcb9" type="selectionEntry" targetId="7b41-fef3-c81f-9dfc">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3bb9-56d5-6be9-5b5d"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </costs>
                 </entryLink>
               </entryLinks>
               <costs>
