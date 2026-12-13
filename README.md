@@ -46,6 +46,7 @@ Changes from Second Edition:
 - Heavy chainaxe given a 2nd edition profile: S+3, AP -, Melee, Shred, Two-handed, +5pts (3rd Edition Units toggle). Characters and sergeants can take it wherever they can take a chainaxe or heavy chainsword. One in five for Assault, Despoiler and Legion melee squads (Reavers, Grey Slayers, Grey Stalkers, Sanctifiers, Raptors, Red-Marked, Terata). Every model in Veteran Assault and Veteran Despoiler squads, and in World Eaters Assault and Despoiler squads
 - Veteran Assault and Veteran Despoiler squads now 0-1 per detachment, same as Veteran Breachers
 - Legion Rhino Advancer (Liber Panoptica Units toggle) added as a dedicated transport for the Legion units that could take a Rhino but not the Advancer: Iron Revenants, Infernus Strike-Clade Squad, Red-Marked Squad
+- Liber Panoptica Rites of War fixed: legion rites (The Iron Without, Bolt From Blue Skies, The Gates of Hel, The Red Marked, Rukal Breacher Battalion) now only show for their own legion, and all eight Panoptica rites need the Expanded Rites toggle. Allegiance and allied-detachment limits from the book are applied. Rule text for the five legion rites corrected from Liber Centura v1.6 (it had picked up the wrong section), and Shifting Tides moved from Storm-Lance Tumen to Tactica Obliqua
 
 ### Mechanicum/Titan Legions
 - Added Galvanic rifle from 40k to Secutarii Peltasts so Regular rangers can be proxied in, Radium Jazzail also added
