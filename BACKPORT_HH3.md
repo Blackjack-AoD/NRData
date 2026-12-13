@@ -87,7 +87,7 @@ These are in the game system's *Rites of War* group. They are hidden unless both
   * Ultramarines: Primus Demi-Company
   * Thousand Sons: Prosperine Convocation
   * Sons of Horus: Supremacy Cadre
-* Any Legion: Planetfall Speartip, Storm Battery, Veteran Cadre, Maelstrom Sentry Battery, Apothecarion Delegation, Linebreaker Echelon
+* Removed (13 Dec): Planetfall Speartip, Storm Battery, Veteran Cadre, Maelstrom Sentry Battery, Apothecarion Delegation and Linebreaker Echelon. In 3rd edition these are extra detachments, not Rites of War, and the 2nd edition versions did not fit. They are kept on the `3e-detachment-extras` branch.
 
 ## Checked and *not* ported (rename or minor tweak of existing 2e content)
 

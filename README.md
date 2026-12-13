@@ -46,6 +46,7 @@ Changes from Second Edition:
 - Heavy chainaxe given a 2nd edition profile: S+3, AP -, Melee, Shred, Two-handed, +5pts (3rd Edition Units toggle). Characters and sergeants can take it wherever they can take a chainaxe or heavy chainsword. One in five for Assault, Despoiler and Legion melee squads (Reavers, Grey Slayers, Grey Stalkers, Sanctifiers, Raptors, Red-Marked, Terata). Every model in Veteran Assault and Veteran Despoiler squads, and in World Eaters Assault and Despoiler squads
 - Veteran Assault and Veteran Despoiler squads now 0-1 per detachment, same as Veteran Breachers
 - Legion Rhino Advancer (Liber Panoptica Units toggle) added as a dedicated transport for the Legion units that could take a Rhino but not the Advancer: Iron Revenants, Infernus Strike-Clade Squad, Red-Marked Squad
+- Removed the six draft Rites of War made from 3rd edition extra detachments (Planetfall Speartip, Storm Battery, Veteran Cadre, Maelstrom Sentry Battery, Apothecarion Delegation, Linebreaker Echelon). Kept on the 3e-detachment-extras branch
 
 ### Mechanicum/Titan Legions
 - Added Galvanic rifle from 40k to Secutarii Peltasts so Regular rangers can be proxied in, Radium Jazzail also added
