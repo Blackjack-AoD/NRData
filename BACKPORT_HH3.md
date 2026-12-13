@@ -38,7 +38,7 @@ Everything added here is hidden unless **Expanded Army List Profiles → 3rd Edi
     * Charonite blade +5, crusher +10, shredder +5
     * Mole mortar +5
     * Mining laser and seismic cannon +10, webber +5, needle rifle +10, heavy industrial weapon +5
-    * Heavy chainaxe +10
+    * Heavy chainaxe +5 (was +10; see "Heavy chainaxe" below)
     * Teleport synchroniser +15
     * Neutron wave battery +25
     * New gun carriages: siege mortar 75, heavy quad launcher 95, heavy rocket bombard 85 (the Medusa carriage is 90 and the Earthshaker 65)
@@ -69,7 +69,7 @@ Everything added here is hidden unless **Expanded Army List Profiles → 3rd Edi
 * **Charonite Ogryn Section:** may swap Charonite Claws for a Charonite blade, crusher or shredder.
 * **IM Heavy Ordnance Battery:** new Siege Mortar, Heavy Quad Launcher and Heavy Rocket Bombard gun carriages.
 * **IM squads with the "one Militia may take" special-weapon option:** mining laser, seismic cannon, webber and needle rifle. **IM sergeants:** heavy industrial weapon.
-* **Assault Squad sergeant:** heavy chainaxe.
+* **Heavy chainaxe:** see "Heavy chainaxe" below.
 * **Saturnine Command Squad and Saturnine Centurion:** Saturnine Teleport Synchroniser.
 * **Acastus Knight Porphyrion:** neutron wave battery.
 * **New consul, Master of Descent:** in the Legiones Consularis group, 20 pts (draft).
@@ -119,3 +119,22 @@ These are in the game system's *Rites of War* group. They are hidden unless both
 * All costs and the 15 Rites of War need playtesting.
 * Option groups that only a 3e army mechanic unlocked are unrestricted.
 * This branch has not yet been loaded in New Recruit. The repo's CI ("Datafile Basic Validity" and "Test in New Recruit") will do that on the PR.
+
+## Heavy chainaxe
+
+The first conversion copied the 3rd edition profile too literally (AP4, and Unwieldy for the Initiative penalty). It now follows the existing 2nd edition chain weapons, where Strength carries over and AP and the Initiative penalty do not:
+
+| Weapon | Range | S | AP | Type |
+|---|---|---|---|---|
+| Chainaxe | - | +1 | - | Melee, Shred |
+| Heavy chainsword | - | +2 | - | Melee, Shred, Two-handed |
+| Heavy chainaxe | - | +3 | - | Melee, Shred, Two-handed |
+
+It costs +5pts everywhere and every link is hidden unless 3rd Edition Units is on.
+
+* **Characters and sergeants:** wherever they can already take a chainaxe or heavy chainsword. Terminators are left out.
+* **Assault and Despoiler squads:** in the existing one-in-five group, shared with the power weapons. Every model can take it in a World Eaters army.
+* **Veteran Assault and Veteran Despoiler squads:** every model.
+* **Legion melee squads, one in five:** Reaver Attack and Aggressor squads, Grey Slayers, Grey Stalkers, Sanctifiers, Raptors, Red-Marked, Terata.
+
+Veteran Assault and Veteran Despoiler squads are also now 0-1 per detachment, the same as Veteran Breachers.
