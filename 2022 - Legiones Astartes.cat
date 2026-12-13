@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6393-649c-7213-a327" name="Legions Astartes" revision="255" battleScribeVersion="2.03" authorName="Various" authorUrl="https://github.com/BlackJack-AoD/NRData" library="true" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6393-649c-7213-a327" name="Legions Astartes" revision="256" battleScribeVersion="2.03" authorName="Various" authorUrl="https://github.com/BlackJack-AoD/NRData" library="true" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <publications>
     <publication id="0594-a9b0-6f10-090e" name="Legion Javelin Squadron update" publisher="Warhammer Community Downloads" publicationDate="May 2023" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2023/05/hd7WOnm2lKCHkskG.pdf"/>
     <publication id="acdb-27b7-6b7e-932f" name="Legion Mastodon update" publisher="Warhammer Community Downloads" publicationDate="May 2023" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2023/05/AopGHpxowuowkwJw.pdf"/>
@@ -86252,6 +86252,9 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
           </modifiers>
         </selectionEntry>
       </selectionEntries>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="force" shared="true" id="3c2c-8170-1663-cfcd" includeChildSelections="true"/>
+      </constraints>
     </selectionEntry>
     <selectionEntry id="8bf9-3897-551f-a1cd" name="Legion Indomitus Praetor" hidden="false" collective="false" import="true" type="unit" publicationId="af7e-f582-e97c-b5e5" page="6">
       <modifiers>
@@ -98342,6 +98345,9 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="23"/>
       </costs>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="force" shared="true" id="2da5-b8de-b8ce-2263" includeChildSelections="true"/>
+      </constraints>
     </selectionEntry>
     <selectionEntry id="2dbd-605e-7d35-0322" name="Spartan Prometheus Command Tank" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
