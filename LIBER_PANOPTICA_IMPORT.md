@@ -398,11 +398,19 @@ Everything above was rechecked against Liber Centura v1.6, Liber Imperatus v1.2 
 - **Mis-parsed text**: names like "one Twin-Linked Heavy Flamer" and "co-axial Heavy Stubber Centreline Mounted Disruptor Missile Launcher" were split into proper entries; Banesword/Doomhammer take up to two pairs of sponsons, each pair two Lascannons and two twin-linked weapons; the Aello can swap up to two of its three Twin-Linked Lascannons for two Hellstrike Missiles each; a stray set of free battle cannons was removed from the extra Imperialis Militia Malcadors.
 - **Retainers Militant**: Militant Bodyguards can now swap weapons and armour, each specialist is max one, Defensor-Automata up to two, and faction-dependent retainers only show when the army has that faction.
 
-### Not in the PDFs (left as named entries, no profile)
+### Filled from other sources
 
-Aether-Fire Pistol, Iliastus Accelerator Cannon (single), Electrocoil Whip, Supercharged Reactor, Reinforced Superstructure. Rules named but not printed: Order Exemplars, Huscarl Retinue, Deathshroud Retinue, Ferromantic Deflector, Moirax Talon, Techo-Arcana: Enginseer, Cohort Doctrines (their text says so).
+- Iliastus Accelerator Cannon: 2nd edition Custodes profile (spelt "Illastus" there).
+- Ferromantic Deflector, Moirax Talon (Armiger and Moirax Talons), Techo-Arcana: Enginseer (Techno-Arcana: Enginseer, Liber Mechanicum p.29), Order Exemplars (Orders of the Hekatonystika, now a required choice on the Inner Circle Indomitus Squad), Cohort Doctrines: text from the existing 2nd edition rules.
+- Huscarl Retinue and Deathshroud Retinue: written from the Huscarl Retinue rule in Exemplary Battles Big Update 1.1 (pdfs/Exemplary-BigUpdate-1.1.pdf, page 2).
+- Supercharged Reactor and Reinforced Superstructure: Liber Ingenium page 104 ("Super-Charged Reactor", "Reinforced Super-Structure"). The Reinforced Superstructure's +1 Hull Points and armour is applied to the Ordinatus-Exemplar profile in New Recruit.
+
+### Still without a profile
+
+- Aether-Fire Pistol (Khenetai Isirian Cabal option, Liber Centura page 180): no 2nd edition profile exists; 3rd edition has an Æther-fire pistol.
+- Electrocoil Whip (Koriel Zeth's wargear, Liber Ingenium page 15).
 
 ### Not imported
 
-- Army of Dark Compliance (Liber Imperatus): a detachment mixing Legiones Astartes and Imperialis Militia units, which needs its own force type.
+- Army of Dark Compliance (Liber Imperatus page 194): a Traitor Primary Detachment mixing Legiones Astartes and Imperialis Militia units. Still to do: it needs its own catalogue(s) and force type.
 - Envoy of the Asur (Retainers Militant): there is no Asuryani faction in the data, so its faction condition can't be checked; it is shown without one.

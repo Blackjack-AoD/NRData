@@ -11591,15 +11591,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </infoLink>
     
       </infoLinks>
-      <entryLinks>
-        <entryLink id="393c-1905-6774-9052" name="Machinator Array" hidden="false" collective="false" import="true" targetId="66f5-697c-605c-f1bb" type="selectionEntry">
-          <constraints>
-            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b9b6-00c8-8389-6968"/>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2f10-d272-d2ef-9347"/>
-          </constraints>
-        </entryLink>
-    
-      </entryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="5ce8-d59c-81a0-708e" name="A Pater Consularis Forge Lord may select:" hidden="false" collective="false" import="true">
           <entryLinks>
@@ -11625,6 +11616,15 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </selectionEntryGroup>
     
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="393c-1905-6774-9052" name="Machinator Array" hidden="false" collective="false" import="true" targetId="66f5-697c-605c-f1bb" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b9b6-00c8-8389-6968"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2f10-d272-d2ef-9347"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
     </selectionEntry>
 
     <selectionEntry id="0aec-eabc-1d11-c1aa" name="Pater Consularis: Siege Breaker" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10">
@@ -13326,7 +13326,36 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       </infoLinks>
     </selectionEntry>
 
-    <selectionEntry id="4725-00bb-c8f1-e2c1" name="Iliastus Accelerator Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="82"/>
+    <selectionEntry id="4725-00bb-c8f1-e2c1" name="Iliastus Accelerator Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="82">
+      <profiles>
+        <profile id="c024-8e6b-8d5f-6b95" name="Iliastus Accelerator Cannon" publicationId="15a4-fc68-502d-48a9" page="140" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3, Rending (6+), Brutal (2), Twin-linked</characteristic>
+                          </characteristics>
+                        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="3fff-e0e3-9f02-a70a" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+                          <modifiers>
+                            <modifier type="set" field="name" value="Rending (6+)"/>
+                          </modifiers>
+                        </infoLink>
+    
+        <infoLink id="4bb3-c154-c357-5ffd" name="Brutal (X)" hidden="false" targetId="5079-1fec-d32b-8b84" type="rule">
+                          <modifiers>
+                            <modifier type="set" field="name" value="Brutal (2)"/>
+                          </modifiers>
+                        </infoLink>
+    
+        <infoLink id="2f99-63d8-f006-fc1c" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="85fc-d71f-e937-0287" name="Iliastus Accelerator Cannon Array" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="84">
       <profiles>
         <profile id="b8d2-e38f-5050-89ec" name="Iliastus Accelerator Cannon Arrays" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -16087,8 +16116,22 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="ed90-dbf1-8b56-78d9" name="Supercharged Reactor" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60"/>
-    <selectionEntry id="1781-a3de-64ce-1247" name="Reinforced Superstructure" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60"/>
+    <selectionEntry id="ed90-dbf1-8b56-78d9" name="Supercharged Reactor" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+      <profiles>
+        <profile id="3acd-de2e-53c9-e528" name="Supercharged Reactor" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item"><characteristics><characteristic name="Description" typeId="347e-ee4a-764f-6be3">Once per game, the model may choose to fire all of its weapons twice during the Controlling Player&apos;s Shooting Phase, selecting either the same target twice, or two separate ones. These shooting attacks must be resolved consecutively. Once these shooting attacks are complete, the model immediately suffers D3 Hull Points of Damage with no Saves or Damage Mitigation Rolls of any kind allowed, and may not fire any of its ranged weapons until the end of the Controlling Player&apos;s next Game Turn.</characteristic></characteristics></profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="1781-a3de-64ce-1247" name="Reinforced Superstructure" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+      <profiles>
+        <profile id="d8ec-e6fe-7ca0-88f7" name="Reinforced Superstructure" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item"><characteristics><characteristic name="Description" typeId="347e-ee4a-764f-6be3">The model gains the Ferromantic Invulnerability Special Rule (see page 24 of the Legacies of the Age of Darkness document). In addition, the model&apos;s Hull Points value and Armour Facing Values are increased by one.</characteristic></characteristics></profile>
+    
+        <profile id="d9a6-2a4b-234e-6a51" name="Ferromantic Invulnerability" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item"><characteristics><characteristic name="Description" typeId="347e-ee4a-764f-6be3">The effects of any variant of the Armourbane special rule or the Lance special rule are ignored when resolving attacks made against a model with this special rule.</characteristic></characteristics></profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="56c6-ac8d-19cb-895e" name="Cascade Shield Projector" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
       <profiles>
         <profile id="a7a8-45bf-bd48-451d" name="Cascade Shield Projector" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -25853,7 +25896,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>Any Psychic Power, whether friendly or enemy, that targets Astelan or a unit he has joined suffer a -2 penalty to the Psychic Check.</description>
     </rule>
     <rule id="ec40-9c9e-008e-7edd" name="Order Exemplars" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="101">
-      <description>Order Exemplars: the Liber Panoptica books list this Special Rule on the datasheet but do not print its text; see Liber Astartes for the full rules.</description>
+      <description>When a unit that includes any models with this Special Rule is selected as part of a Detachment, a single Order of the Hekatonystika must be selected for all models in that unit (see the unit&apos;s options; Orders as per the Inner Circle Knights Cenobium, Liber Astartes).</description>
     </rule>
     <rule id="2f1f-7532-1b1b-23c8" name="Lord of Abominations" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="105">
       <description>A Detachement containing Fabius Bile may ignore the 0-1 restriction on Terata Enhanced Warriors.</description>
@@ -25880,7 +25923,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>Barabas Dantioch may be included in an Iron Warriors detachment, or a detachment that has either the Legiones Astartes (Ultramarines) or (Imperial Fists) Special Rules. Barabas Dantioch retains his Legiones Astartes (Iron Warriors) rule, but may not be your Warlord in such a detachment. All units in such a detachment treat Barabas Dantioch as Sworn Brothers - however Barabas Dantioch may embark in Transports from the detachment.</description>
     </rule>
     <rule id="b219-b7b7-4cfd-ef7f" name="Ferromantic Deflector" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="117">
-      <description>Ferromantic Deflector: the Liber Panoptica books list this Special Rule on the datasheet but do not print its text; see its source publication for the full rules.</description>
+      <description>A model with an ferromantic deflector gains a 5+ Invulnerable Save and any model with a ferromantic deflector and a Wounds Characteristic that suffers an unsaved Wound with the Instant Death special rule is not immediately removed as a casualty, but instead loses three Wounds instead of one for each unsaved Wound with the Instant Death special rule inflicted on it. In addition, when a model with a ferromantic deflector loses its last Wound or Hull Point, but before it is removed as a casualty or replaced with a Wreck, all models both friendly and enemy within D6&quot; suffer an automatic Hit at Str 6, AP -.</description>
     </rule>
     <rule id="59f6-50e0-91d3-6c92" name="Armour Interlock" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="120">
       <description>If a model with this Special Rule is in base contact with another model with this Special Rule, then any friendly models within 3" that claim an Intervening Model Cover Save from this model increase that save by one (i.e., from 6+ to 5+). This does not affect any Cover Save granted from any other source. This rule cannot increase a Cover Save to better than a 2+.</description>
@@ -25898,7 +25941,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>A unit that includes any models with this Special Rule may only be joined by a Legion Centurion with the Legiones Consularis: Stormseer upgrade, or by Targutai Yesugei. Legion Techmarines and Legion Apothecaries may not be assigned to a unit with this Special Rule unless they also have this Special Rule.</description>
     </rule>
     <rule id="b5c7-ac87-a3d7-b3be" name="Huscarl Retinue" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="136">
-      <description>Huscarl Retinue: the Liber Panoptica books list this Special Rule on the datasheet but do not print its text; see Liber Astartes for the full rules.</description>
+      <description>A Huscarl Indomitus Terminator Squad may be selected as a Retinue Squad in a Detachment that includes at least one model with both the Master of the Legion and Legiones Astartes (Imperial Fists) special rules, instead of as an Elites choice. A unit selected as a &apos;Retinue Squad&apos; must have one model with both the Master of the Legion and Legiones Astartes (Imperial Fists) special rules from the same Detachment selected by the controlling player as the Huscarl Indomitus Terminator Squad&apos;s Leader for the purposes of this special rule. A Huscarl Indomitus Terminator Squad selected as a Retinue Squad does not use up a Force Organisation slot and is considered part of the same unit as the model selected as its Leader. A Huscarl Indomitus Terminator Squad selected as a Retinue Squad must be deployed with the model selected as its Leader deployed as part of the unit and the Leader may not voluntarily leave the Retinue Squad during play. (As per Huscarl Retinue, Exemplary Battles Big Update 1.1, page 2.)</description>
     </rule>
     <rule id="9c31-3eda-b2c2-016d" name="Captain of the Bloody 5th" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="145">
       <description>Any units with the Infantry Unit Type and the Legiones Astartes (Blood Angels) Special Rule in a Detachment that also includes Nassir Amit, and which are not equipped with any pattern of Terminator Armour may be equipped with Flaying Knives at no additional points cost. Dawnbreaker Cohorts, Angel’s Tears, and Sanguinary Guard units, or any model with the Unique Sub-type, may not be equipped with Flaying Knives in this manner.</description>
@@ -25937,7 +25980,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>A unit that includes any models with this Special Rule may only be joined or be joined by models which also have this Special Rule, and may not be joined by, or join, units which do not. If joined by Aeonid Thiel, the unit gains the Preferred Enemy (Legiones Astartes) Special Rule.</description>
     </rule>
     <rule id="f3e3-49ca-0cfd-de8d" name="Deathshroud Retinue" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="173">
-      <description>Deathshroud Retinue: the Liber Panoptica books list this Special Rule on the datasheet but do not print its text; see Liber Hereticus for the full rules.</description>
+      <description>A Deathshroud Cataphractii Terminator Squad may be selected as a Retinue Squad in a Detachment that includes at least one model with both the Master of the Legion and Legiones Astartes (Death Guard) special rules, instead of as an Elites choice. A unit selected as a &apos;Retinue Squad&apos; must have one model with both the Master of the Legion and Legiones Astartes (Death Guard) special rules from the same Detachment selected by the controlling player as the Deathshroud Cataphractii Terminator Squad&apos;s Leader for the purposes of this special rule. A Deathshroud Cataphractii Terminator Squad selected as a Retinue Squad does not use up a Force Organisation slot and is considered part of the same unit as the model selected as its Leader. A Deathshroud Cataphractii Terminator Squad selected as a Retinue Squad must be deployed with the model selected as its Leader deployed as part of the unit and the Leader may not voluntarily leave the Retinue Squad during play. (In the same fashion as Huscarl Retinue, Exemplary Battles Big Update 1.1, page 2.)</description>
     </rule>
     <rule id="9290-4300-9c03-b5f1" name="Freakish Agility" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="186">
       <description>This unit may move through other units, both friendly and enemy, as if they were not present - however the unit must end its movement with all models at least 1” away from an enemy model, and no model within the unit may overlap their base with the base or hull of any other model.</description>
@@ -26009,7 +26052,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>A unit that includes any models with this Special Rule may not join or be joined by any model that does not also have this Special Rule. In addition, a unit that includes any models with this Special Rule never counts as a Scoring or Denial unit regardless of any other Special Rule or Mission rules in use - however, a model with this Special Rule may re-roll all failed Shrouded Damage Mitigation rolls.</description>
     </rule>
     <rule id="f0d0-436b-c6d9-331b" name="Cohort Doctrines" hidden="false" publicationId="5fa0-2616-c308-4727" page="130">
-      <description>Cohort Doctrines: the Liber Panoptica books list this Special Rule on the datasheet but do not print its text; see Liber Auxilia for the full rules.</description>
+      <description>A Detachment that includes at least one model with this Special Rule may select one Cohort Doctrine (Liber Auxilia; additional Cohort Doctrines in Liber Imperatus, page 122).</description>
     </rule>
     <rule id="7bbb-7849-242a-5c44" name="Field Officer" hidden="false" publicationId="5fa0-2616-c308-4727" page="130">
       <description>When this model with this Special Rule joins a unit with the Close- Order Unit Sub-Type, it automatically gains the Close-Order Unit Sub-Type for as long as it remains part of that unit.</description>
@@ -26030,7 +26073,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>For every model in a Detachment with this Special Rule that is also equipped with a Cortex Controller, a single Thallax Cohort or Castellax Battle-Automata Maniple (see Liber Mechanicum) may be included in the army as an Elites choice. A Thallax Cohort selected in this way may not select a Dedicated Transport.</description>
     </rule>
     <rule id="9a1b-65d2-c842-a54b" name="Techo-Arcana: Enginseer" hidden="false" publicationId="5fa0-2616-c308-4727" page="139">
-      <description>Techo-Arcana: Enginseer: the Liber Panoptica books list this Special Rule on the datasheet but do not print its text; see Liber Imperium for the full rules.</description>
+      <description>A model with this Special Rule is equipped with a servo-arm. While its unit contains any number of Servo-automata, a model with this Special Rule improves its Battlesmith (X) Special Rule to Battlesmith (4+). (Techno-Arcana: Enginseer, Liber Mechanicum, page 29.)</description>
     </rule>
     <rule id="4487-c673-e193-ccf5" name="Artillery Spotters" hidden="false" publicationId="5fa0-2616-c308-4727" page="148">
       <description>A unit with this Special Rule may grant the benefits of a Cognis Signum it has purchased to a single unit with at least one model within 6” of a model from this unit, instead of using the benefit itself. Note that the unit must be from the same Tercio as it to grant it the benefits of the Cognis Signum in this way.</description>
@@ -26194,7 +26237,8 @@ Kill-Clade: This model, and any unit it has joined, may re-roll the dice for det
       <description>A unit that includes one or more models with this special rule may make use of the Greuso Protocol Advanced Reaction.</description>
     </rule>
     <rule id="fe78-99f7-0fc2-8018" name="Moirax Talon" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="71">
-      <description>Moirax Talon: the Liber Panoptica books list this Special Rule on the datasheet but do not print its text; see Liber Mechanicum for the full rules.</description>
+      <description>The Scout Knights of the Taghmata and Questoris Households often roamed the battlefield independently as the vanguard of their orders. While each war machine strode the battlefield distant from their companions, they shared fierce bonds of fealty and brotherhood. 
+When deployed onto the battlefield (either at the start of the battle or when arriving from Reserves) all models in the unit must be placed within unit coherency, but afterwards operate independently and are not treated as a single unit.</description>
     </rule>
     <rule id="5228-c1b6-7ad9-12b9" name="Icon of Authority" hidden="false">
       <description>At the start of the controlling player's turn, a unit containing a model armed with this weapon automatically regroups if it is Falling Back and ceases to be Pinned.</description>

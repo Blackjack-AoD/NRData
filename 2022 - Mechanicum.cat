@@ -16311,6 +16311,9 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
           </constraints>
           <profiles>
             <profile id="3900-d27f-143e-f817" name="Ordinatus-Exemplar" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle" publicationId="bec5-3f6f-4d35-e82f" page="60">
+              <modifiers>
+                <modifier type="increment" value="1" field="0ef8-a648-01d0-08ee"><conditions><condition type="greaterThan" value="0" field="selections" scope="09cf-74ea-0c9a-d1c5" childId="1781-a3de-64ce-1247" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier><modifier type="increment" value="1" field="f150-c0dc-c192-9cb3"><conditions><condition type="greaterThan" value="0" field="selections" scope="09cf-74ea-0c9a-d1c5" childId="1781-a3de-64ce-1247" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier><modifier type="increment" value="1" field="8d4e-2aea-fffc-d556"><conditions><condition type="greaterThan" value="0" field="selections" scope="09cf-74ea-0c9a-d1c5" childId="1781-a3de-64ce-1247" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier><modifier type="increment" value="1" field="a76c-83b1-602f-9e62"><conditions><condition type="greaterThan" value="0" field="selections" scope="09cf-74ea-0c9a-d1c5" childId="1781-a3de-64ce-1247" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
               <characteristics>
                 <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Reinforced, Bombard)</characteristic>
                 <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">10</characteristic>
@@ -16324,14 +16327,6 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
               </characteristics>
             </profile>
           </profiles>
-          <entryLinks>
-            <entryLink id="e494-3735-209a-8100" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
-              <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="864f-3054-631a-8ac1"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d1b6-3bf3-dff6-b042"/>
-              </constraints>
-            </entryLink>
-          </entryLinks>
           <selectionEntries>
             <selectionEntry id="3ee5-d676-b00c-daff" name="Four Module Slots" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
               <constraints>
@@ -16652,6 +16647,14 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="e494-3735-209a-8100" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="864f-3054-631a-8ac1"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d1b6-3bf3-dff6-b042"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </costs>

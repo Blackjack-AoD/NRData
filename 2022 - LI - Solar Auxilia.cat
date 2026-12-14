@@ -16535,19 +16535,10 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </costs>
         </selectionEntry>
         <selectionEntry id="d685-8af5-ce1f-203b" name="Pioneer Weapons Team" hidden="false" collective="false" import="true" type="model">
-          <infoLinks>
-            <infoLink id="8d30-2527-12ec-3378" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
-              <modifiers>
-                <modifier type="set" field="name" value="Bulky (3)"/>
-              </modifiers>
-            </infoLink>
-            <infoLink id="dc61-398d-2256-1ec4" name="Emplaced Position" hidden="false" targetId="e03b-ea46-ebdd-02c8" type="rule"/>
-            <infoLink id="0860-28ad-cb27-b2d4" name="Crew-Served Weapon" hidden="false" targetId="d8aa-d999-c9ee-ab56" type="rule"/>
-          </infoLinks>
-                  <constraints>
+          <constraints>
           <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="3641-f6dc-2797-44a2"/>
         </constraints>
-                  <profiles>
+          <profiles>
                     <profile id="a839-440f-041c-80e6" name="Pioneer Weapons Team" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="150">
           <characteristics>
             <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry</characteristic>
@@ -16564,45 +16555,19 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </characteristics>
         </profile>
                   </profiles>
-                  <categoryLinks>
+          <infoLinks>
+            <infoLink id="8d30-2527-12ec-3378" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Bulky (3)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="dc61-398d-2256-1ec4" name="Emplaced Position" hidden="false" targetId="e03b-ea46-ebdd-02c8" type="rule"/>
+            <infoLink id="0860-28ad-cb27-b2d4" name="Crew-Served Weapon" hidden="false" targetId="d8aa-d999-c9ee-ab56" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
                     <categoryLink id="08a7-83aa-09c0-28ff" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
                   </categoryLinks>
-                  <entryLinks>
-                    <entryLink id="8f05-a825-86a9-1610" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
-                      <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f3fc-2fab-f6bb-ba26"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2c6a-effa-f91d-e597"/>
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="5e54-e83f-079d-7bd0" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
-                      <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f960-912a-8c41-7072"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="69ae-88c3-63e4-7f51"/>
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="bb60-42d6-b605-743e" name="Breacher Charges" hidden="false" collective="false" import="true" targetId="9622-f67e-4afe-09f3" type="selectionEntry">
-                      <modifiers>
-                        <modifier type="set" field="name" value="Breacher Charges"/>
-                      </modifiers>
-                      <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d01a-18b0-77d5-a5d7"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0f5a-0ca5-6025-f18e"/>
-                      </constraints>
-                    </entryLink>
-            <entryLink id="a512-2017-b9d7-9b5e" name="Lasrifle" hidden="false" collective="false" import="true" targetId="15f9-817e-275b-c13d" type="selectionEntry">
-              <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="82ee-4b76-86a0-570a"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ca1a-d01a-5991-a261"/>
-              </constraints>
-            </entryLink>
-            <entryLink id="9c26-b96a-e3db-3920" name="Mole Mortar" hidden="false" collective="false" import="true" targetId="0eef-1638-24a3-c9e9" type="selectionEntry">
-              <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cb17-5a0c-59f9-a38b"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1285-16fb-7bdb-8e73"/>
-              </constraints>
-            </entryLink>
-                  </entryLinks>
-                  <selectionEntryGroups>
+          <selectionEntryGroups>
                     <selectionEntryGroup id="2e03-ac89-60d9-9d75" name="Exchange Void Armour" hidden="false" collective="false" import="true" defaultSelectionEntryId="be10-d40d-96a3-363d">
                       <constraints>
                         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9274-20ec-c96a-97c3"/>
@@ -16637,7 +16602,42 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                       </entryLinks>
                     </selectionEntryGroup>
                   </selectionEntryGroups>
-                  <costs>
+          <entryLinks>
+                    <entryLink id="8f05-a825-86a9-1610" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f3fc-2fab-f6bb-ba26"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2c6a-effa-f91d-e597"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="5e54-e83f-079d-7bd0" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f960-912a-8c41-7072"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="69ae-88c3-63e4-7f51"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="bb60-42d6-b605-743e" name="Breacher Charges" hidden="false" collective="false" import="true" targetId="9622-f67e-4afe-09f3" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Breacher Charges"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d01a-18b0-77d5-a5d7"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0f5a-0ca5-6025-f18e"/>
+                      </constraints>
+                    </entryLink>
+            <entryLink id="a512-2017-b9d7-9b5e" name="Lasrifle" hidden="false" collective="false" import="true" targetId="15f9-817e-275b-c13d" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="82ee-4b76-86a0-570a"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ca1a-d01a-5991-a261"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="9c26-b96a-e3db-3920" name="Mole Mortar" hidden="false" collective="false" import="true" targetId="0eef-1638-24a3-c9e9" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cb17-5a0c-59f9-a38b"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1285-16fb-7bdb-8e73"/>
+              </constraints>
+            </entryLink>
+                  </entryLinks>
+          <costs>
           <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
         </costs>
         </selectionEntry>
