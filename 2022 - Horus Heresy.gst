@@ -11247,7 +11247,44 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="0385-4ee3-555a-8d17" name="Force Weapon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="23"/>
+    <selectionEntry id="0385-4ee3-555a-8d17" name="Force Weapon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="23">
+      <selectionEntryGroups>
+        <selectionEntryGroup id="7697-26f3-0297-618f" name="Force Weapon type" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6191-7563-b440-fa4b"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8c46-8dec-b9b0-159a"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="23dd-96f7-a9f2-9c6d" name="Force Sword" hidden="false" collective="false" import="true" targetId="6164-c01a-a879-37d7" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d7f7-8f94-0105-2333"/>
+              </constraints>
+            </entryLink>
+        
+            <entryLink id="a2a5-68a2-fd4f-8360" name="Force Axe" hidden="false" collective="false" import="true" targetId="40bb-c99e-b4b3-12c1" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="10d9-794a-6969-d9fe"/>
+              </constraints>
+            </entryLink>
+        
+            <entryLink id="509b-0e69-35a6-b37b" name="Force Maul" hidden="false" collective="false" import="true" targetId="da60-5978-bdd7-9c95" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7b10-6708-14aa-3369"/>
+              </constraints>
+            </entryLink>
+        
+            <entryLink id="b003-353e-9f29-c6cc" name="Force Staff" hidden="false" collective="false" import="true" targetId="5132-9034-5e79-13c8" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d793-d690-4597-34c4"/>
+              </constraints>
+            </entryLink>
+        
+          </entryLinks>
+        </selectionEntryGroup>
+    
+      </selectionEntryGroups>
+    </selectionEntry>
+
     <selectionEntry id="c454-b3c9-d016-903b" name="Magnarail Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="26">
       <profiles>
         <profile id="85ad-dbd6-7672-d56f" name="Magnarail Lance" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -11272,9 +11309,35 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="0851-2cd3-d3be-b849" name="Master-Crafted" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="26"/>
-    <selectionEntry id="d9b7-cb15-6c7e-5c85" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="29"/>
-    <selectionEntry id="2be4-510e-ffb8-3f01" name="Heavy Mesh Armour" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="30"/>
+    <selectionEntry id="0851-2cd3-d3be-b849" name="Master-Crafted" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="26">
+      <infoLinks>
+        <infoLink id="1811-5b82-9d87-e974" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
+    <selectionEntry id="d9b7-cb15-6c7e-5c85" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="29">
+      <profiles>
+        <profile id="e680-c5eb-0e75-c82a" name="Psyk-out Grenades" publicationId="15a4-fc68-502d-48a9" page="155" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+                  <characteristics>
+                    <characteristic name="Description" typeId="347e-ee4a-764f-6be3">When a unit that includes at least one model with psyk-out grenades makes a successful Charge targeting a unit that includes one of more models with the Psyker Unit Sub-type or Daemon Unit Type, no reactions may be declared against the Charge.</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="2be4-510e-ffb8-3f01" name="Heavy Mesh Armour" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="30">
+      <profiles>
+        <profile id="41d2-52d1-54d6-b65b" name="Heavy Mesh Armour" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item" publicationId="5fa0-2616-c308-4727" page="306">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Heavy Mesh Armour confers a 4+ Armour Save.</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="ee24-c58e-93a6-be47" name="Plasma Grenades" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="30">
       <profiles>
         <profile id="b505-bae7-92cc-99de" name="Plasma Grenades" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -11468,14 +11531,202 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry id="5af7-7804-eb88-92ab" name="Pater Consularis: Librarian" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10"/>
-    <selectionEntry id="9ea4-df6e-a6aa-f182" name="Pater Consularis: Master of Signals" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10"/>
-    <selectionEntry id="4988-de3d-b418-529e" name="Pater Consularis: Forge Lord" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10"/>
-    <selectionEntry id="0aec-eabc-1d11-c1aa" name="Pater Consularis: Siege Breaker" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10"/>
-    <selectionEntry id="f399-51ac-e6b6-9bf3" name="Pater Consularis: Chaplain" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10"/>
-    <selectionEntry id="bc73-3ae8-1c8f-11e4" name="Pater Consularis: Armistos" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10"/>
-    <selectionEntry id="19c0-d592-98d1-7121" name="Pater Consularis: Herald" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10"/>
-    <selectionEntry id="eae6-c907-8dba-94c5" name="Ferromantic Deflector" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="11"/>
+    <selectionEntry id="5af7-7804-eb88-92ab" name="Pater Consularis: Librarian" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10">
+      <rules>
+        <rule id="1a29-ba91-b367-b5ff" name="Pater Consularis: Librarian" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="74">
+          <description>Special Rules: A Pater Consularis Librarian gains the Psyker Sub-type and may select a single Core Psychic Discipline from the following list, or from any Legion-specific Disciplines available (as long as the Pater Consularis Librarian has the appropriate variant of the Legiones Astartes (X) Special Rule): Biomancy, Divination, Pyromancy, Telekinesis, Telepathy, Thaumaturgy.
+        Wargear: A Pater Consularis Librarian may replace a Gravis Power Fist with a Gravis Force Weapon at no additional points cost. In addition, a Pater Consularis Librarian may select a Psychic Hood for +15 points.</description>
+        </rule>
+    
+      </rules>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c49e-0b18-59d8-425b" name="A Pater Consularis Librarian may select:" hidden="false" collective="false" import="true">
+          <entryLinks>
+            <entryLink id="76bb-909a-cfc9-99a1" name="Psychic Hood" hidden="false" collective="false" import="true" targetId="4df2-d42b-504d-3ec5" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5354-26d6-b8b8-73df"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
+        
+          </entryLinks>
+        </selectionEntryGroup>
+    
+      </selectionEntryGroups>
+    </selectionEntry>
+
+    <selectionEntry id="9ea4-df6e-a6aa-f182" name="Pater Consularis: Master of Signals" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10">
+      <rules>
+        <rule id="c2f7-9763-a028-6b34" name="Pater Consularis: Master of Signals" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="74">
+          <description>Special Rules: A Pater Consularis Master of Signals gains the Strategic Comms Special Rule.
+        Wargear: A Pater Consularis Master of Signals must replace a single Gravis Power Fist for a Full-Spectra Comms Array at no additional points cost.</description>
+        </rule>
+    
+      </rules>
+    </selectionEntry>
+
+    <selectionEntry id="4988-de3d-b418-529e" name="Pater Consularis: Forge Lord" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10">
+      <rules>
+        <rule id="d91e-2f84-d22d-5bea" name="Pater Consularis: Forge Lord" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="74">
+          <description>Special Rules: A Pater Consularis Forge Lord gains the Battlesmith (4+), Master of Automata, Firing Protocols (2), and Legiones Thallaxes Special Rules.
+        Wargear: A Pater Consularis Forge Lord gains a Machinator Array at no additional points cost, and may select a Cortex Controller for +15 points and/or a Cyber-Familiar for +15 points.</description>
+        </rule>
+    
+      </rules>
+      <infoLinks>
+        <infoLink id="8eda-91f2-a6b7-6a5f" name="Battlesmith (4+)" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Battlesmith (4+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="4052-96ee-c8ee-1e54" name="Master of Automata" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
+    
+        <infoLink id="afe5-af12-877b-1728" name="Firing Protocols (2)" hidden="false" targetId="32a3-f599-5c92-2945" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Firing Protocols (2)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="5ce8-d59c-81a0-708e" name="A Pater Consularis Forge Lord may select:" hidden="false" collective="false" import="true">
+          <entryLinks>
+            <entryLink id="be2d-0e11-992e-a475" name="Cortex Controller" hidden="false" collective="false" import="true" targetId="2fda-455f-d34d-97e0" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9869-68f3-4ea2-866a"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
+        
+            <entryLink id="5418-2919-24f8-f1b2" name="Cyber-Familiar" hidden="false" collective="false" import="true" targetId="6c85-4601-cf58-7b35" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a956-191d-cc72-1677"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
+        
+          </entryLinks>
+        </selectionEntryGroup>
+    
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="393c-1905-6774-9052" name="Machinator Array" hidden="false" collective="false" import="true" targetId="66f5-697c-605c-f1bb" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b9b6-00c8-8389-6968"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2f10-d272-d2ef-9347"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="0aec-eabc-1d11-c1aa" name="Pater Consularis: Siege Breaker" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10">
+      <rules>
+        <rule id="b46a-e738-aab9-e331" name="Pater Consularis: Siege Breaker" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="75">
+          <description>Special Rules: A Pater Consularis Siege Breaker gains the Sunder and Art of Destruction Special Rules.
+        Wargear: A Pater Consularis Siege Breaker gains a Nuncio Vox and a Phosphex Discharger for no additional points cost. Any model which unlocks an upgrade via the presence of a model with the Legiones Consularis: Siege Breaker upgrade may purchase that upgrade if a Pater Consularis: Siege Breaker is present in the same Detachment. In addition, at the start of your turn, a Pater Consularis Siege Breaker may grant a single friendly unit within 3” the ability to ignore the -1 penalty to Leadership imposed by the Night Fighting rules until the start of your next turn.</description>
+        </rule>
+    
+      </rules>
+      <infoLinks>
+        <infoLink id="9dad-73e6-2faa-a864" name="Sunder" hidden="false" targetId="20e2-75cf-bc16-cd8f" type="rule"/>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="2a18-c74a-06f2-d8dd" name="Nuncio-vox" hidden="false" collective="false" import="true" targetId="005e-aae6-ddac-bb45" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f285-5380-792e-4b24"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="52b5-bf5d-9926-f4f3"/>
+          </constraints>
+        </entryLink>
+    
+        <entryLink id="862f-b9f6-7f2a-0806" name="Phosphex Discharger" hidden="false" collective="false" import="true" targetId="2dfb-3606-923a-8987" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7fa6-5f81-0022-5186"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="13e3-ab91-52e5-62a2"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="f399-51ac-e6b6-9bf3" name="Pater Consularis: Chaplain" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10">
+      <rules>
+        <rule id="db13-bc9f-6205-f38e" name="Pater Consularis: Chaplain" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="75">
+          <description>Special Rules: A Pater Consularis Chaplain gains the Hatred (Everything!) Special Rule. They also increase their Leadership Characteristic to 10. In addition, at the start of your turn, a Pater Consularis Chaplain may grant a single friendly unit within 3” the Hatred (Everything!) and Stubborn Special Rules until the start of your next turn.
+        Wargear: A Pater Consularis Chaplain with a Power Weapon may grant that weapon the Master-Crafted Special Rule for no additional points cost, representing the Crozius Arcanum that is the symbol of the Chaplain’s authority.</description>
+        </rule>
+    
+      </rules>
+      <infoLinks>
+        <infoLink id="b894-ab97-96ce-bfb3" name="Hatred (Everything!)" hidden="false" targetId="dc0b-fe69-6b71-e0a4" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Hatred (Everything!)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+    </selectionEntry>
+
+    <selectionEntry id="bc73-3ae8-1c8f-11e4" name="Pater Consularis: Armistos" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10">
+      <rules>
+        <rule id="5745-1f2e-c652-a8ed" name="Pater Consularis: Armistos" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="75">
+          <description>Special Rules: A Pater Consularis Armistos’ ranged weapons all gain the Master-Crafted Special Rule.
+        Wargear: A Pater Consularis Armistos gains an Augury Scanner and a Signum-Primus at no extra points cost.</description>
+        </rule>
+    
+      </rules>
+      <infoLinks>
+        <infoLink id="640f-eeaa-1f8b-20e8" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule"/>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="b84d-9665-717c-29a4" name="Augury Scanner" hidden="false" collective="false" import="true" targetId="67ee-7338-3b74-04b4" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6d0a-df0c-b527-e1a2"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="25b0-1cda-9800-9994"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="19c0-d592-98d1-7121" name="Pater Consularis: Herald" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="10">
+      <rules>
+        <rule id="94e2-d92e-4936-b00c" name="Pater Consularis: Herald" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="75">
+          <description>Special Rules: A Pater Consularis Herald gains the Fear (2) Special Rule.
+        Wargear: A Pater Consularis Herald gains a Legion Standard at no additional points cost. In addition, at the start of your turn, they may grant the bonuses of the Legion Standard to a single friendly unit within 3” until the start of your next turn.</description>
+        </rule>
+    
+      </rules>
+      <infoLinks>
+        <infoLink id="17bb-a8e2-0744-fc76" name="Fear (2)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fear (2)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+    </selectionEntry>
+
+    <selectionEntry id="eae6-c907-8dba-94c5" name="Ferromantic Deflector" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="11">
+      <profiles>
+        <profile id="894d-c28f-1394-7838" name="Ferromantic Deflector" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+                      <characteristics>
+                        <characteristic name="Description" typeId="347e-ee4a-764f-6be3">A model with an ferromantic deflector gains a 5+ Invulnerable Save and any model with a ferromantic deflector and a Wounds Characteristic that suffers an unsaved Wound with the Instant Death special rule is not immediately removed as a casualty, but instead loses three Wounds instead of one for each unsaved Wound with the Instant Death special rule inflicted on it. In addition, when a model with a ferromantic deflector loses its last Wound or Hull Point, but before it is removed as a casualty or replaced with a Wreck, all models both friendly and enemy within D6&quot; suffer an automatic Hit at Str 6, AP -.</characteristic>
+                      </characteristics>
+                    </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="2e41-7aa1-4585-03f3" name="Gravis Siege Drill" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="11">
       <profiles>
         <profile id="442a-d785-d51a-ba7d" name="Gravis Siege Drill" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -11527,7 +11778,50 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="3479-512d-ca3f-f31a" name="Combi-Weapon (Any Type)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="12"/>
+    <selectionEntry id="3479-512d-ca3f-f31a" name="Combi-Weapon (Any Type)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="12">
+      <selectionEntryGroups>
+        <selectionEntryGroup id="7c5d-76b7-03c9-52f9" name="Combi-Weapon type" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5e27-22ad-c83a-ac6b"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ded9-7fe8-f330-461d"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="8861-6976-6099-d2a5" name="Minor Combi-Weapon - Flamer" hidden="false" collective="false" import="true" targetId="8dee-b436-0afd-c70a" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f032-7b38-a05a-b2d6"/>
+              </constraints>
+            </entryLink>
+        
+            <entryLink id="8cbd-41ba-2542-b022" name="Minor Combi-Weapon - Grenade Launcher" hidden="false" collective="false" import="true" targetId="dd06-55b3-1c77-1e1d" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a115-e7ce-99c2-dd12"/>
+              </constraints>
+            </entryLink>
+        
+            <entryLink id="88f1-b278-f4e0-ec1a" name="Minor Combi-Weapon - Volkite Charger" hidden="false" collective="false" import="true" targetId="8720-32c4-0099-63f4" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="30ef-abd0-64c9-84c8"/>
+              </constraints>
+            </entryLink>
+        
+            <entryLink id="ba68-d0e0-f112-7e9c" name="Magna Combi-Weapon - Meltagun" hidden="false" collective="false" import="true" targetId="59c3-2af5-ebe5-d512" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="588f-87e6-23f7-cf31"/>
+              </constraints>
+            </entryLink>
+        
+            <entryLink id="cb1d-e465-dc0a-5f78" name="Magna Combi-Weapon - Plasma Gun" hidden="false" collective="false" import="true" targetId="5ed9-1bc3-4d8f-0826" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ff07-6cc0-fc5a-45ea"/>
+              </constraints>
+            </entryLink>
+        
+          </entryLinks>
+        </selectionEntryGroup>
+    
+      </selectionEntryGroups>
+    </selectionEntry>
+
     <selectionEntry id="39c8-29d4-0720-b37d" name="Atomantic Repulsor" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="20">
       <profiles>
         <profile id="ab92-f072-82a8-a1b5" name="Atomantic Repulsor" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -11617,7 +11911,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="eff0-2b83-9a35-bfa9" name="Legion Veteran Sergeant" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="29"/>
     <selectionEntry id="1675-6b2d-896a-86bb" name="Mutated Appendage" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="36">
       <profiles>
         <profile id="65b7-a1bf-f3b6-511b" name="Mutated Appendages" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -11650,11 +11943,62 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="81ba-1913-1d1b-c785" name="Quad Launcher with Frag Shells" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="43"/>
-    <selectionEntry id="cdf4-00f7-8fd7-7c43" name="Incendiary Shells" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="43"/>
-    <selectionEntry id="ceb2-55d7-a2a2-235b" name="Splinter Shells" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="43"/>
-    <selectionEntry id="49d2-55e6-1338-d03f" name="Shatter Shells" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="43"/>
-    <selectionEntry id="934d-7dfa-356c-363b" name="Phosphex Canister Shot" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="43"/>
+    <selectionEntry id="81ba-1913-1d1b-c785" name="Quad Launcher with Frag Shells" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="43">
+      <profiles>
+        <profile id="39f8-e6b9-ebfb-c51d" name="Quad Launcher - Frag" publicationId="a716-c1c4-7b26-8424" page="129" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;-60&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Barrage, Large Blast (5&quot;), Shred</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="cdf4-00f7-8fd7-7c43" name="Incendiary Shells" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="43">
+      <profiles>
+        <profile id="dc97-0374-0709-1d53" name="Quad Launcher - Incendiary" publicationId="a716-c1c4-7b26-8424" page="129" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;-60&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Barrage, Large Blast (5&quot;), Ignores Cover, Pinning, Shred</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="ceb2-55d7-a2a2-235b" name="Splinter Shells" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="43">
+      <profiles>
+        <profile id="fea0-2dd6-3473-682d" name="Quad Launcher - Splinter" publicationId="a716-c1c4-7b26-8424" page="129" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;-36&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">2</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Barrage, Large Blast (5&quot;), Rending (6+), Pinning, Shell Shock (1)</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="49d2-55e6-1338-d03f" name="Shatter Shells" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="43">
+      <profiles>
+        <profile id="f228-7731-b47e-b65a" name="Quad Launcher - Shatter" publicationId="a716-c1c4-7b26-8424" page="129" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 4, Sunder</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="1bae-ad05-e1d1-648d" name="Neutron Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="44">
       <profiles>
         <profile id="6bf4-0f24-4ac2-ad4f" name="Neutron Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -11707,7 +12051,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       <profiles>
         <profile id="001e-9992-9c71-3311" name="Teleportation Transponders" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <characteristics>
-            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">A unit equipped with Teleportation Transponders counts as having the Deep Strike Special Rule. The units made available to all Legiones by this document may not immediately have an obvious base size to use for them - our recommendations for these can be found below. L U</characteristic>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">A unit equipped with Teleportation Transponders counts as having the Deep Strike Special Rule.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -11748,8 +12092,41 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="088a-c6dc-a61c-d469" name="Earthshaker Cannon (with Earthshaker" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="60"/>
-    <selectionEntry id="2a78-0f97-20ff-f5e0" name="Airburst Shells) Fire Point (One Per Hull Arc, 4)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="60"/>
+    <selectionEntry id="088a-c6dc-a61c-d469" name="Emplacement-Mounted Earthshaker Cannon (with Earthshaker and Airburst Shells)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="60">
+          <profiles>
+            <profile id="ab97-1c5c-d363-887d" name="Earthshaker Cannon - Earthshaker Shells" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="af7e-f582-e97c-b5e5" page="84">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">240&quot;</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Barrage, Large Blast (5&quot;), Shred, Pinning</characteristic>
+              </characteristics>
+            </profile>
+        
+            <profile id="3248-0d0d-3ffd-e3b8" name="Earthshaker Cannon - Airburst Shells" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="af7e-f582-e97c-b5e5" page="84">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">12-72&quot;</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Massive Blast (7&quot;), Skyfire, Pinning, Ignores Cover, Airburst Munitions</characteristic>
+              </characteristics>
+            </profile>
+        
+          </profiles>
+          <rules>
+            <rule id="6ec6-4854-4ef0-5b66" name="Airburst Munitions" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="78">
+              <description>A weapon with this Special Rule may only target models with the Flyer or Antigrav Sub-types, or which have activated any form or pattern of Jump Pack, Jet Pack, or Wings in the Opposing Player’s Previous Game Turn. A Shooting attack against such a target can never hit any target that is not one of the types specified.</description>
+            </rule>
+          </rules>
+          <infoLinks>
+            <infoLink id="f4e0-5b41-2925-8594" name="Barrage" hidden="false" targetId="7255-b5ee-c3f4-3037" type="rule"/>
+            <infoLink id="b8b2-a0e8-5fbd-08be" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+            <infoLink id="ba89-913c-36a7-00ef" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
+            <infoLink id="72dd-7d81-36c1-438c" name="Skyfire" hidden="false" targetId="f2bf-5daa-9f93-0b01" type="rule"/>
+            <infoLink id="d1ed-2fda-f59c-ae17" name="Ignores Cover" hidden="false" targetId="fdb5-59e2-c446-1cbc" type="rule"/>
+          </infoLinks>
+        </selectionEntry>
+    <selectionEntry id="2a78-0f97-20ff-f5e0" name="Fire Point (One Per Hull Arc, 4)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="60"/>
     <selectionEntry id="8961-4594-aa97-ffb5" name="Skytracker Augury" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="60">
       <profiles>
         <profile id="ae4c-2d57-a1f5-0ff8" name="Skytracker Augury" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -11819,8 +12196,17 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="8b89-e8eb-0910-fcda" name="Sonic Shrieker Surgical Augment" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="107"/>
-    <selectionEntry id="520a-169d-2fe4-c406" name="Single Surgical Augment (All Terata must have the same Augment)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="108"/>
+    <selectionEntry id="8b89-e8eb-0910-fcda" name="Sonic Shrieker Surgical Augment" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="107">
+      <profiles>
+        <profile id="7e0d-417d-8077-5f28" name="Sonic Shriekers" page="154" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+                  <characteristics>
+                    <characteristic name="Description" typeId="347e-ee4a-764f-6be3">During a turn in which a unit with at least one model equipped with sonic shriekers Successfully Charges, or themselves successfully Charged, all models in any enemy unit(s) locked in combat with them suffer a -1 penalty to all To Hit rolls, Models which are immunte to the effect of the Fear (X) special rule are not affected by this modifier.</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="9c7c-b741-39c4-3046" name="Death Mask" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="113">
       <profiles>
         <profile id="64e7-c100-be88-3086" name="Death Mask" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -11917,26 +12303,168 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         <profile id="7bc4-e718-20e6-f9a8" name="Power Tulwar" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
-            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">-</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (5+), Sudden Strike (1)</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="cc62-b714-e02c-3eb0" name="Of the following: Frost Axe, Frost Sword, or Frost Claw" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="133"/>
-    <selectionEntry id="ade3-67b0-974e-6e0e" name="Frost Weapon (Frost Axe, Frost Sword, or Frost Claw)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="133"/>
-    <selectionEntry id="b105-b699-c72a-0a9b" name="Daemon Sword" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="140">
+    <selectionEntry id="cc62-b714-e02c-3eb0" name="Of the following: Frost Axe, Frost Sword, or Frost Claw" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="133">
+      <selectionEntryGroups>
+        <selectionEntryGroup id="b926-28d9-68fe-977c" name="Frost Weapon type" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1723-137f-0e17-338c"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ea7a-8cd1-c807-cbd0"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="647e-d8d6-dddd-9254" name="Frost Axe" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7efc-f64f-ef12-1a22"/>
+              </constraints>
+              <profiles>
+                <profile id="1614-650e-e826-867e" name="Frost Axe" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist weapon, Unwieldy, Reaping blow (1)</characteristic>
+                          </characteristics>
+                        </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+            <selectionEntry id="5020-338e-2155-d96f" name="Frost Sword" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0e33-ce2a-6d49-4027"/>
+              </constraints>
+              <profiles>
+                <profile id="8d64-529d-1168-6202" name="Frost Sword" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist weapon, Reaping blow (1)</characteristic>
+                          </characteristics>
+                        </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+            <selectionEntry id="f62d-b940-899b-1b23" name="Frost Claw" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7d6f-6ffe-2f96-5b55"/>
+              </constraints>
+              <profiles>
+                <profile id="a7d9-e4f8-4093-5877" name="Frost Claw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist weapon, Shred, Reaping blow (1)</characteristic>
+                          </characteristics>
+                        </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+          </selectionEntries>
+        </selectionEntryGroup>
+    
+      </selectionEntryGroups>
+    </selectionEntry>
+
+    <selectionEntry id="ade3-67b0-974e-6e0e" name="Frost Weapon (Frost Axe, Frost Sword, or Frost Claw)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="133">
+      <selectionEntryGroups>
+        <selectionEntryGroup id="42d2-ac75-0c1a-ff58" name="Frost Weapon type" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f758-0623-7b96-704b"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3013-80b2-87cf-71ab"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="8598-b849-69a6-28eb" name="Frost Axe" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6355-98f1-bfba-854a"/>
+              </constraints>
+              <profiles>
+                <profile id="2285-5f1d-b736-1713" name="Frost Axe" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist weapon, Unwieldy, Reaping blow (1)</characteristic>
+                          </characteristics>
+                        </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+            <selectionEntry id="54c8-0b21-06c8-5401" name="Frost Sword" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a034-d456-c698-72cc"/>
+              </constraints>
+              <profiles>
+                <profile id="5043-82ac-6171-1008" name="Frost Sword" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist weapon, Reaping blow (1)</characteristic>
+                          </characteristics>
+                        </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+            <selectionEntry id="1ee3-9983-c4be-41e8" name="Frost Claw" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="673b-ff3f-a7ae-33fe"/>
+              </constraints>
+              <profiles>
+                <profile id="256f-93e0-3f8d-ba85" name="Frost Claw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist weapon, Shred, Reaping blow (1)</characteristic>
+                          </characteristics>
+                        </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+          </selectionEntries>
+        </selectionEntryGroup>
+    
+      </selectionEntryGroups>
+    </selectionEntry>
+
+    <selectionEntry id="b105-b699-c72a-0a9b" name="The Daemon Sword" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="140">
       <profiles>
-        <profile id="cf39-9064-b41c-c3d5" name="Daemon Sword" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+        <profile id="cf39-9064-b41c-c3d5" name="The Daemon Sword" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="af7e-f582-e97c-b5e5" page="140">
           <characteristics>
-            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">● The UNIT may exchange their X for one of the following options:Range Str AP Type - Option 1 ...................................................................................................................................... FreeThe Daemon Sword - Option 2..............................................................................................................................+5 pointsDuellists’s Edge (1), Spiteful Binding Spiteful Binding At the end of any Player’s Assault phase, if Skraivok has attacked in Melee against an enemy model with a higher WS than his own, his controlling player must roll a D6. On the roll of a 6, Skraivok is immediately removed from play as a casualty. If he is removed in this way, the opposing player may not claim VP towards Slay the Warlord. P 200 OINTS M WS BS S T W I A Ld Sv 7 6 5 4 4 3 4 9 2+ 6 Unit Type ● Infantry (Character, Unique) Special Rules Legiones Astartes ● (Night Lords) Master of the Legion ● ● Independent Character ● Traitor ● Dirty Fighter* - +1 2 Melee, Master-Crafted, C C ONTEKAR ATAPHRACTII T S ERMINATOR QUAD................................ 275 M WS BS S T W I Contekar Cataphractii 6 5 4 4 4 2 Dissident Cataphractii 6 5 4 4 4 2 Unit Composition Unit Type ● 4 Contekar Cataphractii ● Contekar Cataphractii: Infantry (Heavy) ● 1 Dissident Cataphractii ● Dissident Cataphractii: Infantry (Heavy, Character) Wargear Special Rules Heavy Flamer or Volkite Cavitor Legiones Astartes (Night Lords) ● ● Chainblade Relentless ● ● Legion Cataphractii Bulky (2) ● ● Terminator Armour Chosen Warriors ● Stubborn ● Lords of the Night ● Deep Strike ● Fear (1) ● Dedicated Transport: ● A Contekar Cataphractii Terminator Squad numbering no more than 5 models may take a Legion Land Raider Proteus Carrier as a Dedicated Transport. As a Dedicated Transport, this does not use up an additional Force Organisation slot, but its points cost must still be paid for as part of the army. Options: ● The Contekar Cataphractii Terminator Squad may include: - Up to 10 additional Contekar Cataphractii............................................. +50 points per model The Dissident Cataphractii may exchange his Chainblade for a: ● - Escaton Power Claw........................................................................................................ +15 points P OINTS A Ld Sv 4 2 8 2+ 4 3 9 2+ ELITES A Legion Centurion with the Legiones Astartes (Blood Angels) Special Rule may be upgraded to a Seraphim Majoris Consul instead of selecting any of the standard Consul upgrades, gaining the benefits listed below: Special Rules The Seraphim Majoris gains the Flaring Heavenfall and Bloodlust of the Damned Special Rules. Wargear The Seraphim Majoris gains an Angelus Pattern Jump Pack at no additional points cost.</characteristic>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Master-Crafted, Duellist&apos;s Edge (1), Spiteful Binding</characteristic>
           </characteristics>
         </profile>
       </profiles>
+      <rules>
+        <rule id="a8bf-4d1d-ac03-821b" name="Spiteful Binding" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="140">
+          <description>At the end of any Player’s Assault phase, if Skraivok has attacked in Melee against an enemy model with a higher WS than his own, his controlling player must roll a D6. On the roll of a 6, Skraivok is immediately removed from play as a casualty. If he is removed in this way, the opposing player may not claim VP towards Slay the Warlord.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="6623-7fe5-4dae-48eb" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule"/>
+        <infoLink id="06c0-d0d6-7020-c99f" name="Duellist’s Edge (X)" hidden="false" targetId="7bf3-86ce-04c2-e6ba" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Duellist’s Edge (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
     </selectionEntry>
-    <selectionEntry id="ce4a-f67d-db0a-615f" name="Option 1" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="140"/>
-    <selectionEntry id="dac3-fd25-f700-58e3" name="Option 2" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="140"/>
     <selectionEntry id="ec6b-0ae8-8aec-a868" name="Flaying Knife" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="145">
       <profiles>
         <profile id="17c0-cfa3-b8e6-1a89" name="Flaying Knife" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -11977,12 +12505,67 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       <profiles>
         <profile id="402b-e206-be96-d6af" name="Angelus Pattern Jump Pack" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <characteristics>
-            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Any model with the Legiones Astartes (Blood Angels) and Independent Character Special Rules which could normally purchase a Legion Warhawk Jump Pack may instead purchase an Angelus Pattern Jump Pack for +25 points. At the start of the Controlling Player's Movement phase or when this unit is set up from a Deep Strike Assault, a model armed with an Angelus Pattern Jump Pack may set their Movement Characteristic to 14 for the duration of the Controlling Player's turn (this is referred to as 'activating' the Jump Pack). This allows the unit to move up to 14", regardless of the Movement Characteristic shown on their profile and gain any benefits of a Movement Characteristic of 14 (including the benefit to Charge distance). In addition the unit may move over Impassable Terrain, vertical terrain or friendly and enemy models without penalty while using the Jump Pack, but may not end their movement within Impassable Terrain or within 1" of any friendly or enemy models from another unit. If the unit ends or begins their movement within Dangerous terrain they must take a Dangerous Terrain test when using the Jump Pack and treats all Difficult Terrain as Dangerous Terrain. The unit may still Run on a turn where their Jump Packs have been activated. When making a Run move after having activated their Jump Packs, add their Initiative to 14 to determine how far they can move, ignoring terrain and other models when making a Run move as noted above, but they may not make Shooting attacks or declare a charge in the same turn in which they have Run as per the normal rules of Running. Their Jump Pack may not be activated to gain any bonus movement to their Movement Characteristic during a reaction. A model equipped with an Angelus Pattern Jump Pack gains the Bulky (3), Deep Strike, and Hammer of Wrath (2) Special Rules. In addition, a model with this wargear counts as having a Legion Warhawk Jump Pack for rules that affect that wargear (Like Sanguinius’s Warlord Trait). N A ASSIR MIT.................................................215 The Flesh Tearer, Dominion of the 5th Shock Assault Company M WS BS S T W I Nassir Amit 7 6 5 4 4 3 Unit Composition Unit Type ● 1 Nassir Amit ● Infantry (Character, Unique) Wargear Special Rules Bolt Pistol Legiones Astartes (Blood Angels) ● ● Paragon Blade Independent Character ● ● Flaying Knife Master of the Legion ● ● Artificer Armour Relentless ● ● Iron Halo Rage (2) ● ● Frag Grenades Rampage (2) ● ● Krak Grenades Stubborn ● ● Loyalist ● ● Captain of the Bloody 5th Warlord: The Flesh Tearer ●</characteristic>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Any model with the Legiones Astartes (Blood Angels) and Independent Character Special Rules which could normally purchase a Legion Warhawk Jump Pack may instead purchase an Angelus Pattern Jump Pack for +25 points. At the start of the Controlling Player's Movement phase or when this unit is set up from a Deep Strike Assault, a model armed with an Angelus Pattern Jump Pack may set their Movement Characteristic to 14 for the duration of the Controlling Player's turn (this is referred to as 'activating' the Jump Pack). This allows the unit to move up to 14", regardless of the Movement Characteristic shown on their profile and gain any benefits of a Movement Characteristic of 14 (including the benefit to Charge distance). In addition the unit may move over Impassable Terrain, vertical terrain or friendly and enemy models without penalty while using the Jump Pack, but may not end their movement within Impassable Terrain or within 1" of any friendly or enemy models from another unit. If the unit ends or begins their movement within Dangerous terrain they must take a Dangerous Terrain test when using the Jump Pack and treats all Difficult Terrain as Dangerous Terrain. The unit may still Run on a turn where their Jump Packs have been activated. When making a Run move after having activated their Jump Packs, add their Initiative to 14 to determine how far they can move, ignoring terrain and other models when making a Run move as noted above, but they may not make Shooting attacks or declare a charge in the same turn in which they have Run as per the normal rules of Running. Their Jump Pack may not be activated to gain any bonus movement to their Movement Characteristic during a reaction. A model equipped with an Angelus Pattern Jump Pack gains the Bulky (3), Deep Strike, and Hammer of Wrath (2) Special Rules. In addition, a model with this wargear counts as having a Legion Warhawk Jump Pack for rules that affect that wargear (Like Sanguinius’s Warlord Trait).</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="ed52-00d7-ac0a-1180" name="Encarmine Sword or Encarmine Axe" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="147"/>
+    <selectionEntry id="ed52-00d7-ac0a-1180" name="Encarmine Sword or Encarmine Axe" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="147">
+      <profiles>
+        <profile id="000b-a6f9-e296-e95e" name="Encarmine Weapons" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item" publicationId="af7e-f582-e97c-b5e5" page="147">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Encarmine Swords and Axes count as ‘Power’ Weapons for those rules that affect such weapons.</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="3f2b-0906-1040-cddb" name="Encarmine Weapon" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="354b-183e-aca2-8152"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b714-cf6e-0aa8-574c"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="d02a-5284-fd05-36a3" name="Encarmine Sword" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f5e1-246a-0e51-fb43"/>
+              </constraints>
+              <profiles>
+                <profile id="c347-3db8-2d95-87a9" name="Encarmine Sword" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="af7e-f582-e97c-b5e5" page="147">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-Handed, Rending (4+), Murderous Strike (6+)</characteristic>
+                  </characteristics>
+                </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+            <selectionEntry id="63fb-f14a-ea6d-a91b" name="Encarmine Axe" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="00ce-bfe1-9f10-d62d"/>
+              </constraints>
+              <profiles>
+                <profile id="a962-fc62-eaa8-fd7a" name="Encarmine Axe" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="af7e-f582-e97c-b5e5" page="147">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-Handed, Unwieldy, Murderous Strike (5+)</characteristic>
+                  </characteristics>
+                </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+          </selectionEntries>
+        </selectionEntryGroup>
+    
+      </selectionEntryGroups>
+    </selectionEntry>
+
     <selectionEntry id="b318-d543-096b-02d2" name="Gravis Power Fist with in-built Graviton Shredder" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="153">
       <entryLinks>
         <entryLink id="eaef-1edd-d2d3-4c78" name="Gravis Power Fist" hidden="false" collective="false" import="true" targetId="08be-6994-6a63-6279" type="selectionEntry">
@@ -12087,7 +12670,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="9cbf-9ef6-fd00-ab8b" name="Single Caedere Weapon (or a pair of Falax Blades)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="163"/>
     <selectionEntry id="a65c-0954-2d3a-d0a5" name="Electromagnetic Longsword" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="167">
       <profiles>
         <profile id="9909-535f-3796-0d40" name="Electromagnetic Longsword" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12100,11 +12682,106 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="5877-3384-0515-5b53" name="Legion Warhawk Jump Packs" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="168"/>
-    <selectionEntry id="1bef-9055-e33d-ec7c" name="Aether-Fire Pistol" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="180"/>
-    <selectionEntry id="1606-01b0-bb49-cfbb" name="Achea Pattern Force Weapon" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="181"/>
-    <selectionEntry id="48a6-3a02-f687-02a1" name="Age of Darkness rulebook, page 322)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="181"/>
-    <selectionEntry id="3666-60b8-0291-7c42" name="Single Psychic Discipline from the Core Psychic Discipline list" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="181"/>
+    <selectionEntry id="5877-3384-0515-5b53" name="Legion Warhawk Jump Packs" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="168">
+      <infoLinks>
+        <infoLink id="e666-730e-3d07-3178" name="Legion Warhawk Jump Packs" hidden="false" targetId="3a39-4e88-05fb-48ec" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
+    <selectionEntry id="1bef-9055-e33d-ec7c" name="Aether-Fire Pistol" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="180">
+      <profiles>
+        <profile id="cc24-ac9c-b844-a049" name="Aether-Fire Pistol" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon"><characteristics><characteristic name="Range" typeId="95ba-cda7-b831-6066">10&quot;</characteristic><characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic><characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic><characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Pistol 1, Rending (6+), Achean Force</characteristic></characteristics></profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="f32e-24a0-0133-1a00" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"><modifiers><modifier type="set" field="name" value="Rending (6+)"/></modifiers></infoLink>
+    
+      </infoLinks>
+    </selectionEntry>
+
+    <selectionEntry id="1606-01b0-bb49-cfbb" name="Achea Pattern Force Weapon" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="181">
+      <selectionEntryGroups>
+        <selectionEntryGroup id="9c62-a117-30f3-6490" name="Achea Pattern Force Weapon type" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a1cb-9c3f-7a66-9a0d"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4ec7-522a-ce46-569e"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="10c6-0c20-f7e4-48e3" name="Achean Force Sword" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f090-f8f4-0ed6-766f"/>
+              </constraints>
+              <profiles>
+                <profile id="a6f6-0e70-473c-cc75" name="Achean Force Sword" publicationId="09c5-eeae-f398-b653" page="259" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (6+), Achean Force</characteristic>
+                          </characteristics>
+                        </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+            <selectionEntry id="3917-8102-7147-f89d" name="Achea Force Axe" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="543d-8cc3-5ad5-3825"/>
+              </constraints>
+              <profiles>
+                <profile id="b6fe-dcf6-ed37-cede" name="Achea Force Axe" publicationId="09c5-eeae-f398-b653" page="259" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Achean Force</characteristic>
+                          </characteristics>
+                        </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+            <selectionEntry id="d539-271f-f640-7756" name="Achea Force Maul" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="46f7-de53-e966-ac0c"/>
+              </constraints>
+              <profiles>
+                <profile id="9f07-b01b-b8a2-34e5" name="Achea Force Maul" publicationId="09c5-eeae-f398-b653" page="259" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Achean Force</characteristic>
+                          </characteristics>
+                        </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+            <selectionEntry id="5e8d-7e24-ba38-0ea1" name="Achea Force Stave" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cde1-d814-f880-52cd"/>
+              </constraints>
+              <profiles>
+                <profile id="be2d-ceee-3726-1bdc" name="Achea Force Stave" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Reach (1), Achaen Force</characteristic>
+                          </characteristics>
+                        </profile>
+            
+              </profiles>
+            </selectionEntry>
+        
+          </selectionEntries>
+        </selectionEntryGroup>
+    
+      </selectionEntryGroups>
+    </selectionEntry>
+
     <selectionEntry id="5025-b734-b374-3b75" name="Horrific Appendages" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="186">
       <profiles>
         <profile id="6cb9-ce41-3744-4124" name="Horrific Appendages" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12155,7 +12832,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">18"</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Armourbane (Melta)</characteristic>
           </characteristics>
         </profile>
@@ -12167,7 +12844,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">30"</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Armourbane (Melta), Twin-Linked</characteristic>
           </characteristics>
         </profile>
@@ -12179,7 +12856,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">30"</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Armourbane (Melta), Twin-Linked</characteristic>
           </characteristics>
         </profile>
@@ -12201,7 +12878,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       <profiles>
         <profile id="1674-7ce4-be9b-c12c" name="Magma Plating" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <characteristics>
-            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Any model with the Legiones Astartes (Salamanders) Special Rule and the Vehicle Unit Type may purchase Magma Plating for +15 points. Models equipped with Magma Plating gain a 5+ Invulnerable Save against any Hull Points of damage inflicted by a weapon of the Flamer, Plasma, Melta, or Volkite Types. A N 205 RTELLUS UMEON................................. Commander of the Pyre Guard, Equerry to the Primarch Vulkan M WS BS S T W I Artellus Numeon 7 6 5 4 4 3 Unit Composition Unit Type ● 1 Artellus Numeon ● Infantry (Character, Unique) Wargear Special Rules Ryuunokasai Legiones Astartes (Salamanders) ● ● Bolt Pistol Independent Character ● ● Artificer Armour Precision Strikes (5+) ● ● Mantle of the Elder Drake It Will Not Die (5+) ● ● Iron Halo Master of the Legion ● ● Frag Grenades Relentless ● ● Krak Grenades Loyalist ● ● Stubborn ● Warlord: Nocturne’s Fury ●</characteristic>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Any model with the Legiones Astartes (Salamanders) Special Rule and the Vehicle Unit Type may purchase Magma Plating for +15 points. Models equipped with Magma Plating gain a 5+ Invulnerable Save against any Hull Points of damage inflicted by a weapon of the Flamer, Plasma, Melta, or Volkite Types.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12242,8 +12919,46 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="6ed4-db9d-0d5b-8c1c" name="Vengeance Launcher with Eclipse Missiles" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="209"/>
-    <selectionEntry id="94f2-d3a8-777e-2a64" name="Missile Launcher with Eclipse Missiles" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="209"/>
+    <selectionEntry id="6ed4-db9d-0d5b-8c1c" name="Vengeance Launcher with Eclipse Missiles" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="209">
+      <profiles>
+        <profile id="5734-8fe6-1e8b-9c9d" name="Eclipse Missiles" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="af7e-f582-e97c-b5e5" page="207">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Large Blast (5&quot;), Blind, Shock Pulse</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="3005-5997-65b5-4a82" name="Blind" hidden="false" targetId="d836-747d-07d6-2b63" type="rule"/>
+    
+        <infoLink id="7bc0-8bc6-713a-13ae" name="Shock Pulse" hidden="false" targetId="9222-f6c5-dc19-905a" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
+    <selectionEntry id="94f2-d3a8-777e-2a64" name="Missile Launcher with Eclipse Missiles" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="209">
+      <profiles>
+        <profile id="d2b9-e111-3456-bfdb" name="Eclipse Missiles" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="af7e-f582-e97c-b5e5" page="207">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Large Blast (5&quot;), Blind, Shock Pulse</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="9162-1bfc-c0f3-ab73" name="Blind" hidden="false" targetId="d836-747d-07d6-2b63" type="rule"/>
+    
+        <infoLink id="f93c-c979-7786-075b" name="Shock Pulse" hidden="false" targetId="9222-f6c5-dc19-905a" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="578f-fdb1-0942-28c9" name="Basilisk's Raiment" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="213">
       <profiles>
         <profile id="eb7f-10ee-51eb-2fb7" name="Basilisk's Raiment" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -12277,7 +12992,20 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="5e96-7440-51bf-c8f3" name="Hydra's Spite" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="213"/>
+    <selectionEntry id="5e96-7440-51bf-c8f3" name="Hydra's Spite" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="213">
+      <profiles>
+        <profile id="411c-77c0-d8a5-0d34" name="The Hydra&apos;s Spite" publicationId="09c5-eeae-f398-b653" page="337" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="95ba-cda7-b831-6066">18&quot;</characteristic>
+                        <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+                        <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 2, Rending (4+), Master-crafted</characteristic>
+                      </characteristics>
+                    </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="adb7-012b-62d6-9cfb" name="Indomitus Terminator Armour" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="14">
       <profiles>
         <profile id="5892-b253-f152-6997" name="Indomitus Terminator Armour" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -12287,7 +13015,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="d232-87d0-dcb8-fbae" name="Kinetic Destroyer" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="14"/>
     <selectionEntry id="e016-9622-c6f9-0d65" name="Vortex Grenade" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="14">
       <profiles>
         <profile id="5142-dd51-83b3-be1a" name="Vortex Grenade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12333,7 +13060,13 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="7583-f568-1d45-7129" name="Twin-Linked" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="40"/>
+    <selectionEntry id="7583-f568-1d45-7129" name="Twin-Linked" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="40">
+      <infoLinks>
+        <infoLink id="6a2a-f8b2-b151-dacd" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="1342-6144-8c8c-bc91" name="Arkadia Pattern Grav-Attack" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="46">
       <profiles>
         <profile id="7b85-ba18-b669-e169" name="Arkadia Pattern Grav-Attack" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -12343,11 +13076,51 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="452e-b635-09d3-645c" name="Aquilan Shield" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="60"/>
-    <selectionEntry id="f747-4904-dabb-5164" name="Dread Host" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="60"/>
-    <selectionEntry id="c435-e2ad-9fda-7026" name="Shadow Keepers" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="60"/>
-    <selectionEntry id="095f-9f8e-34d4-8b2d" name="Solar Watch" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="60"/>
-    <selectionEntry id="2dd7-df53-2a55-258c" name="Emissaries Imperatus" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="60"/>
+    <selectionEntry id="452e-b635-09d3-645c" name="Aquilan Shield" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="60">
+      <rules>
+        <rule id="b426-d271-cdee-3c39" name="Aquilan Shield" hidden="false" publicationId="5fa0-2616-c308-4727" page="56">
+                          <description>Among the Legio Custodes, there were some who were charged not with defending the Emperor, but instead those deemed vitally important by either His unknowable will, or that of Malcador’s design. The Aquilan Shield undertook these protective duties with stoic determination, their protection often as unexpected as it was unwavering. Special Rules A model with the Aquilan Shield Shield-Host gains the Auric Guardians and For the Future of All Mankind Special Rules. Wargear A model with the Aquilan Shield Shield-Host is equipped with a Praesidium Shield, at no additional points cost. Auric Guardians Whilst a unit containing at least one model with this Special Rule is within 3” of a friendly model with the Infantry Unit Type and the Independent Character Special Rule, and without the Legio Custodes Special Rule, whenever a Wound is allocated to that model (even those caused by the Precision Strikes (X), Precision Shots (X), or Sniper Special Rules), it must instead be allocated to a model from this unit instead as long as they would otherwise have been a valid target.</description>
+                        </rule>
+    
+      </rules>
+    </selectionEntry>
+
+    <selectionEntry id="f747-4904-dabb-5164" name="Dread Host" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="60">
+      <rules>
+        <rule id="822a-e7ff-ef14-d511" name="Dread Host" hidden="false" publicationId="5fa0-2616-c308-4727" page="56">
+                          <description>Masters of the lightning assault, shock and awe strikes, and overwhelming power, the Dread Host took sole responsibility for delivering the hammer-blow of the Emperor’s will upon those who dared to defy Him. Striking out across the galaxy from their three immense vessels, the Moiraides, there were none who could stand against their might. Special Rules A model with the Dread Host Shield-Host gains the Moiraides Strike Special Rule. Wargear A model with the Dread Host Shield-Host is equipped with a Tenebris Praetoria, at no additional points cost. Moiraides Strike A model with this Special Rule, and any unit they join during Deployment, gains the Deep Strike and Crusader Special Rules, and must be assigned to a Deep Strike Assault. For the Future of All Mankind A model with the Aquilan Shield Shield-Host may only be selected in an army that includes an Allied Detachment. If a model with this Shield-Host is selected as part of an Allied Detachment, the model loses the Support Squad Special Rule.</description>
+                        </rule>
+    
+      </rules>
+    </selectionEntry>
+
+    <selectionEntry id="c435-e2ad-9fda-7026" name="Shadow Keepers" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="60">
+      <rules>
+        <rule id="06fc-3adb-0f73-b7a9" name="Shadow Keepers" hidden="false" publicationId="5fa0-2616-c308-4727" page="56">
+                          <description>Only the custodians of truly singular will, even among their exemplary order, were recruited to the ranks of the Shadow Keepers; tasked to maintain and protect the vaults and cells in the darkness beneath the Imperial Palace. To aid them in this duty, the Shadow Keepers kept technologies that brought low their foes, either living or dead - though many of their enemies would sooner die than be taken alive... Special Rules A model with the Shadow Keepers Shield-Host gains the Walkers in Shadow, Vaults of Rython, and Preferred Enemy (Characters) Special Rule. Wargear A model with the Shadow Keepers Shield-Host is equipped with a Tempest Spear and Auric Shackles, at no additional points cost.</description>
+                        </rule>
+    
+      </rules>
+    </selectionEntry>
+
+    <selectionEntry id="095f-9f8e-34d4-8b2d" name="Solar Watch" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="60">
+      <rules>
+        <rule id="8e2e-a489-e3f8-7375" name="Solar Watch" hidden="false" publicationId="5fa0-2616-c308-4727" page="56">
+                          <description>The white-armoured castellans of the Solar Watch held their sacred duty to monitor the Sol system as a singular honour. Tasked as the first line of defence against incursion, theirs were the huge motor pools and repositories of craft with which to bring their forces to bear against any foolish enough to assail the birthplace of humanity itself. Special Rules A model with the Solar Watch Shield-Host gains the Shining Fleet and Taloned Onslaught Special Rules. Taloned Onslaught A model with this Special Rule, and any unit they have joined, gain the Pathfinder, Move Through Cover, and Fleet (1) Special Rules, for as long as the model with the Taloned Onslaught Special Rule is part of that unit. Shining Fleet A Detachment that includes a model with this Special Rule must have more of the units within it with the Infantry Unit Type start the game embarked in a Transport than units which do not. Note that for the purposes of this Special Rule, models with the Independent Character Special Rule are not counted.</description>
+                        </rule>
+    
+      </rules>
+    </selectionEntry>
+
+    <selectionEntry id="2dd7-df53-2a55-258c" name="Emissaries Imperatus" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="60">
+      <rules>
+        <rule id="d25c-7ac6-7349-f8e9" name="Emissaries Imperatus" hidden="false" publicationId="5fa0-2616-c308-4727" page="56">
+                          <description>The heralds of the Emissaries Imperatus proclaimed the coming of the Emperor in all things - for theirs was the task to relay His orders, to know His design, and to enact His desires. To this end, the Vexillum the Emissaries carried into battle would fill the hearts of those loyal to the vision of an Imperium unified under His will with hope that such could still be achieved - even in the darkest days of the siege. Special Rules A model with the Emissaries Imperatus Shield-Host gains the Fearless Special Rule. Wargear A model with the Emissaries Imperatus Shield-Host is equipped with a Vexillum Imperatus, at no additional points cost. Walkers in Shadow An army containing a model with this Special Rule may not include an Allied Detachment. In addition, a model with this Special Rule may not be included in an Allied Detachment. Vaults of Rython A model with this Special Rule may select a Custodian Guard Squad as a Retinue. A unit selected in this manner is considered a ‘Retinue Squad’ and the model with the Master of the Shield-Hosts Special Rule is referred to as the Retinue Squad’s Leader for the purposes of this Special Rule. The Retinue Squad does not use up a Force Organisation slot and is considered part of the same unit as the model selected as its Leader. The Retinue Squad must be deployed with the model selected as its Leader deployed as part of the unit and the Leader may not voluntarily leave the Retinue Squad during play. A Custodian Guard Squad selected in this manner must exchange their Guardian Spears for Tempest Spears, at a cost of +10 points per model.</description>
+                        </rule>
+    
+      </rules>
+    </selectionEntry>
+
     <selectionEntry id="2e91-b5fa-25cb-a0c4" name="Misericordia" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="61">
       <profiles>
         <profile id="2617-e01e-6224-8d77" name="Misericordia" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -12357,7 +13130,18 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="4d3a-2699-74dc-a4a4" name="Custodes Gyrfalcon Jetbike" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="61"/>
+    <selectionEntry id="4d3a-2699-74dc-a4a4" name="Custodes Gyrfalcon Jetbike" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="61">
+      <profiles>
+        <profile id="2370-a35a-caf3-3ea0" name="Gyrfalcon Jetbike" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+                  <characteristics>
+                    <characteristic name="Description" typeId="347e-ee4a-764f-6be3">A Custodes Gyrfalcon jetbike has one Lastrum bolt cannon. In addition, a model with a Custodes Gyrfalcon jetbike that chooses to Run gains the Shrouded (5+) special rule until the start of the controlling player’s next turn.
+        A model with the Infantry Unit Type that selects a Custodes Gyrfalcon jetbike as an upgrade must change its Unit Type to Cavalry (Antigrav, Skirmish), keeping any other Unit Sub-types it previously had, changes its Movement Characteristic to 16 and gains the Hammer of Wrath (1) and Deep Strike special rules.</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="b991-b365-dd0d-26c1" name="Interceptor Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="62">
       <profiles>
         <profile id="7bcb-fe6e-b079-f23d" name="Interceptor Lance" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12399,8 +13183,28 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="83cf-f306-6181-b197" name="Allarus Terminator Armour" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="63"/>
-    <selectionEntry id="2402-2400-ea7e-41e4" name="Aquilon Terminator Armour" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="64"/>
+    <selectionEntry id="83cf-f306-6181-b197" name="Allarus Terminator Armour" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="63">
+      <profiles>
+        <profile id="d654-c0e3-f206-368b" name="Allarus Terminator Armour" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item" publicationId="5fa0-2616-c308-4727" page="306">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Allarus Terminator Armour confers a 2+ Armour Save and a 5+ Invulnerable Save.</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="2402-2400-ea7e-41e4" name="Aquilon Terminator Armour" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="64">
+      <profiles>
+        <profile id="e587-91ff-243c-e86d" name="Aquilon Pattern Terminator Armour" publicationId="15a4-fc68-502d-48a9" page="152" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+                  <characteristics>
+                    <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Aquilon pattern Terminator armour confers a 2+ Armour Save and a 4+ Invulnerable Save.</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="8940-b92b-41d6-3b4f" name="Tarsus Buckler" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="65">
       <profiles>
         <profile id="39c4-b1aa-b749-0c66" name="Tarsus Buckler" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12413,8 +13217,29 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="ed5f-4ccf-bf7d-fc89" name="Venatarii Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="65"/>
-    <selectionEntry id="7cdd-1a11-a127-f5bd" name="Pytherite Spear" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="68"/>
+    <selectionEntry id="ed5f-4ccf-bf7d-fc89" name="Venatarii Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="65">
+      <profiles>
+        <profile id="b229-83fc-9b8d-1b86" name="Venatari Lance (Shooting)" publicationId="15a4-fc68-502d-48a9" page="147" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                              <characteristics>
+                                <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;</characteristic>
+                                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 3, Rending (6+)</characteristic>
+                              </characteristics>
+                            </profile>
+    
+        <profile id="71ce-1b4a-92b4-0742" name="Venatari Lance (Melee)" publicationId="15a4-fc68-502d-48a9" page="147" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                              <characteristics>
+                                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-handed</characteristic>
+                              </characteristics>
+                            </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="57d8-afa0-c948-4173" name="Balistus Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="68">
       <profiles>
         <profile id="6acb-0ffe-bb9f-e878" name="Balistus Grenade Launcher - Frag" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12487,8 +13312,60 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="b320-a7f7-dd10-a4b3" name="Proteus Plasma Projector" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="69"/>
-    <selectionEntry id="4725-00bb-c8f1-e2c1" name="Iliastus Accelerator Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="82"/>
+    <selectionEntry id="b320-a7f7-dd10-a4b3" name="Proteus Plasma Projector" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="69">
+      <profiles>
+        <profile id="59ef-25d6-87e2-91b8" name="Proteus Plasma Projectors" publicationId="15a4-fc68-502d-48a9" page="145" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</characteristic>
+                        <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                        <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Breaching (4+), Gets Hot</characteristic>
+                      </characteristics>
+                    </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="f885-063f-5fb3-7355" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Breaching (4+)"/>
+                      </modifiers>
+                    </infoLink>
+    
+        <infoLink id="a1a7-5fbb-6925-2b0e" name="Gets Hot" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
+    <selectionEntry id="4725-00bb-c8f1-e2c1" name="Iliastus Accelerator Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="82">
+      <profiles>
+        <profile id="c024-8e6b-8d5f-6b95" name="Iliastus Accelerator Cannon" publicationId="15a4-fc68-502d-48a9" page="140" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3, Rending (6+), Brutal (2), Twin-linked</characteristic>
+                          </characteristics>
+                        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="3fff-e0e3-9f02-a70a" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+                          <modifiers>
+                            <modifier type="set" field="name" value="Rending (6+)"/>
+                          </modifiers>
+                        </infoLink>
+    
+        <infoLink id="4bb3-c154-c357-5ffd" name="Brutal (X)" hidden="false" targetId="5079-1fec-d32b-8b84" type="rule">
+                          <modifiers>
+                            <modifier type="set" field="name" value="Brutal (2)"/>
+                          </modifiers>
+                        </infoLink>
+    
+        <infoLink id="2f99-63d8-f006-fc1c" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="85fc-d71f-e937-0287" name="Iliastus Accelerator Cannon Array" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="84">
       <profiles>
         <profile id="b8d2-e38f-5050-89ec" name="Iliastus Accelerator Cannon Arrays" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12501,7 +13378,20 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="2058-9d79-f47e-0b00" name="Enhanced Arachnus Blaze Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="84"/>
+    <selectionEntry id="2058-9d79-f47e-0b00" name="Enhanced Arachnus Blaze Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="84">
+      <profiles>
+        <profile id="e6b3-2f19-e9c6-0327" name="Enhanced Arachnus Blaze Cannon" publicationId="15a4-fc68-502d-48a9" page="143" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">24&quot;</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 4, Lance, Exoshock (6+)</characteristic>
+                          </characteristics>
+                        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="fb05-4720-3ce9-1114" name="Nightfall" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="92">
       <profiles>
         <profile id="8e4c-0719-a539-7a2b" name="Nightfall" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12544,8 +13434,28 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="21ea-44de-e43a-7e17" name="Deep Strike" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="97"/>
-    <selectionEntry id="c413-ccc9-12c0-97e7" name="Venatari Jump Harnesses" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="98"/>
+    <selectionEntry id="21ea-44de-e43a-7e17" name="Deep Strike" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="97">
+      <infoLinks>
+        <infoLink id="97f6-6b97-2149-795e" name="Deep Strike" hidden="false" targetId="f1e1-986f-c783-ca9e" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
+    <selectionEntry id="c413-ccc9-12c0-97e7" name="Venatari Jump Harnesses" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="98">
+      <profiles>
+        <profile id="8857-0319-cd56-438b" name="Venatari Jump Harness" publicationId="15a4-fc68-502d-48a9" page="159" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+                  <characteristics>
+                    <characteristic name="Description" typeId="347e-ee4a-764f-6be3">At the start of the controlling player’s Movement phase, a model with a Venatari jump harness may set its Move Characteristic to a value of 14 for the duration of the controlling player’s turn (sometimes referred to as ‘activating’ the jump harness). This allows a model with a Venatari jump harness to move up to 14&quot;, regardless of the Movement Characteristic shown on its profile and gain any other benefits of a Movement Characteristic of 14 (including the bonus to Charge distance). In addition, all models with a Venatari jump harness that has been activated ignore terrain while Moving and Charging, but must take Dangerous Terrain tests as normal when beginning or ending its Movement in Dangerous Terrain. A model with an activated Venatari jump harness treats all Difficult Terrain as Dangerous Terrain and may move over both friendly and enemy models or units without penalty – but must end its Movement at least 1&quot; away from any model from another unit.
+        
+        A model with a Venatari jump harness may still Run, if it would normally be able to Run (this does not allow units that include any models with the Heavy Unit Sub-type to Run). When making a Run move for a model with an activated Venatari jump harness, add the Initiative Characteristic of that model to 14 to determine how far it may move – the model ignores terrain and models from other units while making a Run move with a Venatari jump harness as noted above, but may not make Shooting Attacks or Declare a Charge in the same turn in which it has Run as per the normal rules for Running.
+        
+        During a Reaction made in any Phase, a player may not choose to activate a model’s Venatari jump harness pack to gain any bonus to their Movement Characteristic.</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="8793-8f2f-9260-a62b" name="Vratine Bolt Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="98">
       <profiles>
         <profile id="c3a6-75fe-ced1-8a24" name="Vratine Bolt Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12582,7 +13492,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       <profiles>
         <profile id="496f-d561-8336-69d7" name="Vratine Chainmail" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <characteristics>
-            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Vratine Chainmail confers a 4+ Armour Save. The units made available to Imperial armies by this document may not immediately have an obvious base size to use for them - our recommendations for these can be found below. TRADERS MILITANT MODELS Model Rogue Trader Militant Retainers Militant - Militant Bodyguard - Trader-Militant Standard Bearer - Adjuevant Medicae - Jokaero Courtier - Navigator Nobilis - Templax Challenger - Astropathica Primus - Primus Psykana - Defensor-Automata - Presage of the Legion - Magos Attendis - Militaris Adjutant - Custodian Observer - Executor of the Black Fleet - Envoy of the Asur - Faceless Delegate Voidsmen Cadre Imperatrix Bondsmen Cadre Savaris Bondsmen Cadre Arvus Transport Aurox Transport Land Raider Armoured Carrier Grav-Speeder Squadron Carnodon Severax Squadron LEGIO USTODES C MODELS Model Custodian Host-Master Custodian Agamatii Shield Captain Custodian Vertoii Shield Captain Custodian Allarii Shield Captain Custodian Aquilus Shield Captain Custodian Venataris Shield Captain Allarus Terminator Contemptor-Moritiax Dreadnought Dawneagle Custodes Land Raider Custodes Grav-Raider Custodes Land Raider Spartan Custodes Grav-Spartan Base Size Round, 40mm Round, 25mm Round, 25mm Round, 25mm Round, 25mm Round, 25mm Round, 25mm Round, 25mm Round, 25mm Round, 25mm Round, 32mm Round, 32mm Round, 25mm Round, 40mm Round, 32mm Round, 32mm Round, 32mm Round, 25mm Round, 25mm Round, 25mm Flying, Oval, 120x92mm No Base No Base Round, Flying, 60mm No Base Base Size Round, 40mm Round, Flying, 60mm Oval, Flying, 75mm Round, 40mm Round, 50mm Round, Flying, 40mm Round, 40mm Round, 60mm Oval, Flying, 75mm No Base Round, Flying, 100mm No Base Round, Flying, 100mm SISTERS OF ILENCE S MODELS Model Sikari Dar Knight Ensign Indictor Cadre Perditor Cadre - On Foot - With Venataris Jump Harness Repressor Automata Maniple - Repressor Mistress - Repressor Automata Silent Sisterhood Rhino Transport Silent Sisterhood Grav-Rhino Shrike Cadre Impetor Cadre Otos Transport Aymhari Interceptor Arbiter Cadre Caedecius Exoframe Cadre Stymphalia Attack Craft SOLAR UXILIA A MODELS Model Lord Marshal Ireton MaSade - Ireton MaSade - Ireton MaSade Mechanised Solar Auxilia Battle Psyker Solar Auxilia Furibundus Dreadnought Talon Possessed Auxilia - Possessed Auxilia - Greater Possessed Auxilia Extremis Boarding Rig Section Enginseer Auxilia Section - Enginseer Adept - Servo-Automata Solar Auxilia Breacher Command Section Solar Auxilia Breacher Section Solar Auxilia Ancillary Command Section Solar Auxilia Pioneer Section Solar Auxilia Special Weapons Section Solar Auxilia Heavy Weapons Section Solar Auxilia Chimera Transport Solar Auxilia Verticalis Drop Command Section Solar Auxilia Verticalis Drop Section Solar Auxilia Drop Sentinel Squadron Solar Auxilia Salamander Command Vehicle Solar Auxilia Salamander Scout Squadron Solar Auxilia Pegasus Assault Squadron Solar Auxilia Carnodon Command Section Solar Auxilia Carnodon Strike Squadron Solar Auxilia Tempestor Land Speeder Squadron Solar Auxilia Aethon Heavy Sentinel Squadron Solar Auxilia Hellhound Flame Tank Squadron Divisio Aeronautica Avenger Strike Fighter Solar Auxilia Kelaino Squadron Solar Auxilia Aello Gunship Squadron Solar Auxilia Ocypete Gunship Squadron Solar Auxilia Hades Breaching Drill Base Size Round, 40mm Round, 32mm Round, 40mm Round, 32mm Round, Flying, 32mm Round, 32mm Round, 60mm No Base Round, Flying, 60mm Round, 32mm Oval, 75mm Flying, Oval, 120x92mm Flying, Oval, 120x92mm Round, Flying, 60mm Round, 60mm Flying, Oval, 120x92mm Base Size Round, 28.5mm Round, 50mm Round, 25mm Round, 60mm Round, 25mm Round, 40mm Round, 50mm Round, 32mm Round, 25mm Round, 25mm Round, 25mm Round, 25mm Round, 25mm Round, 25mm Round, 50mm No Base Round, 25mm Round, 25mm Round, 60mm No Base No Base No Base No Base No Base Round, Flying, 60mm Round, 60mm No Base Flying, Oval, 120x92mm Flying, Oval, 120x92mm Flying, Oval, 120x92mm Flying, Oval, 120x92mm No Base SOLAR UXILIA A MODELS ONTINUED C Model Solar Auxilia Macharius Omega Heavy Tank Solar Auxilia Praetorian Heavy Tank Squadron Solar Auxilia Hydra Flak Tank Battery Solar Auxilia Sabre Battery Solar Auxilia Manticore Missile Tank Battery Solar Auxilia Deathstrike Missile Platform Divisio Aeronautica Marauder Bomber Divisio Aeronautica Marauder Destroyer IMPERIALIS MILITIA MODELS Model Imperialis Militia Astropath Imperialis Militia Ascendant Rogue Psyker - Ascendant Rogue Psyker - Militia Warden Imperialis Militia Mounted Command Cadre Imperialis Militia Demagogue Cadre - Demagogue - Mounted Demagogue Imperialis Militia Ratling Squad Enginseer Auxilia Detachment - Enginseer Adept - Servo-Automata Imperialis Militia Kinfolk Exo-Driller Team Imperialis Militia Ogryn Beastmasters - Ogryn Beastmasters - Greater War Beasts (all variants) Imperialis Militia Voidjumpers Imperialis Militia Chimera Transport Imperialis Militia Aurox Transport Imperialis Militia Rhino Transport Imperialis Militia Rhino Advancer Imperialis Militia Termite Assault Drill Imperialis Militia Land Raider Proteus Carrier Imperialis Militia War Beasts Mutated Spawn Imperialis Militia Hellhound Flame Tank Squadron Imperialis Militia Centaur Combat Tractor Squadron Imperialis Militia Salamander Scout Squadron Imperialis Militia Pegasus Assault Squadron Imperialis Militia Kelaino Squadron Imperialis Militia Kelaino Sky-Talon Squadron Imperialis Militia Wolf Rapid Response Section Imperialis Militia Achilles Light Vehicle Squadron Imperialis Militia Venator Medium Vehicle Squadron Imperialis Militia Carnodon Squadron Imperialis Militia Hades Breaching Drill Greater Mutated Spawn Imperialis Militia Sabre Battery Imperialis Militia Macharius Heavy Tank Squadron Imperialis Militia Macharius Omega Heavy Tank Imperialis Militia Malcador Defensor Heavy Tank Squadron Imperialis Militia Minotaur Battery Imperialis Militia Praetorian Heavy Tank Imperialis Militia Hydra Flak Tank Squadron Imperialis Militia Manticore Missile Tank Battery Imperialis Militia Helios Ordnance Carrier Squadron Imperialis Militia Goliath Heavy Vehicle Squadron Imperialis Militia Ironcrawler Squadron Base Size No Base No Base No Base Round, 60mm No Base Round, Flying, 40mm Round, Flying, 160mm Round, Flying, 160mm Base Size Round, 25mm Round, 28.5mm Round, 25mm Oval, 60x35mm Round, 25mm Oval, 60x35mm Round, 25mm Round, 32mm Round, 25mm Oval, 50mm Round, 40mm Round, 50mm Round, 25mm No Base No Base No Base No Base No Base No Base Round, 40mm Round, 50mm No Base No Base No Base No Base Flying, Oval, 120x92mm Flying, Oval, 120x92mm Round, 60mm Oval, 120x92mm No Base No Base No Base Round, 100mm Round, 60mm No Base No Base No Base No Base No Base No Base No Base No Base No Base No Base IMPERIALIS MILITIA MODELS ONTINUED C Model Imperialis Militia Marauder Bomber Imperialis Militia Marauder Destroyer Imperialis Militia Praetor Armoured Assault Launcher Imperialis Militia Crassus Armoured Assault Transport Base Size Round, Flying, 160mm Round, Flying, 160mm No Base No Base We Remember.</characteristic>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Vratine Chainmail confers a 4+ Armour Save.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12620,9 +13530,72 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="8ad6-685e-3704-3590" name="Solarite Power Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="109"/>
-    <selectionEntry id="44c1-99a1-2cab-0b6d" name="Twin-linked Spiculus Bolt Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="110"/>
-    <selectionEntry id="c0bf-4b4b-8681-5b75" name="Twin-Linked Corvae Las-Pulser" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="110"/>
+    <selectionEntry id="8ad6-685e-3704-3590" name="Solarite Power Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="109">
+      <profiles>
+        <profile id="6002-775e-1075-0d9a" name="Solarite Power Lance" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Armourbane (Melee), Two-handed, Sudden Strike (3)</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="1555-28bd-cd87-0358" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Armourbane (Melee)"/>
+                  </modifiers>
+                </infoLink>
+    
+        <infoLink id="c380-b42e-ade1-83a4" name="Two-handed" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+    
+        <infoLink id="b883-fadf-9898-a429" name="Sudden Strike (X)" hidden="false" targetId="58b3-7d84-b92d-1363" type="rule">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Sudden Strike (3)"/>
+                  </modifiers>
+                </infoLink>
+    
+      </infoLinks>
+    </selectionEntry>
+
+    <selectionEntry id="44c1-99a1-2cab-0b6d" name="Twin-linked Spiculus Bolt Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="110">
+      <profiles>
+        <profile id="0915-5172-1432-9d82" name="Twin-linked Spiculus Bolt Launcher" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                              <characteristics>
+                                <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+                                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+                                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 8, Pinning, Twin-Linked</characteristic>
+                              </characteristics>
+                            </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="a192-1bc6-f2ba-ce92" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
+    <selectionEntry id="c0bf-4b4b-8681-5b75" name="Twin-Linked Corvae Las-Pulser" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="110">
+      <profiles>
+        <profile id="2e18-ea86-d89e-288f" name="Twin-Linked Corvae Las-Pulser" publicationId="15a4-fc68-502d-48a9" page="143" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">24&quot;</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3, Twin-Linked</characteristic>
+                          </characteristics>
+                        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="3f65-2fe4-0644-034f" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="cf7c-18d1-787e-b0f8" name="Vratine Rotary Missile Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="111">
       <profiles>
         <profile id="6a87-0c48-363e-632c" name="Vratine Rotary Missile Launcher" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12656,7 +13629,20 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="347f-2839-47eb-b2d0" name="Corvae Las-Pulser" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="112"/>
+    <selectionEntry id="347f-2839-47eb-b2d0" name="Corvae Las-Pulser" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="112">
+      <profiles>
+        <profile id="77e9-aadb-de5e-f88e" name="Corvae Las-Pulser" publicationId="15a4-fc68-502d-48a9" page="143" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">24&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="6a9b-4fdd-bea8-24c2" name="Executor Great-Blade with in-built Vratine Bolter" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="116">
       <entryLinks>
         <entryLink id="62bd-72c5-85f1-ecd4" name="Executor Great-Blade" hidden="false" collective="false" import="true" targetId="6521-e754-a293-4ff5" type="selectionEntry">
@@ -12697,7 +13683,34 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="0f56-0329-7919-e707" name="Twin-Linked Adrathic Devastator" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="116"/>
+    <selectionEntry id="0f56-0329-7919-e707" name="Twin-Linked Adrathic Devastator" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="116">
+      <profiles>
+        <profile id="6f62-61f5-c19c-8f84" name="Twin-linked Adrathic Devastator" publicationId="15a4-fc68-502d-48a9" page="145" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">18&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Instant Death, Armourbane (Ranged), Gets Hot</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="b23b-2377-752a-8786" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Armourbane (Ranged)"/>
+                  </modifiers>
+                </infoLink>
+    
+        <infoLink id="1d81-c4d7-c530-9dfc" name="Gets Hot" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
+    
+        <infoLink id="e875-6b73-b93b-05ee" name="Instant Death" hidden="false" targetId="9e96-fff1-b916-d9a3" type="rule"/>
+    
+        <infoLink id="6c26-5b8a-e1d6-6055" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="6163-01be-b5f1-31c6" name="Terminus Power Claw" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="116">
       <profiles>
         <profile id="888e-0420-f19e-071e" name="Terminus Power Claw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12710,7 +13723,24 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="a27e-7ec2-30c4-8aa3" name="Spiculus Bolt Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="116"/>
+    <selectionEntry id="a27e-7ec2-30c4-8aa3" name="Spiculus Bolt Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="116">
+      <profiles>
+        <profile id="865b-cda5-21db-1ac9" name="Spiculus Bolt Launcher" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+                        <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+                        <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 8, Pinning</characteristic>
+                      </characteristics>
+                    </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="4d0d-23eb-d57e-7162" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="fdc6-7a60-6680-1f07" name="Sinistrae Magnificat" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="116">
       <profiles>
         <profile id="3d22-775d-5c2f-829e" name="Sinistrae Magnificat" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12732,15 +13762,57 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="cbeb-85ea-7333-2217" name="Psi-Jammer" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="130"/>
+    <selectionEntry id="cbeb-85ea-7333-2217" name="Psi-Jammer" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="130">
+      <profiles>
+        <profile id="1b6a-22b3-95d9-e714" name="Psi-Jammer" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item" publicationId="5fa0-2616-c308-4727" page="287">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Any enemy model within 18” and line of sight of a model with a Psi-Jammer must reduce its Leadership by -2 when making Psychic Checks. This modifier is not cumulative and no model may suffer penalties from more than one Psi-Jammer. In addition, a model with a Psi-Jammer and any unit they have joined gains the Adamantium Will (5+) Special Rule.</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="e7f0-29c2-2374-9ad3" name="Extremis Warsuit" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="130">
       <profiles>
         <profile id="4828-aa02-0455-5a36" name="Extremis Warsuit" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
           <characteristics>
-            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">If upgraded to have an Extremis Warsuit, Ireton MaSade must use the Ireton Mechanised profile, and gains the following benefits: Exchanges his Archaeotech Pistol for a Rotary Bolt Cannon. ● ● The Fleet (2), Inexorable, and Move Through Cover Special Rules. ● The Mechanised and Light Unit Sub-Types. In addition, an Extremis Boarding Rig Section may be selected as a Retinue Squad in a Detachment where Ireton MaSade has been upgraded to have an Extremis Boarding Rig. A unit selected as Retinue Squad does not use up a Force Organisation slot and is considered part of the same unit as Ireton MaSade. An Extremis Boarding Rig Section selected as a Retinue Squad must be deployed with Ireton MaSade deployed as part of the unit and Ireton MaSade may not voluntarily leave the Retinue Squad during play. All models in an Extremis Boarding Rig Section selected as a Retinue Squad lose the Battlesmith (X) Special Rule, and gain the Chosen Warriors and Counter-Attack (1) Special Rules. One Extremis Boarding Rig may exchange a Vox Interlock for a Command Vox for +5 points. One Extremis Boarding Rig may exchange an Auxilia Vexilla for a Cohorts Vexilla for +5 points. S A OLAR UXILIA Auxilia Battle Psyker Unit Composition ● 1 Auxilia Battle Psyker HQ Wargear Laspistol ● Force Weapon ● Void Armour ● Refractor Field ● Frag Grenades ● Krak Grenades ● Options: ● An Auxilia Battle Psyker may exchange their Laspistol for one of the following options: - Blast Pistol ..........................................................................................................................+2 points - Needle Pistol ......................................................................................................................+2 points - Hand Flamer ......................................................................................................................+2 points - Volkite Serpenta.................................................................................................................+2 points - Plasma Pistol ......................................................................................................................+5 points - Inferno Pistol .....................................................................................................................+5 points An Auxilia Battle Psyker may exchange their Void Armour for: ● - Heavy Void Armour.........................................................................................................+10 points ● An Auxilia Battle Psyker may select any of the following options: - Cyber-Familiar ................................................................................................................. +15 points - Psychic Hood.................................................................................................................... +15 points - Melta Bombs ................................................................................................................... +20 points B P P ATTLE SYKER.............75 OINTS M WS BS S T W I A Ld Sv 6 4 4 3 3 2 3 2 8 4+ Unit Type ● Infantry (Character, Psyker) Special Rules Battle Psyker ● Field Officer ● Independent Character ● Support Squad ● In addition to the normal options presented in the rules for various units, the additional wargear presented below may be selected for units at the costs shown. These are intended to be used alongside various publications, including all of Games Workshop’s official publications and releases. S A T C S OLAR UXILIA ACTICAL OMMAND ECTION Options: Any model in the unit may exchange their Lasrifle for one of the following options: ● - Hot-Shot Lasgun .............................................................................................................................................................................................+5 points - Charnabal Weapon and Hot-Shot Laspistol ............................................................................................................................................ +10 points - Power Weapon and Hot-Shot Laspistol.................................................................................................................................................... +10 points - Storm Axe ...................................................................................................................................................................................................... +10 points The entire unit may exchange their Void Armour for: ● - Heavy Void Armour...................................................................................................................................................................................... +30 points S A C S OLAR UXILIA OMPANION ECTION Options: ● Any model in the unit may exchange their Lasrifle for one of the following options: - Hot-Shot Lasgun .............................................................................................................................................................................................+5 points - Charnabal Weapon and Hot-Shot Laspistol ............................................................................................................................................ +10 points - Power Weapon and Hot-Shot Laspistol.................................................................................................................................................... +10 points - Storm Axe ...................................................................................................................................................................................................... +10 points ● The entire unit may exchange their Void Armour for: - Heavy Void Armour...................................................................................................................................................................................... +30 points S A OLAR UXILIA D READNOUGHT Furibundus Dreadnought Unit Composition ● 1 Furibundus Dreadnought ELITES Wargear Two Dreadnought Power Gloves ● with in-built Twin-Linked Bolters Atomantic Deflector ● Options: ● A Solar Auxilia Furibundus Dreadnought Talon may include: - Up to 2 additional Furibundus Dreadnoughts ..................................... +160 points per model Any Furibundus Dreadnought may select one of the following options: ● - Havoc Launcher ..............................................................................................................+10 points - Helical Targeting Array ................................................................................................. +20 points ● Any Furibundus Dreadnought may replace either of its Dreadnought Power Gloves with in-built Twin-Linked Bolters for one of the following options: - Gravis Bolt Cannon...........................................................................................................+5 points - Gravis Autocannon .........................................................................................................+10 points - Gravis Missile Launcher (with Frag and Krak Missiles) ............................................+10 points - Volkite Culverin...............................................................................................................+10 points - Kheres Assault Cannon .................................................................................................. +15 points - Multi-Melta ...................................................................................................................... +15 points - Gravis Plasma Cannon.................................................................................................... +15 points - Gravis Lascannon ........................................................................................................... +20 points Any Furibundus Dreadnought may replace an in-built Twin-Linked Bolter on a ● Dreadnought Power Glove for one of the following options: - Flamer .................................................................................................................................+5 points - Meltagun........................................................................................................................... +15 points ● Any Furibundus Dreadnought may select the following option: - Searchlights........................................................................................................................+5 points F URIBUNDUS T P ALON ..........................160 OINTS M WS BS S T W I A Ld Sv 8 4 4 7 6 5 4 3 8 2+ Unit Type ● Dreadnought Special Rules Thermal Runaway ● Furibundus Talon ● Fleet (1) ● P A OSSESSED UXILIA................................... 110 M WS BS S T W I Possessed Auxilia 6 3 2 4 4 2 Greater Possessed Auxilia 6 3 - 5 4 3 Unit Composition Unit Type ● 10 Possessed Auxilia ● Possessed Auxilia: Infantry (Corrupted) ● Greater Possessed Auxilia: Infantry (Corrupted) Wargear Special Rules Lasrifle (Possessed Auxilia only) Feel No Pain (6+) ● ● Mutated Appendage Hatred (Everything) ● ● (Greater Possessed Auxilia Only) Relentless ● Traitor ● Frag Grenades ● Bulky (3) (Greater Possessed Auxilia only) ● Krak Grenades ● Hammer of Wrath (1) ● Void Armour ● (Greater Possessed Auxilia only) ● Rage (2) (Greater Possessed Auxilia only) Options: ● A Possessed Auxilia unit may include: - Up to 10 additional Possessed Auxilia....................................................... +11 points per model For every five models in the unit, one Possessed Auxilia may be upgraded to a: ● - Greater Possessed Auxilia............................................................................................... +15 points ● Any Possessed Auxilia with a Lasrifle may take: - Bayonet .................................................................................................................................+1 point Any Possessed Auxilia may exchange their Lasrifle for one of the following options: ● - Laspistol and Close Combat Weapon .................................................................................... Free - Two Close Combat Weapons .................................................................................................. Free - Shotgun....................................................................................................................................... Free - Volkite Charger..................................................................................................................+2 points - Chainsword and Laspistol................................................................................................+2 points - Mutated Appendage..........................................................................................................+5 points - Storm Axe ...........................................................................................................................+5 points ● For every five models in the unit, one Possessed Auxilia may exchange their Lasrifle with one of the following options: - Power Weapon and Laspistol ..........................................................................................+5 points - Flamer .................................................................................................................................+5 points - Grenade Launcher (with Frag and Krak Rounds).........................................................+5 points - Power Fist and Laspistol.................................................................................................+10 points ● For every five models in the unit, one Possessed Auxilia may exchange a Laspistol with one of the following options: - Blast Pistol ..........................................................................................................................+2 points - Needle Pistol ......................................................................................................................+2 points - Hand Flamer ......................................................................................................................+2 points - Plasma Pistol ......................................................................................................................+5 points P OINTS A Ld Sv 3 2 7 4+ 3 3 7 4+ ELITES S A OLAR UXILIA B R OARDING Extremis Boarding Rig Unit Composition ● 3 Extremis Boarding Rigs ELITES Wargear Pneumatic Claw ● Heavy Lascutter ● Multi-Laser ● Refractor Field ● Frag Grenades ● Options: ● A Solar Auxilia Extremis Boarding Rig Section may include: - Up to 3 additional Extremis Boarding Rigs .............................................+60 points per model One Extremis Boarding Rig may select: ● - Auxilia Vexilla.....................................................................................................................+5 points ● Any model may exchange their Multi-Laser and/or Heavy Lascutter for one of the following options: - Heavy Flamer ............................................................................................................................. Free - Grenade Launcher (with Frag and Krak Rounds)................................................................. Free - Heavy Bolter.......................................................................................................................+5 points - Rotary Bolt Cannon........................................................................................................+10 points - Volkite Culverin...............................................................................................................+10 points - Missile Launcher (with Frag, Krak, and Flak Missiles) .............................................. +15 points - Multi-Melta ..................................................................................................................... +20 points - Lascannon........................................................................................................................ +20 points Any model may select one of the following options: ● - Vox Interlock....................................................................................................................+10 points - Servo Arm .........................................................................................................................+10 points ● Any model may select any of the following options: - Searchlights........................................................................................................................+5 points - Augury Scanner ...............................................................................................................+10 points E XTREMIS S P IG ECTION.........................185 OINTS M WS BS S T W I A Ld Sv 8 4 4 5 5 3 3 2 8 3+ Unit Type ● Infantry (Mechanised, Light) Special Rules Battlesmith (5+) ● Inexorable ● Fleet (2) ● Move Through Cover ● E A S NGINSEER UXILIA ECTION ................65 M WS BS S T W I Enginseer Adept 6 3 3 3 3 1 Servo-Automata 6 3 3 4 5 1 Unit Composition Unit Type ● 1 Enginseer Adept ● Enginseer Adept: Infantry (Character) ● 4 Servo-automata ● Servo-automata: Automata (Guardian) Wargear Special Rules Laspistol (Enginseer Adept only) Battlesmith (6+) (Enginseer Adept only) ● ● Power Axe (Enginseer Adept only) Battle-Automata (Enginseer Adept only) ● ● Servo-arm (Enginseer Adept only) Stubborn (Enginseer Adept only) ● ● Close Combat Weapon Techo-Arcana: Enginseer ● ● (Servo-automata only) (Enginseer Adept only) Dedicated Transport: ● An Enginseer Auxilia Section of no more than ten models may take an Aurox Transport or Solar Auxilia Termite Assault Drill as a Dedicated Transport. A unit of no more than twelve models may take a Solar Auxilia Chimera Transport as a Dedicated Transport. A unit of any size may take a Dracosan Armoured Transport as a Dedicated Transport. As a Dedicated Transport this does not use up an additional Force Organisation slot, but its points must still be paid for as part of the army. Options: An Enginseer Auxilia Section may include: ● - Up to 2 additional Enginseer Adepts........................................................ +20 points per model ● An Enginseer Auxilia Section may include: - Up to 6 additional Servo-automata.............................................................+5 points per model Any Engineer Adept may take any of the following options: ● - Augury Scanner .................................................................................................................+5 points - Vox Interlock......................................................................................................................+5 points - Nuncio-Vox.......................................................................................................................+10 points - Volkite Charger................................................................................................................+10 points - Cortex Controller............................................................................................................ +15 points - Graviton Gun ................................................................................................................... +15 points ● Any Engineer Adept may take any of the following options: - Cyber-Familiar ...................................................................................................................+5 points - Melta Bombs ......................................................................................................................+5 points Any Servo-automata may take one of the following options: ● - Las-lock...............................................................................................................................+2 points - Flamer .................................................................................................................................+5 points - Maxima Bolter ...................................................................................................................+5 points - Servo-Arm...........................................................................................................................+5 points - Grenade Launcher (with Frag and Krak Rounds).......................................................+10 points - Rotor Cannon ..................................................................................................................+10 points - Heavy Bolter..................................................................................................................... +15 points - Multi-Melta ......................................................................................................................+25 points P OINTS A Ld Sv 3 1 7 4+ 1 1 6 5+ ELITES In addition to the normal options presented in the rules for various units, the additional wargear presented below may be selected for units at the costs shown. These are intended to be used alongside various publications, including all of Games Workshop’s official publications and releases. S A V C OLAR UXILIA ELETARIS OMMAND ECTION Options: Any model in the unit may exchange their Volkite Charger for one of the following options: ● - Hot-Shot Lasgun ............................................................................................................................................................................................ +2 points - Power Weapon and Blast Pistol ....................................................................................................................................................................+5 points - Power Weapon and Hot-Shot Laspistol.......................................................................................................................................................+5 points - Storm Axe .........................................................................................................................................................................................................+5 points S A V S S OLAR UXILIA ELETARIS TORM ECTION Options: ● Any Veletarii in the unit may exchange their Volkite Charger for one of the following options: - Hot-Shot Lasgun ............................................................................................................................................................................................ +2 points - Power Weapon and Blast Pistol ....................................................................................................................................................................+5 points - Power Weapon and Hot-Shot Laspistol.......................................................................................................................................................+5 points ● The Veletarii Prime may exchange their Volkite Charger for the following option: - Hot-Shot Lasgun ............................................................................................................................................................................................ +2 points S A V V OLAR UXILIA ELETARIS ANGUARD ECTION Options: ● Any Veletarii in the unit may exchange their Rotor Cannon for one of the following options: - Volkite Caliver..................................................................................................................................................................................................+5 points - Multi-Laser (with Suspensor Web) ...............................................................................................................................................................+5 points - Hot-Shot Volley Gun (with Suspensor Web)............................................................................................................................................ +10 points The Veletarii Prime may exchange their Rotor Cannon for one of the following options: ● - Heavy Flamer ...........................................................................................................................................................................................................Free - Volkite Caliver..................................................................................................................................................................................................+5 points - Multi-Laser (with Suspensor Web) ...............................................................................................................................................................+5 points - Hot-Shot Volley Gun (with Suspensor Web)............................................................................................................................................ +10 points S S A B UXILIA REACHER Each Auxilia Breacher Tercio is a single Troops choice, using up a single Troops slot on the Force Organisation chart. Each Auxilia Breacher Tercio is composed of a number of separate units – the exact number of units in the Tercio is shown on the Auxilia Breacher Tercio organisation chart (shown below). An Auxilia Breacher Tercio may not include more than three units.</characteristic>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">If upgraded to have an Extremis Warsuit, Ireton MaSade must use the Ireton Mechanised profile, and gains the following benefits: Exchanges his Archaeotech Pistol for a Rotary Bolt Cannon. ● The Fleet (2), Inexorable, and Move Through Cover Special Rules. ● The Mechanised and Light Unit Sub-Types. In addition, an Extremis Boarding Rig Section may be selected as a Retinue Squad in a Detachment where Ireton MaSade has been upgraded to have an Extremis Boarding Rig. A unit selected as Retinue Squad does not use up a Force Organisation slot and is considered part of the same unit as Ireton MaSade. An Extremis Boarding Rig Section selected as a Retinue Squad must be deployed with Ireton MaSade deployed as part of the unit and Ireton MaSade may not voluntarily leave the Retinue Squad during play. All models in an Extremis Boarding Rig Section selected as a Retinue Squad lose the Battlesmith (X) Special Rule, and gain the Chosen Warriors and Counter-Attack (1) Special Rules. One Extremis Boarding Rig may exchange a Vox Interlock for a Command Vox for +5 points. One Extremis Boarding Rig may exchange an Auxilia Vexilla for a Cohorts Vexilla for +5 points.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="f5c3-f30f-eeda-bfac" name="Ireton MaSade Mechanised" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="130">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique, Light, Mechanised)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">4</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="f797-1e17-fbbd-1588" name="Fleet (2)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fleet (2)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="08e2-a3d0-8adb-45d8" name="Inexorable" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
+        <infoLink id="5201-4d82-53ad-81c9" name="Move Through Cover" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="c854-96a3-9682-0849" name="Rotary Bolt Cannon" hidden="false" collective="false" import="true" targetId="7c1a-c480-4c72-9801" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e5bc-facb-8b3a-a28a"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4bad-9a43-e2d0-0492"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
     </selectionEntry>
     <selectionEntry id="c982-1de5-0594-45c7" name="Dreadnought Power Gloves with in-built Twin-Linked Bolter" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="136">
       <entryLinks>
@@ -12790,7 +13862,50 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="b030-98bf-baeb-d84c" name="Greater Possessed Auxilia" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="137"/>
+    <selectionEntry id="b030-98bf-baeb-d84c" name="Greater Possessed Auxilia" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="137">
+          <profiles>
+            <profile id="817a-bc89-6b8b-83f7" name="Greater Possessed Auxilia" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="137">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Corrupted)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="ef2b-71fa-2efe-5574" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Bulky (3)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="5d08-7695-eeb4-f4ba" name="Hammer of Wrath (1)" hidden="false" targetId="aec0-c3aa-1e4e-1779" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Hammer of Wrath (1)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="e75c-7a92-9761-67da" name="Rage (2)" hidden="false" targetId="564d-3550-ae44-2f99" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Rage (2)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <entryLinks>
+            <entryLink id="4ba2-01b6-c3d4-164c" name="Mutated Appendage" hidden="false" collective="false" import="true" targetId="1675-6b2d-896a-86bb" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="342f-5f62-549b-910f"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="713c-6720-7403-0aea"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntry>
     <selectionEntry id="c845-8f85-5668-983b" name="Pneumatic Claw" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="138">
       <profiles>
         <profile id="de1e-d3b9-02ac-7bf2" name="Pneumatic Claw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -12835,8 +13950,28 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="4767-dbca-74cc-65e7" name="Up to 2 Pioneer Weapons Teams" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="150"/>
-    <selectionEntry id="9631-717f-7d1a-00e8" name="Mortar" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="153"/>
+    <selectionEntry id="9631-717f-7d1a-00e8" name="Mortar" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="153">
+      <profiles>
+        <profile id="5aef-76cb-861d-509c" name="Mortar" publicationId="48c2-d023-0069-001a" page="38" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Blast (3&quot;), Barrage, Pinning</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="6822-d72f-ba8d-ea6e" name="Blast" hidden="false" targetId="1d9a-73ef-5f4f-8bd8" type="rule"/>
+    
+        <infoLink id="1e25-60e6-2e96-30b7" name="Barrage" hidden="false" targetId="7255-b5ee-c3f4-3037" type="rule"/>
+    
+        <infoLink id="c6f9-213c-5bd6-eb2c" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="d20c-0bb2-f1c9-773b" name="Lasgun Array" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="154">
       <profiles>
         <profile id="4c5a-3742-5d44-e089" name="Lasgun Arrays" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -13089,9 +14224,48 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="42fe-397c-d1ce-67b9" name="Storm Eagle Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="182"/>
-    <selectionEntry id="c8a7-6c3b-c38d-a91e" name="Phosphor Incendiary Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="182"/>
-    <selectionEntry id="d242-a6c1-9bcf-6161" name="Solutus Chem Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="182"/>
+    <selectionEntry id="42fe-397c-d1ce-67b9" name="Storm Eagle Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="182">
+      <profiles>
+        <profile id="5d51-fff4-6d1f-c05b" name="Storm Eagle Missile" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">12-120"</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 4, Guided Fire, One Shot, Ponderous Aim</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="c8a7-6c3b-c38d-a91e" name="Phosphor Incendiary Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="182">
+      <profiles>
+        <profile id="766e-6075-c9e3-7170" name="Phosphor Incendiary Missile" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">12-72"</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Barrage, Large Blast (5"), Ignores Cover, Pinning, Shell Shock (2), One Shot, Ponderous Aim</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="d242-a6c1-9bcf-6161" name="Solutus Chem Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="182">
+      <profiles>
+        <profile id="4627-e42d-adaf-4b44" name="Solutus Chem Missile" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">12-72"</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">1</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance D3+1, Barrage, Blast (3"), Brutal (2), Breaching (5+), One Shot, Fleshbane, Ponderous Aim</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="334a-83b1-d7a1-03a7" name="Deathstrike Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
       <profiles>
         <profile id="acac-9093-2f7a-3694" name="Deathstrike Missile - Godspear Warhead" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -13112,8 +14286,8 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
         <profile id="0bf8-9f58-acc4-bc2c" name="Deathstrike Missile - Tactical Nuclear Warhead" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
           <characteristics>
-            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-14/10/6</characteristic>
-            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">-</characteristic>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">14/10/6</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1/2/3</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Apocalyptic Mega-Blast, Eye of the Storm, Impact Flash, Seismic Shock, Ignores Cover</characteristic>
           </characteristics>
@@ -13128,14 +14302,74 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="6d1a-788d-ed01-cf61" name="Plasma Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183"/>
-    <selectionEntry id="2c53-f82f-5bee-23dc" name="Godspear Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183"/>
-    <selectionEntry id="9945-4e9b-29bf-64aa" name="Tactical Nuclear Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183"/>
-    <selectionEntry id="cff7-0375-db89-a94b" name="Vortex Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183"/>
-    <selectionEntry id="4712-1081-baac-859e" name="Up to 9 Militia Wardens" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="203"/>
-    <selectionEntry id="9745-4e80-fb96-c6f7" name="Militia Cavalry Mount" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="204"/>
-    <selectionEntry id="8947-96ec-160e-f294" name="Militia Lieutenant" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="204"/>
-    <selectionEntry id="c912-6256-af87-f78d" name="Demagogue" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="208"/>
+    <selectionEntry id="6d1a-788d-ed01-cf61" name="Plasma Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
+      <profiles>
+        <profile id="4124-f9d9-a4bf-da32" name="Plasma Warhead" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="5fa0-2616-c308-4727" page="298">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Apocalyptic Blast (10&quot;), Plasma Burn, Ignores Cover, Pinning, Shell Shock (3)</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="2c53-f82f-5bee-23dc" name="Godspear Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
+      <profiles>
+        <profile id="a2ca-02b0-c2d3-b365" name="Godspear Warhead" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="5fa0-2616-c308-4727" page="298">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">16</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5&quot;), Wrecker, Destructor, Shieldbreaker</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="9945-4e9b-29bf-64aa" name="Tactical Nuclear Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
+      <profiles>
+        <profile id="a325-56c3-598d-9477" name="Tactical Nuclear Warhead" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="5fa0-2616-c308-4727" page="298">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">14/10/6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1/2/3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Apocalyptic Mega-Blast, Eye of the Storm, Impact Flash, Seismic Shock, Ignores Cover</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="cff7-0375-db89-a94b" name="Vortex Warhead" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="183">
+      <profiles>
+        <profile id="ccbb-ef41-4538-718f" name="Vortex Warhead" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="5fa0-2616-c308-4727" page="298">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">12</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Massive Blast (7&quot;), Vortex, Armourbane (Ranged), Instant Death, Wrecker, Ignores Cover</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="9745-4e80-fb96-c6f7" name="Militia Cavalry Mount" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="204">
+      <rules>
+        <rule id="2607-7679-6914-2fc3" name="Militia Cavalry Mount" publicationId="48c2-d023-0069-001a" page="37" hidden="false">
+              <description>A model with a Militia cavalry mount that chooses to Run gains the Shrouded (5+) special rule until the start of the controlling player’s next turn.
+        
+        
+        A model with the Infantry Unit Type that selects a Militia cavalry mount as an upgrade must change its Unit Type to Cavalry, keeping any Unit Sub-types it previously had.</description>
+            </rule>
+    
+      </rules>
+    </selectionEntry>
+
     <selectionEntry id="0237-069e-66a9-f923" name="Exo-Driller Armour" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="211">
       <profiles>
         <profile id="b1df-1dce-98d9-290b" name="Exo-Driller Armour" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -13201,17 +14435,534 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="8e9b-7da2-a19f-4f3a" name="Mauler Hound" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="212"/>
-    <selectionEntry id="d15d-4a66-4903-6ef6" name="Sabrefang" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="212"/>
-    <selectionEntry id="3650-6fdf-2d54-9719" name="Wyvern" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="212"/>
-    <selectionEntry id="f0c1-f671-5b8d-2ae4" name="Araneae Gigantis" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="212"/>
-    <selectionEntry id="28d4-8839-e63c-81e4" name="Macroacteniceride" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="212"/>
-    <selectionEntry id="18b9-31ed-faeb-8fcf" name="Greater Annelid" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="212"/>
-    <selectionEntry id="a310-9b63-1128-29ae" name="Rhinox" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="212"/>
-    <selectionEntry id="06ac-a6c5-b915-de68" name="Karkinos" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="212"/>
-    <selectionEntry id="9803-65a9-b8e8-17e1" name="Crocodylliad" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="212"/>
-    <selectionEntry id="a580-4a24-f2b2-7956" name="Militia Jet Pack" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="218"/>
-    <selectionEntry id="1a74-967b-328d-9c44" name="Militia Jet Pack (and the Light Sub-type)" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="218"/>
+    <selectionEntry id="8e9b-7da2-a19f-4f3a" name="Mauler Hound" hidden="false" collective="false" import="true" type="model" publicationId="5fa0-2616-c308-4727" page="212">
+      <profiles>
+        <profile id="2b98-3aeb-95c1-229f" name="Mauler Hound" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="213">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Monstrous, Skirmish)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="f1e4-4b51-0814-f950" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="49c0-5be1-cf25-825f" name="Breaching (6+)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="10cd-f3fd-e69f-691b" name="Furious Charge (1)" hidden="false" targetId="2821-9269-862f-0554" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Furious Charge (1)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="42a2-7541-552c-ca12" name="Fleet (1)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fleet (1)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="c03b-a7ca-32fa-b2fd" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c1d3-76b5-1520-c303"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e4d7-a30c-cba3-97a5"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="d15d-4a66-4903-6ef6" name="Sabrefang" hidden="false" collective="false" import="true" type="model" publicationId="5fa0-2616-c308-4727" page="212">
+      <profiles>
+        <profile id="f366-3c36-5716-76f4" name="Sabrefang" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="213">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Monstrous, Skirmish)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">9</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">6+</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="9371-0464-a00f-41c5" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="f3e3-047c-e4f4-5fd6" name="Breaching (6+)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="1a8a-e8e5-d7af-7a47" name="Rage (2)" hidden="false" targetId="564d-3550-ae44-2f99" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Rage (2)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="022e-583a-b23e-ff62" name="Fleet (1)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fleet (1)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="3a89-99be-47c6-f8e1" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0f1f-7527-5a70-ab92"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b020-7d6c-5492-9b30"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="3650-6fdf-2d54-9719" name="Wyvern" hidden="false" collective="false" import="true" type="model" publicationId="5fa0-2616-c308-4727" page="212">
+      <profiles>
+        <profile id="0368-547b-6fb7-01e9" name="Wyvern" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="213">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Monstrous, Skirmish)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">9</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">6+</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="8ab9-a75f-993c-58ef" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="2970-1373-5000-7fba" name="Breaching (6+)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="ca4f-4548-3efb-715e" name="Shrouded (4+)" hidden="false" targetId="10c3-fdb0-089f-ca65" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Shrouded (4+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="70d0-d08a-66fb-8da4" name="Fleet (1)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fleet (1)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="35fc-91be-5edb-268b" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0d39-ba8f-c598-21ca"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3de4-ff4a-b90e-c295"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="f0c1-f671-5b8d-2ae4" name="Araneae Gigantis" hidden="false" collective="false" import="true" type="model" publicationId="5fa0-2616-c308-4727" page="212">
+      <profiles>
+        <profile id="05f4-bd90-6740-ea67" name="Araneae Gigantis" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="213">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Monstrous, Skirmish)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="0915-413a-32cd-30ab" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="7cc6-acf3-8a40-585f" name="Breaching (6+)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="3dc1-ac64-a843-2b09" name="Poisoned (3+)" hidden="false" targetId="e70e-23ea-3251-0edb" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Poisoned (3+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="591f-f350-f18b-c11a" name="Fleet (1)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fleet (1)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="1d2a-bb50-5879-c289" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1ca8-3b38-9fe7-164c"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b317-dd31-0199-8a78"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="28d4-8839-e63c-81e4" name="Macroacteniceride" hidden="false" collective="false" import="true" type="model" publicationId="5fa0-2616-c308-4727" page="212">
+      <profiles>
+        <profile id="2e34-57f6-2522-bea7" name="Macroacteniceride" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="213">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Monstrous, Skirmish)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">9</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="f793-1714-2803-9531" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="dd96-9991-be4a-61f6" name="Breaching (6+)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="45fa-3975-7d6b-1f13" name="Crusader" hidden="false" targetId="c705-0829-75f6-a785" type="rule"/>
+    
+        <infoLink id="be98-abdd-89aa-96ac" name="Fleet (1)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fleet (1)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="317d-747b-4be8-49e5" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ea9a-8831-0b56-1f98"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="84dd-47f0-1b45-50d6"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="18b9-31ed-faeb-8fcf" name="Greater Annelid" hidden="false" collective="false" import="true" type="model" publicationId="5fa0-2616-c308-4727" page="212">
+      <profiles>
+        <profile id="7345-71e1-fd83-4a01" name="Greater Annelid" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="213">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Monstrous, Skirmish)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="b535-84aa-0077-bf46" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="671e-98f9-399c-a667" name="Breaching (6+)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="1b03-f7af-e72c-18d4" name="Pathfinder" hidden="false" targetId="ec97-7aa8-49f5-b298" type="rule"/>
+    
+        <infoLink id="ca6c-70d1-cec8-c348" name="Sudden Strike (2)" hidden="false" targetId="58b3-7d84-b92d-1363" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Sudden Strike (2)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="8a4d-db27-19d6-9804" name="Fleet (1)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fleet (1)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="0d3b-857e-f8c0-80ba" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7692-6eb1-9d1c-3fa4"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ade9-2b00-4a58-1932"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="a310-9b63-1128-29ae" name="Rhinox" hidden="false" collective="false" import="true" type="model" publicationId="5fa0-2616-c308-4727" page="212">
+      <profiles>
+        <profile id="255a-9c4c-9bfb-8867" name="Rhinox" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="213">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Monstrous, Skirmish)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="d778-7757-29ce-5b11" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="f02f-85c5-af25-9b34" name="Breaching (6+)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="3257-dbaf-9ae2-175d" name="Furious Charge (1)" hidden="false" targetId="2821-9269-862f-0554" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Furious Charge (1)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="86d1-3076-12c8-ed36" name="Hammer of Wrath (3)" hidden="false" targetId="aec0-c3aa-1e4e-1779" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Hammer of Wrath (3)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="e692-2a6a-ab5e-14c1" name="Fleet (1)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Fleet (1)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="1a71-6150-9525-87dd" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="97ba-53dc-439e-2aa2"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="dbde-91d4-9597-f286"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="06ac-a6c5-b915-de68" name="Karkinos" hidden="false" collective="false" import="true" type="model" publicationId="5fa0-2616-c308-4727" page="212">
+      <profiles>
+        <profile id="2f4d-477f-da2a-b742" name="Karkinos" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="213">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Monstrous, Skirmish)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">3+</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="68fb-4dc4-1f77-7124" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="804a-a6ce-6125-cf37" name="Breaching (6+)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="94a9-dc9a-af0a-7d4e" name="Murderous Strike (6+)" hidden="false" targetId="93b9-1454-0e7c-42ae" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Murderous Strike (6+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="0861-5587-c46f-ec6a" name="Rending (5+)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Rending (5+)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="d441-dc30-b96d-dd38" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f880-b8e2-4e8b-5573"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e280-d5fc-005d-47cd"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="9803-65a9-b8e8-17e1" name="Crocodylliad" hidden="false" collective="false" import="true" type="model" publicationId="5fa0-2616-c308-4727" page="212">
+      <profiles>
+        <profile id="2323-dc9d-0256-d2b4" name="Crocodylliad" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="213">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Monstrous, Skirmish)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="2fbf-7ade-aca2-7a81" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="7850-7c95-5fe8-b3e3" name="Breaching (6+)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
+    
+        <infoLink id="e1e3-082c-f7f3-f28e" name="Feel No Pain (5+)" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Feel No Pain (5+)"/>
+          </modifiers>
+        </infoLink>
+    
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="2ec5-05f0-8649-43a5" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="731c-df1b-208c-e43c"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="facc-9fb2-a243-f35d"/>
+          </constraints>
+        </entryLink>
+    
+      </entryLinks>
+    </selectionEntry>
+
+    <selectionEntry id="a580-4a24-f2b2-7956" name="Militia Jet Pack" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="218">
+      <profiles>
+        <profile id="8700-34f2-1111-6dc7" name="Militia Jet Pack" publicationId="48c2-d023-0069-001a" page="10" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+                      <characteristics>
+                        <characteristic name="Description" typeId="347e-ee4a-764f-6be3">At the start of the controlling player’s Movement phase, a model with a Militia jet pack may set its Move Characteristic to a value of 12 for the duration of the controlling player’s turn (sometimes referred to as ‘activating’ the jet pack). This allows a model with a Militia jet pack to move up to 12&quot;, regardless of the Movement Characteristic shown on its profile and gain any other benefits of a Movement Characteristic of 12 (including the bonus to Charge distance). In addition, all models with a Militia jet pack that have been activated ignore terrain while Moving and Charging, but must take Dangerous Terrain tests as normal when beginning or ending their Movement in Dangerous Terrain. A model with an activated Militia jet pack treats all Difficult Terrain as Dangerous Terrain and may move over both friendly and enemy models or units without penalty – but must end its Movement at least 1&quot; away from any model from another unit.
+        
+        A model with a Militia jet pack may still Run, if it would normally be able to Run (this does not allow units that include any models with the Heavy Unit Sub-type to Run). When making a Run move for a model with an activated Militia jet pack, add the Initiative Characteristic of that model to 12 to determine how far it may move – the model ignores terrain and models from other units while making a Run move with a Militia jet pack as noted above, but may not make Shooting Attacks or Declare a Charge in the same turn in which it has Run as per the normal rules for Running. During a Reaction made in any Phase, a player may not choose to activate a model’s Militia jet pack to gain any bonus to their Movement Characteristic.</characteristic>
+                      </characteristics>
+                    </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="1a74-967b-328d-9c44" name="Militia Jet Pack (and the Light Sub-type)" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="218">
+      <profiles>
+        <profile id="23da-fbf0-b1e2-2dd5" name="Militia Jet Pack" publicationId="48c2-d023-0069-001a" page="10" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+                      <characteristics>
+                        <characteristic name="Description" typeId="347e-ee4a-764f-6be3">At the start of the controlling player’s Movement phase, a model with a Militia jet pack may set its Move Characteristic to a value of 12 for the duration of the controlling player’s turn (sometimes referred to as ‘activating’ the jet pack). This allows a model with a Militia jet pack to move up to 12&quot;, regardless of the Movement Characteristic shown on its profile and gain any other benefits of a Movement Characteristic of 12 (including the bonus to Charge distance). In addition, all models with a Militia jet pack that have been activated ignore terrain while Moving and Charging, but must take Dangerous Terrain tests as normal when beginning or ending their Movement in Dangerous Terrain. A model with an activated Militia jet pack treats all Difficult Terrain as Dangerous Terrain and may move over both friendly and enemy models or units without penalty – but must end its Movement at least 1&quot; away from any model from another unit.
+        
+        A model with a Militia jet pack may still Run, if it would normally be able to Run (this does not allow units that include any models with the Heavy Unit Sub-type to Run). When making a Run move for a model with an activated Militia jet pack, add the Initiative Characteristic of that model to 12 to determine how far it may move – the model ignores terrain and models from other units while making a Run move with a Militia jet pack as noted above, but may not make Shooting Attacks or Declare a Charge in the same turn in which it has Run as per the normal rules for Running. During a Reaction made in any Phase, a player may not choose to activate a model’s Militia jet pack to gain any bonus to their Movement Characteristic.</characteristic>
+                      </characteristics>
+                    </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="1e3d-5d7c-7b21-c2f7" name="Towing Cable" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="231">
       <profiles>
         <profile id="7c20-d0fc-9739-0eb2" name="Towing Cable" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -13296,7 +15047,13 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="3ca1-c0e5-39f1-da2b" name="Pathfinder" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="238"/>
+    <selectionEntry id="3ca1-c0e5-39f1-da2b" name="Pathfinder" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="238">
+      <infoLinks>
+        <infoLink id="d5ee-bebe-0d16-3582" name="Pathfinder" hidden="false" targetId="ec97-7aa8-49f5-b298" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="8b11-9129-438e-930b" name="Monstrous Appendage" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="244">
       <profiles>
         <profile id="e056-0610-4ac8-7691" name="Monstrous Appendage" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -13309,7 +15066,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="f39e-f6c0-db16-69b8" name="Heavy Flamer...................................................................... Free" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="248"/>
     <selectionEntry id="1566-9c75-c27a-13b6" name="Earthshaker Battery" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="249">
       <profiles>
         <profile id="148d-a857-4cb7-c00e" name="Earthshaker Battery" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -13643,7 +15399,23 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="5865-75ca-09d9-750d" name="Electrocoil Whip" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="15"/>
+    <selectionEntry id="5865-75ca-09d9-750d" name="Electrocoil Whip" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="15">
+      <profiles>
+        <profile id="ea6b-28ca-3993-92f5" name="Electroscourge Whip" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon"><characteristics><characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic><characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic><characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic><characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Disruption (6+), Reach (1), Reaping Blow (1)</characteristic></characteristics></profile>
+    
+        <profile id="f40a-ab0b-15de-aa44" name="Electrocoil Whip" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item"><characteristics><characteristic name="Description" typeId="347e-ee4a-764f-6be3">Listed as Electrocoil Whip in Koriel Zeth&apos;s Wargear; its profile is printed as the Electroscourge Whip. The Electroscourge Whip counts as a &apos;Power&apos; weapon for all rules which affect such weapons.</characteristic></characteristics></profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="2203-8d19-03a4-f720" name="Disruption (X)" hidden="false" targetId="4eb9-9e5e-bb27-3644" type="rule"><modifiers><modifier type="set" field="name" value="Disruption (6+)"/></modifiers></infoLink>
+    
+        <infoLink id="d380-d210-5f18-1892" name="Reach (X)" hidden="false" targetId="19bf-62a2-5737-890b" type="rule"><modifiers><modifier type="set" field="name" value="Reach (1)"/></modifiers></infoLink>
+    
+        <infoLink id="6cad-71a3-3a60-7c37" name="Reaping Blow (X)" hidden="false" targetId="bd8c-4f52-d682-1b40" type="rule"><modifiers><modifier type="set" field="name" value="Reaping Blow (1)"/></modifiers></infoLink>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="da24-a2e1-3a4b-44e2" name="Personal Void" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="15">
       <profiles>
         <profile id="9464-efd9-30bb-6985" name="Personal Void" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -13719,7 +15491,17 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="9502-cc3c-98f6-157f" name="Enhanced Data Tether" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="22"/>
+    <selectionEntry id="9502-cc3c-98f6-157f" name="Enhanced Data Tether" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="22">
+      <profiles>
+        <profile id="0182-b753-bc66-30a3" name="Enhanced Data-Tether" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item" publicationId="bec5-3f6f-4d35-e82f">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">All models in a unit equipped with an Enhanced Data-Tether may add 1 to their Leadership Characteristic, to a maximum of 10. This is not cumulative with the effects of any other Data-Tethers.</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="af76-6466-4ccf-4a8c" name="Stealth Suite Modules" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="23">
       <profiles>
         <profile id="4e67-eec4-15ee-b09c" name="Stealth Suite Modules" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -13729,7 +15511,17 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="443f-5546-f0c3-548a" name="Kataphron Breacherplate" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="24"/>
+    <selectionEntry id="443f-5546-f0c3-548a" name="Kataphron Breacherplate" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="24">
+      <profiles>
+        <profile id="5fcb-e94e-b5f6-03ea" name="Kataphron Breacherplate" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item" publicationId="bec5-3f6f-4d35-e82f">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Kataphron Breacherplate confers a 3+ Armour Save.</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="3f67-8c4e-ec52-2f7d" name="Arc Claw" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="24">
       <profiles>
         <profile id="6850-93ae-a703-9b27" name="Arc Claw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -13762,7 +15554,17 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="535b-236d-5e69-16db" name="Kataphron Demiplate" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="25"/>
+    <selectionEntry id="535b-236d-5e69-16db" name="Kataphron Demiplate" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="25">
+      <profiles>
+        <profile id="60ef-e7b5-0151-df17" name="Kataphron Demiplate" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item" publicationId="bec5-3f6f-4d35-e82f">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Kataphron Demiplate confers a 4+ Armour Save.</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="aec7-0421-8b0c-0d48" name="Phosphor Repeater" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="25">
       <profiles>
         <profile id="3aa4-ef2f-7228-6857" name="Phosphor Repeater" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -13934,7 +15736,29 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="a787-8886-12f2-c0a4" name="Eradication Beam Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="38"/>
+    <selectionEntry id="a787-8886-12f2-c0a4" name="Eradication Beam Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="38">
+      <profiles>
+        <profile id="030c-ca3e-6620-dc35" name="Eradication Beam Cannon (Up to 12&quot;)" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="bec5-3f6f-4d35-e82f" page="97">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">Up to 12&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">12</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Large Blast (5&quot;), Blind</characteristic>
+          </characteristics>
+        </profile>
+    
+        <profile id="8d4a-c606-5ace-9b5a" name="Eradication Beam Cannon (12-24&quot;)" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="bec5-3f6f-4d35-e82f" page="97">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">12-24&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Large Blast (5&quot;), Blind</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="5ec9-8b79-0367-496e" name="Servo-Rig" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="38">
       <profiles>
         <profile id="530e-4480-7b27-ac9b" name="Servo-Rig" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14034,9 +15858,52 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="1256-41fe-79df-747e" name="Sunfury Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="46"/>
-    <selectionEntry id="02a3-7c28-b173-2388" name="Kraken Penetrator Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="46"/>
-    <selectionEntry id="8442-ed52-7965-f60d" name="Twin-Linked Phosphor Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="49"/>
+    <selectionEntry id="1256-41fe-79df-747e" name="Sunfury Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="46">
+      <profiles>
+        <profile id="56b2-7908-97fc-3561" name="Sunfury Missile" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Blast (3&quot;), Breaching (4+), Gets Hot, One Use</characteristic>
+                          </characteristics>
+                        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="02a3-7c28-b173-2388" name="Kraken Penetrator Missile" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="46">
+      <profiles>
+        <profile id="8b7b-7cde-a970-d333" name="Kraken Penetrator Missile" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Armourbane (Ranged), One Use</characteristic>
+                          </characteristics>
+                        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="8442-ed52-7965-f60d" name="Twin-Linked Phosphor Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="49">
+      <profiles>
+        <profile id="f13c-1010-d848-ae2a" name="Twin-Linked Phosphor Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3, Ignores Cover, Twin-Linked</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="b30b-2f09-ec5e-c46e" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="0ab0-52b4-3708-a15a" name="Tectomagnic Bomb Rack" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="49">
       <profiles>
         <profile id="0a58-68a1-13a3-f3d5" name="Tectomagnic Bomb Rack" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14070,7 +15937,24 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="e36d-037e-455b-237a" name="Twin-Linked Plasma Culverin" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="55"/>
+    <selectionEntry id="e36d-037e-455b-237a" name="Twin-Linked Plasma Culverin" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="55">
+      <profiles>
+        <profile id="87b7-4a5e-3802-2c05" name="Twin-Linked Plasma Culverin" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">24"</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Blast (3"), Breaching (5+), Twin-Linked</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="ad0e-6c98-6bae-54ae" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="74a3-2fee-d8c5-3469" name="Darkfire Annihilator" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="55">
       <profiles>
         <profile id="669d-b23f-388e-2b00" name="Darkfire Annihilator" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14171,7 +16055,20 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="025e-d199-f15e-ae4e" name="Belleros Energy Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="59"/>
+    <selectionEntry id="025e-d199-f15e-ae4e" name="Belleros Energy Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="59">
+      <profiles>
+        <profile id="95c1-ae8b-671b-6ac9" name="Belleros Energy Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="bec5-3f6f-4d35-e82f" page="96">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3, Blast (3&quot;), Rending (4+), Shred, Exoshock (4+)</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="b9ab-58b7-d75e-6ad9" name="Module Slot" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60"/>
     <selectionEntry id="524b-08aa-6c1c-733a" name="Track Units" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
       <profiles>
@@ -14245,8 +16142,22 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="ed90-dbf1-8b56-78d9" name="Supercharged Reactor" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60"/>
-    <selectionEntry id="1781-a3de-64ce-1247" name="Reinforced Superstructure" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60"/>
+    <selectionEntry id="ed90-dbf1-8b56-78d9" name="Supercharged Reactor" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+      <profiles>
+        <profile id="3acd-de2e-53c9-e528" name="Supercharged Reactor" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item"><characteristics><characteristic name="Description" typeId="347e-ee4a-764f-6be3">Once per game, the model may choose to fire all of its weapons twice during the Controlling Player&apos;s Shooting Phase, selecting either the same target twice, or two separate ones. These shooting attacks must be resolved consecutively. Once these shooting attacks are complete, the model immediately suffers D3 Hull Points of Damage with no Saves or Damage Mitigation Rolls of any kind allowed, and may not fire any of its ranged weapons until the end of the Controlling Player&apos;s next Game Turn.</characteristic></characteristics></profile>
+    
+      </profiles>
+    </selectionEntry>
+
+    <selectionEntry id="1781-a3de-64ce-1247" name="Reinforced Superstructure" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+      <profiles>
+        <profile id="d8ec-e6fe-7ca0-88f7" name="Reinforced Superstructure" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item"><characteristics><characteristic name="Description" typeId="347e-ee4a-764f-6be3">The model gains the Ferromantic Invulnerability Special Rule (see page 24 of the Legacies of the Age of Darkness document). In addition, the model&apos;s Hull Points value and Armour Facing Values are increased by one.</characteristic></characteristics></profile>
+    
+        <profile id="d9a6-2a4b-234e-6a51" name="Ferromantic Invulnerability" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item"><characteristics><characteristic name="Description" typeId="347e-ee4a-764f-6be3">The effects of any variant of the Armourbane special rule or the Lance special rule are ignored when resolving attacks made against a model with this special rule.</characteristic></characteristics></profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="56c6-ac8d-19cb-895e" name="Cascade Shield Projector" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
       <profiles>
         <profile id="a7a8-45bf-bd48-451d" name="Cascade Shield Projector" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -14256,7 +16167,30 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="a144-7f52-9dd6-b019" name="Thermal Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="64"/>
+    <selectionEntry id="a144-7f52-9dd6-b019" name="Thermal Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="64">
+      <profiles>
+        <profile id="fe33-369f-3873-2ffb" name="Thermal Lance" publicationId="bde1-6db1-163b-3b76" page="117" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+                            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+                            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Armourbane (Melta), Twin-linked</characteristic>
+                          </characteristics>
+                        </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="2d38-3c17-eda9-c544" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule">
+                          <modifiers>
+                            <modifier type="set" field="name" value="Armourbane (Melta)"/>
+                          </modifiers>
+                        </infoLink>
+    
+        <infoLink id="7cd6-2373-1178-160e" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="6e27-d98a-fd27-417b" name="Atomantic Pulse Reactor" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="64">
       <profiles>
         <profile id="1f45-5e1f-0424-30e6" name="Atomantic Pulse Reactor" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -14266,11 +16200,26 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="cb38-6639-c965-3272" name="Twin-Linked Heavy Bolters" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="66"/>
-    <selectionEntry id="c3ab-d07e-901c-e834" name="Twin-Linked Heavy Flamers" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="66"/>
-    <selectionEntry id="a218-cfc1-557e-1a1f" name="Mauler Bolt Cannon Arrays" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="66"/>
-    <selectionEntry id="946d-08e0-02e9-6bfd" name="Void Shield (1)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="66"/>
-    <selectionEntry id="953f-8258-45c0-f1b9" name="Ordinatus Dispersion Shield" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="67"/>
+    <selectionEntry id="946d-08e0-02e9-6bfd" name="Void Shield (1)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="66">
+      <infoLinks>
+        <infoLink id="b4d2-5536-dfb3-1e47" name="Void Shields (1)" hidden="false" targetId="c503-f5b8-3da0-16e6" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Void Shields (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="953f-8258-45c0-f1b9" name="Ordinatus Dispersion Shield" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="67">
+      <profiles>
+        <profile id="bef3-0827-7828-3ef6" name="Ordinatus Dispersion Shield" publicationId="bde1-6db1-163b-3b76" page="126" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+                      <characteristics>
+                        <characteristic name="Description" typeId="347e-ee4a-764f-6be3">For the duration of the first Game Turn, all Shooting Attacks made against a model with an Ordinatus dispersion shield that target the model’s Front or Side Armour values, or any indirect Shooting Attacks (such as those with the Barrage special rule) are reduced by -2 Strength, and any Explodes results on the Vehicle Damage table are ignored.</characteristic>
+                      </characteristics>
+                    </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="2ff6-98e6-b751-99b3" name="Electroscourge Flail" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="72">
       <profiles>
         <profile id="0d29-4ca8-be90-e546" name="Electroscourge Flail" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14295,7 +16244,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="797b-4845-3f2d-7317" name="Legion Spatha Attack Bike Sergeant" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38"/>
     <selectionEntry id="b204-219e-2cb0-f076" name="Phosphex Cluster Bomb" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38">
       <profiles>
         <profile id="0bac-49bd-b4d7-f7ac" name="Phosphex Cluster Bombs" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14308,7 +16256,29 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="42fb-3a2e-e2e9-bd84" name="Quad Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38"/>
+    <selectionEntry id="42fb-3a2e-e2e9-bd84" name="Quad Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38">
+      <profiles>
+        <profile id="a57e-7d00-34ef-9974" name="Quad Launcher - Frag" publicationId="a716-c1c4-7b26-8424" page="129" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;-60&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Barrage, Large Blast (5&quot;), Shred</characteristic>
+                  </characteristics>
+                </profile>
+    
+        <profile id="48e1-fb3b-e360-a7f6" name="Quad Launcher - Shatter" publicationId="a716-c1c4-7b26-8424" page="129" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 4, Sunder</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="34ba-a7fc-827a-f0e2" name="Hyperios Command Platform" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38">
       <profiles>
         <profile id="42ca-eaa8-f025-4e4a" name="Hyperios Command Platform" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -14354,7 +16324,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="9180-4814-5d8c-4c16" name="Up to two additional Legion Whirlwinds" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="50"/>
     <selectionEntry id="0945-04e7-d3e4-75f7" name="Gravis Heavy Lascannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
       <profiles>
         <profile id="1f42-0420-fc4d-2bd4" name="Gravis Heavy Lascannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14379,7 +16348,20 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="f0b7-2dfa-2984-a9cc" name="Co-axial Autocannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184"/>
+    <selectionEntry id="f0b7-2dfa-2984-a9cc" name="Co-axial Autocannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
+      <profiles>
+        <profile id="94f1-c9fd-2763-0cc2" name="Co-axial Autocannon" publicationId="a716-c1c4-7b26-8424" page="128" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Rending (6+)</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="7cba-63b7-e2c6-8b7f" name="Conflagration Projector" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
       <profiles>
         <profile id="5037-3709-6628-910c" name="Conflagration Projector" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14401,7 +16383,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="03f2-e0e7-99d5-6dc8" name="Up to 1 additional Valdor Tank Destroyer" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184"/>
     <selectionEntry id="0958-88aa-96cb-36c1" name="Graviton Annihilator" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
       <profiles>
         <profile id="ebba-19b0-335d-ee35" name="Graviton Annihilator" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14426,7 +16407,29 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="ffff-ea30-5bde-570b" name="Conversion Destructor" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184"/>
+    <selectionEntry id="ffff-ea30-5bde-570b" name="Conversion Destructor" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="184">
+      <profiles>
+        <profile id="132e-c3e0-feac-335c" name="Conversion Destructor (0-18&quot;)" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="5fa0-2616-c308-4727" page="295">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">0&quot;-18&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5&quot;), Blind</characteristic>
+          </characteristics>
+        </profile>
+    
+        <profile id="1ed8-d336-78d0-65fe" name="Conversion Destructor (18-42&quot;)" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="5fa0-2616-c308-4727" page="295">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">18&quot;-42&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5&quot;), Blind, Sunder</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
     <selectionEntry id="7fd3-36d7-597b-09fb" name="Heavy Power Weapon" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="214">
       <profiles>
         <profile id="b8b8-abc7-4030-1c79" name="Heavy Power Weapon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14511,7 +16514,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="ef80-e92a-8286-95bf" name="Up to two additional Malcador Heavy Tanks" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="257"/>
     <selectionEntry id="f95a-e9af-c986-46c3" name="Mel-Cerebrae Striderframe" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="28">
       <profiles>
         <profile id="5317-b284-7048-9f31" name="Mel-Cerebrae Striderframe" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
@@ -14521,9 +16523,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="99dc-c959-665e-3389" name="Domitar Battle-Automata Maniple" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="28"/>
-    <selectionEntry id="abbc-6e7e-3a99-a33f" name="Sarumiat Battle-Automata Maniple" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="28"/>
-    <selectionEntry id="f8f3-2618-92a7-d6bc" name="Cyber-Carnivora Pack" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="28"/>
     <selectionEntry id="e469-da09-d395-287d" name="Armiger Breaker-Claw" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="74">
       <profiles>
         <profile id="3045-c8d8-104c-2937" name="Armiger Breaker-Claw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14579,7 +16578,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Shred,</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Shred, Sunder, Brutal (2)</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -14780,7 +16779,18 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="eeab-aea7-7405-d646" name="Twin-Linked Graviton Ruinator" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="78"/>
+    <selectionEntry id="eeab-aea7-7405-d646" name="Twin-Linked Graviton Ruinator" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="78">
+      <profiles>
+        <profile id="c7c9-4f90-1509-6b7b" name="Twin-Linked Graviton Ruinator" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">72&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">*</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Destroyer 1, Apocalyptic Blast (10&quot;), Gravitic Implosion*, Concussive (3), Twin-linked</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
     <selectionEntry id="6892-fa1f-b08e-f222" name="Sonic Pulsar" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="73">
       <profiles>
         <profile id="1943-95bf-72c7-5e01" name="Sonic Pulsar" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14805,7 +16815,24 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="1f79-96a4-035c-d936" name="Twin-Linked Xenobane Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="98"/>
+    <selectionEntry id="1f79-96a4-035c-d936" name="Twin-Linked Xenobane Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="98">
+      <profiles>
+        <profile id="1c34-4ff3-9a44-4214" name="Twin-Linked Xenobane Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">36"</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 4, Poisoned (3+), Twin-Linked</characteristic>
+                  </characteristics>
+                </profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="b75f-5606-aa88-2ca1" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="f340-dfd1-1a13-0ac3" name="Gravis Xenobane Cannon" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="98">
       <profiles>
         <profile id="1bc4-30ee-9973-eb40" name="Gravis Xenobane Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14822,7 +16849,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       <profiles>
         <profile id="1718-698d-edf0-e782" name="Gravis Xenobane Cannon Battery" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
           <characteristics>
-            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 8, Poisoned (3+), Twin-Linked</characteristic>
@@ -14842,7 +16869,6 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="66c4-196d-e361-9ecf" name="Power Tulwars (replaces Power Glaive" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="124"/>
     <selectionEntry id="113f-49c3-4ab5-da22" name="Helfrost Pistol" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="132">
       <profiles>
         <profile id="59ef-e0e8-11fc-b4a9" name="Helfrost Pistol" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -14861,7 +16887,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-Handed, Reach (1), Rending (6+), Murderous Strike (6+)</characteristic>
           </characteristics>
         </profile>
@@ -14873,7 +16899,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">24"</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 4, Armourbane (Melta)</characteristic>
           </characteristics>
         </profile>
@@ -20948,6 +22974,7 @@ This Provenance cannot be taken in conjunction with the Survivors of the Dark Ag
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="0" field="229a-8c1f-6d69-203b"><conditionGroups><conditionGroup type="or"><conditions><condition type="greaterThan" value="0" field="selections" scope="force" childId="2db3-c4fb-8cf2-2462" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier><modifier type="set" value="true" field="hidden"><conditions><condition type="equalTo" value="0" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
           </modifiers>
         </selectionEntry>
         <selectionEntry id="2a10-a33b-00bf-e22a" name="Knight World" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="196">
@@ -20968,6 +22995,7 @@ This Provenance cannot be taken in conjunction with the Survivors of the Dark Ag
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="0" field="b546-3eae-dd0d-3869"><conditionGroups><conditionGroup type="or"><conditions><condition type="greaterThan" value="0" field="selections" scope="force" childId="2bd7-54d3-b0a9-1e44" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="greaterThan" value="0" field="selections" scope="force" childId="d15d-c66d-d47f-8aee" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="greaterThan" value="0" field="selections" scope="force" childId="07d0-18a3-ce4d-c1b4" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="greaterThan" value="0" field="selections" scope="force" childId="9c37-9f42-34af-91d1" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
           </modifiers>
         </selectionEntry>
         <selectionEntry id="2db3-c4fb-8cf2-2462" name="Mark of the Aeldari" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="196">
@@ -20988,6 +23016,7 @@ This Provenance cannot be taken in conjunction with the Survivors of the Dark Ag
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="0" field="428a-7a21-5ae5-38f1"><conditionGroups><conditionGroup type="or"><conditions><condition type="greaterThan" value="0" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="greaterThan" value="0" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="greaterThan" value="0" field="selections" scope="force" childId="0a77-7a73-46ba-75ac" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
           </modifiers>
         </selectionEntry>
         <selectionEntry id="9c37-9f42-34af-91d1" name="Ratling Enclave" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="196">
@@ -21008,6 +23037,7 @@ This Provenance cannot be taken in conjunction with the Survivors of the Dark Ag
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="0" field="f5a8-29b0-ad8f-6c4c"><conditionGroups><conditionGroup type="or"><conditions><condition type="greaterThan" value="0" field="selections" scope="force" childId="2bd7-54d3-b0a9-1e44" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="greaterThan" value="0" field="selections" scope="force" childId="07d0-18a3-ce4d-c1b4" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="greaterThan" value="0" field="selections" scope="force" childId="2a10-a33b-00bf-e22a" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
           </modifiers>
         </selectionEntry>
         <selectionEntry id="9de1-540a-c79c-cd70" name="Trailblazers" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="196">
@@ -21028,6 +23058,7 @@ This Provenance cannot be taken in conjunction with the Survivors of the Dark Ag
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="0" field="a1fe-872f-32bf-77f7"><conditionGroups><conditionGroup type="or"><conditions><condition type="greaterThan" value="0" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="greaterThan" value="0" field="selections" scope="force" childId="2cc5-9eda-d4aa-4563" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
           </modifiers>
         </selectionEntry>
         <selectionEntry id="2cc5-9eda-d4aa-4563" name="Voidborne Raiders" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="196">
@@ -23890,9 +25921,6 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
     <rule id="83de-ef4a-b7a6-075b" name="Honour-Bound, Honour-Defined" hidden="false" publicationId="5fa0-2616-c308-4727" page="21">
       <description>If possible, a unit that includes a model with this Special Rule must issue a Challenge when Engaged in combat, and if an enemy player issues a Challenge to a unit including one or more models with this Special Rule then a model with this Special Rule must accept. In addition, during any Assault phase where this model begins the Fight sub-phase Engaged in a Challenge, or enters into a Challenge with an enemy model, this model and all friendly models in the same combat gain the Fearless Special Rule until the end of that Assault phase.</description>
     </rule>
-    <rule id="bac6-cb65-681e-da8d" name="Chosen Warrior" hidden="false" publicationId="5fa0-2616-c308-4727" page="21">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.21. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
     <rule id="00dc-ba34-3262-cfaa" name="Astra Telepathica" hidden="false" publicationId="5fa0-2616-c308-4727" page="22">
       <description>A model with this Special Rule and the Psyker Sub-type must select a single Psychic Discipline from the following list: Divination, Telepathy, Telekinesis (see the Horus Heresy: Age of Darkness Core Rulebook, page 322).</description>
     </rule>
@@ -23906,7 +25934,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>A model with this Special Rule may cast an amount of Psychic Powers per phase, up to the number indicated in brackets, in spite of the normal limitations on doing so. Note that a Psychic Power counted as a Shooting Attack counts as a single power for the purposes of this Special Rule.</description>
     </rule>
     <rule id="2c32-5035-62c2-470b" name="Legiones Astartes (X)" hidden="false" publicationId="5fa0-2616-c308-4727" page="25">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.25. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>Any unit with this special rule will have a number of additional special rules and abilities specific to their ‘named’ Legion, all of which will be defined in other Horus Heresy – Age of Darkness publications. A Space Marine unit may only have one such ‘named’ rule, e.g., Legiones Astartes (Sons of Horus). Space Marine units from a different Legion may only be included in an army using an Allied Detachment (see page 281) and in conjunction with the Allies in the Age of Darkness chart found on page 282.</description>
     </rule>
     <rule id="1b86-5303-9e4d-3add" name="Representative of the Legion" hidden="false" publicationId="5fa0-2616-c308-4727" page="25">
       <description>A model with this Special Rule must have the same variant of the Legiones Astartes (X) Special Rule as the Detachment which allowed you to select it. In addition, a Legion Presage may select any Legion-Specific options permitted by their variant of the Legiones Astartes (X) Special Rule, counting as having the Character Sub-type for the purposes of selecting them, and is affected by any effects of such rules, despite not being in a unit entirely composed of models with that Special Rule.</description>
@@ -23917,11 +25945,8 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
     <rule id="427e-aa90-e9fd-1b73" name="Faceless Mask" hidden="false" publicationId="5fa0-2616-c308-4727" page="31">
       <description>A model with this Special Rule may be included in a Detachment which is not a Saedathii Detachment, in exception to the normal restriction imposed by the Rillietann Sub-type.</description>
     </rule>
-    <rule id="e20f-3dc6-2ef1-8c9f" name="Independent Character" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="6">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.6. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
     <rule id="19b5-d362-eb85-27b4" name="Pater Consularis" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="10">
-      <description>A Legion Contemptor Centurion must select a single Pater Consularis upgrade; no model may take more than one such upgrade. The various Pater Consularis types are listed here, but full rules for them can be found in the Pater Consularis section later in this document: ● Pater Consularis Librarian .................................. +50 points Pater Consularis Master of Signals .................... +40 points ● ● Pater Consularis Forge Lord ............................... +50 points Pater Consularis Siege Breaker........................... +55 points ● ● Pater Consularis Chaplain................................... +50 points ● Pater Consularis Armistos................................... +30 points Pater Consularis Herald....................................... +40 points ● P 225 OINTS M WS BS S T W I A Ld Sv 8 5 5 7 7 7 5 3 9 2+ Unit Type ● Dreadnought (Character) Special Rules Legiones Astartes (X) ● Pater Consularis ● L C F EGION ASTRA ERRUM C 175 ENTURION ................................................... M WS BS S T W I Legion Castra Ferrum Centurion 6 5 5 6 6 6 Unit Composition Unit Type ● 1 Legion Castra Ferrum ● Dreadnought (Character, Heavy) Centurion Wargear Special Rules Gravis Bolt Cannon Legiones Astartes (X) ● ● Gravis Power Fist with Pater Consularis ● ● in-built Combi-Bolter ● Ferromantic Deflector Options: ● The Legion Castra Ferrum Centurion may replace a Gravis Bolt Cannon and/or Gravis Power Fist and in-built Combi-Bolter with one of the following: - Gravis Power Fist (with in-built Combi-Bolter) ................................................................... Free - Gravis Chainfist (with in-built Combi-Bolter)............................................................+10 points - Gravis Siege Drill (with in-built Combi-Bolter)..........................................................+10 points - Seismic Hammer (with in-built Combi-Bolter)..........................................................+10 points - Gravis Bolt Cannon................................................................................................................... Free - Volkite Culverin...............................................................................................................+10 points - Gravis Missile Launcher.................................................................................................+10 points - Gravis Autocannon ......................................................................................................... +15 points - Flamestorm Cannon....................................................................................................... +15 points - Kheres Assault Cannon .................................................................................................. +15 points - Gravis Lascannon ........................................................................................................... +20 points - Gravis Plasma Cannon................................................................................................... +20 points - Multi-Melta ..................................................................................................................... +20 points The Legion Castra Ferrum Centurion may replace an in-built Combi-Bolter with one of ● the following: - In-built Heavy Flamer.......................................................................................................+5 points - In-built Plasma Blaster ...................................................................................................+10 points - In-built Graviton Gun..................................................................................................... +15 points - In-built Meltagun............................................................................................................ +15 points ● The Legion Castra Ferrum Centurion may take any of the following: - Searchlights........................................................................................................................+5 points - Havoc Launcher ..............................................................................................................+10 points - Grenade Harness.............................................................................................................+10 points - Frag Launchers................................................................................................................. +15 points</description>
+      <description>A Legion Contemptor Centurion must select a single Pater Consularis upgrade; no model may take more than one such upgrade. The various Pater Consularis types are listed here, but full rules for them can be found in the Pater Consularis section later in this document: Pater Consularis Librarian (+50 points); Pater Consularis Master of Signals (+40 points); Pater Consularis Forge Lord (+50 points); Pater Consularis Siege Breaker (+55 points); Pater Consularis Chaplain (+50 points); Pater Consularis Armistos (+30 points); Pater Consularis Herald (+40 points).</description>
     </rule>
     <rule id="07ba-add6-b72b-d4dc" name="Vox Override" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="13">
       <description>As long as a model with this Special Rule is deployed on the battlefield, you may re-roll any failed dice roll for determining if a Reserve is Disordered.</description>
@@ -23945,7 +25970,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>A model with the Transport Skiff Special Rule gains the Infantry Transport and Assault Vehicle Special Rules. For the purposes of these Special Rules, as well as the Transport Sub-type, a Legion Whispercutter is counted as a Vehicle. In addition, when a model with this Special Rule loses its last wound, all models embarked upon it immediately suffer a S6 AP- hit. These are allocated by the Controlling Player. Surviving passengers are placed where the model used to be (or as close as possible) in unit coherency, at least 1” away from any enemy models. Any models which cannot be placed are removed as casualties. The unit must then take a Pinning Test.</description>
     </rule>
     <rule id="da16-77f9-d23b-e6cf" name="Whispercutter" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="31">
-      <description>A model with this Special Rule that moves at least half of its Movement Characteristic gains the Shrouded (6+) Special Rule until the start of its Controlling Player’s next Movement Phase. The units made available to all Legiones by this document have access to a number of new Weapons - these can be found below. These function in Liber Astartes and Liber Hereticus Rulebooks, and operate under the broader Rules and Conventions addition to the Weapons found in the laid out in the Horus Heresy: Age of Darkness Core Rulebook. RANGED WEAPONS</description>
+      <description>A model with this Special Rule that moves at least half of its Movement Characteristic gains the Shrouded (6+) Special Rule until the start of its Controlling Player’s next Movement Phase.</description>
     </rule>
     <rule id="c3df-1201-6aca-f2a0" name="Neverborn" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="36">
       <description>A unit with this Special Rule may be taken in a Legiones Astartes (X) detachment with the Traitor Allegiance, despite not having the Legiones Astartes (X) Special Rule itself.</description>
@@ -23978,7 +26003,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>Any Psychic Power, whether friendly or enemy, that targets Astelan or a unit he has joined suffer a -2 penalty to the Psychic Check.</description>
     </rule>
     <rule id="ec40-9c9e-008e-7edd" name="Order Exemplars" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="101">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.101. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>When a unit that includes any models with this Special Rule is selected as part of a Detachment, a single Order of the Hekatonystika must be selected for all models in that unit (see the unit&apos;s options; Orders as per the Inner Circle Knights Cenobium, Liber Astartes).</description>
     </rule>
     <rule id="2f1f-7532-1b1b-23c8" name="Lord of Abominations" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="105">
       <description>A Detachement containing Fabius Bile may ignore the 0-1 restriction on Terata Enhanced Warriors.</description>
@@ -23996,7 +26021,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>A unit with this special rule automatically passes the first failed Morale or Pinning test they are called upon to make each turn.</description>
     </rule>
     <rule id="1820-fa2b-561f-0c27" name="Genetic Enhancement" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="108">
-      <description>During Army Selection, each unit with this rule must choose one of the following enhancements. A unit may only select one enhancement: Quicksilver Speed: The unit adds +1 to its Movement and Initiative Characteristics. Hardened Carapace: The unit adds +1 to its Toughness Characteristic, and gains a 3+ Armour Save. Stimulant Overdrive: The unit adds +1 to its Strength Characteristic, and gains the Feel No Pain (4+) Special Rule. W P ARRIORS............................ 130 OINTS M WS BS S T W I A Ld Sv 3 3 4 4 2 4 3 8 4+ 8 Unit Type ● Infantry Special Rules Stubborn ● Relentless ● Feel No Pain (5+) ● Traitor ● The Mongrel Legion ● Unstable Disposition ● Genetic Enhancement ●</description>
+      <description>During Army Selection, each unit with this rule must choose one of the following enhancements. A unit may only select one enhancement: Quicksilver Speed: The unit adds +1 to its Movement and Initiative Characteristics. Hardened Carapace: The unit adds +1 to its Toughness Characteristic, and gains a 3+ Armour Save. Stimulant Overdrive: The unit adds +1 to its Strength Characteristic, and gains the Feel No Pain (4+) Special Rule.</description>
     </rule>
     <rule id="a73d-5c7c-7418-7948" name="Lord of the Schadenhold" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="113">
       <description>Before the game begins, nominate up to two Fortifications or Terrain features in your deployment zone. The cover saves offered by these are increased by 1.</description>
@@ -24005,13 +26030,10 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>Barabas Dantioch may be included in an Iron Warriors detachment, or a detachment that has either the Legiones Astartes (Ultramarines) or (Imperial Fists) Special Rules. Barabas Dantioch retains his Legiones Astartes (Iron Warriors) rule, but may not be your Warlord in such a detachment. All units in such a detachment treat Barabas Dantioch as Sworn Brothers - however Barabas Dantioch may embark in Transports from the detachment.</description>
     </rule>
     <rule id="b219-b7b7-4cfd-ef7f" name="Ferromantic Deflector" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="117">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.117. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
-    <rule id="9eaa-1d99-8473-51aa" name="Those Once Honoured" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="119">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.119. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>A model with an ferromantic deflector gains a 5+ Invulnerable Save and any model with a ferromantic deflector and a Wounds Characteristic that suffers an unsaved Wound with the Instant Death special rule is not immediately removed as a casualty, but instead loses three Wounds instead of one for each unsaved Wound with the Instant Death special rule inflicted on it. In addition, when a model with a ferromantic deflector loses its last Wound or Hull Point, but before it is removed as a casualty or replaced with a Wreck, all models both friendly and enemy within D6&quot; suffer an automatic Hit at Str 6, AP -.</description>
     </rule>
     <rule id="59f6-50e0-91d3-6c92" name="Armour Interlock" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="120">
-      <description>If a model with this Special Rule is in base contact with another model with this Special Rule, then any friendly models within 3" that claim an Intervening Model Cover Save from this model increase that save by one (i.e., from 6+ to 5+). This does not affect any Cover Save granted from any other source. This rule cannot increase a Cover Save to better than a 2+. P OINTS Armour Transport M BS Front Side Rear HP Capacity 4 3 12 14 12 12 10 Unit Type ● Vehicle (Transport*) Special Rules Legiones Astartes (Iron Warriors) ● Repair ● Infantry Transport ● Armour Interlock ●</description>
+      <description>If a model with this Special Rule is in base contact with another model with this Special Rule, then any friendly models within 3" that claim an Intervening Model Cover Save from this model increase that save by one (i.e., from 6+ to 5+). This does not affect any Cover Save granted from any other source. This rule cannot increase a Cover Save to better than a 2+.</description>
     </rule>
     <rule id="1461-35b5-b8b3-8d69" name="Master of the Zadyin Arga" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="125">
       <description>Targutai Yesugei always knows the Telepathy and The Storm’s Fury Psychic Disciplines, and may not select any others. In addition, Targutai Yesugei may take a Dark Sons of Death unit as a Retinue as if he were a Legion Consul with the Stormseer upgrade.</description>
@@ -24025,20 +26047,8 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
     <rule id="77f8-f226-8490-3c78" name="Winds of the Storm" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="128">
       <description>A unit that includes any models with this Special Rule may only be joined by a Legion Centurion with the Legiones Consularis: Stormseer upgrade, or by Targutai Yesugei. Legion Techmarines and Legion Apothecaries may not be assigned to a unit with this Special Rule unless they also have this Special Rule.</description>
     </rule>
-    <rule id="c97b-214b-0250-d2a8" name="Lordsbane" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="133">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.133. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
-    <rule id="a71c-518f-5ba3-bd14" name="Iron Bulwark" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="136">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.136. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
     <rule id="b5c7-ac87-a3d7-b3be" name="Huscarl Retinue" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="136">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.136. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
-    <rule id="cd59-f22f-d566-56ae" name="Dirty Fighter" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="140">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.140. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
-    <rule id="7318-779f-eed1-345f" name="Lords of the Night" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="141">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.141. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>A Huscarl Indomitus Terminator Squad may be selected as a Retinue Squad in a Detachment that includes at least one model with both the Master of the Legion and Legiones Astartes (Imperial Fists) special rules, instead of as an Elites choice. A unit selected as a &apos;Retinue Squad&apos; must have one model with both the Master of the Legion and Legiones Astartes (Imperial Fists) special rules from the same Detachment selected by the controlling player as the Huscarl Indomitus Terminator Squad&apos;s Leader for the purposes of this special rule. A Huscarl Indomitus Terminator Squad selected as a Retinue Squad does not use up a Force Organisation slot and is considered part of the same unit as the model selected as its Leader. A Huscarl Indomitus Terminator Squad selected as a Retinue Squad must be deployed with the model selected as its Leader deployed as part of the unit and the Leader may not voluntarily leave the Retinue Squad during play. (As per Huscarl Retinue, Exemplary Battles Big Update 1.1, page 2.)</description>
     </rule>
     <rule id="9c31-3eda-b2c2-016d" name="Captain of the Bloody 5th" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="145">
       <description>Any units with the Infantry Unit Type and the Legiones Astartes (Blood Angels) Special Rule in a Detachment that also includes Nassir Amit, and which are not equipped with any pattern of Terminator Armour may be equipped with Flaying Knives at no additional points cost. Dawnbreaker Cohorts, Angel’s Tears, and Sanguinary Guard units, or any model with the Unique Sub-type, may not be equipped with Flaying Knives in this manner.</description>
@@ -24059,7 +26069,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>A model with this Special Rule may never make a Sweeping Advance.</description>
     </rule>
     <rule id="ced6-a58d-7d56-f148" name="Helfather Retinue" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="156">
-      <description>A Helfather Covenant may only be included in a Detachment if they are selected as a Retinue Squad. They may only be selected as a Retinue Squad in a Detachment that includes at least one model with the Master of the Legion, Legiones Astartes (Iron Hands), and the Keys of Hel Special Rules. The model which allowed the Helfather Covenant to be selected must be the squad’s leader. A Helfather Covenant unit selected as a Retinue Squad must be deployed with the model selected as its Leader, and the Leader may not voluntarily leave the Retinue Squad during play. A Helfather Covenant unit selected as a Retinue in this way does not use up a Force Organisation slot and is considered part of the same unit as the model selected as the leader. C P OVENANT ................270 OINTS M WS BS S T W I A Ld Sv 4 4 4 5* 5 3 2* 2 9 2+ Unit Type ● Infantry (Ghola) Special Rules Legiones Astartes (Iron Hands) ● Relentless ● It Will Not Die (5+) ● Firing Protocols (2) ● Hammer of Wrath (1) ● Bulky (3) ● Chosen Warriors ● Agesine Protocols ● ● Helfather Retinue I R RON EVENANTS........................................ 130 M WS BS S T W I Iron Revenant 6* 4 4 4 4 2 3* 2 Iron Spectre 6* 4 4 4 4 2 3* 3 Unit Composition Unit Type ● 4 Iron Revenant ● Iron Revenant: Infantry (Ghola) ● 1 Iron Spectre ● Iron Spectre: Infantry (Character, Ghola) Wargear Special Rules Bolter Legiones Astartes (Iron Hands) ● ● Bolt Pistol Relentless ● ● Power Armour ● Frag Grenades ● Krak Grenades ● Dedicated Transport: ● An Iron Revenant Squad of any size may take a Legion Rhino Transport as a Dedicated Transport. As a Dedicated Transport this does not use up an additional Force Organisation slot, but its points cost must still be paid for as part of the army. Options: The Iron Revenants may include: ● - Up to 5 additional Iron Revenants.............................................................+18 points per model ● Any model may take a: - Chainsword ........................................................................................................................+2 points Any model may replace their Bolter with a: ● - Rotor Cannon ....................................................................................................................+2 points - Volkite Charger..................................................................................................................+2 points - Flamer .................................................................................................................................+5 points - Combi-Bolter......................................................................................................................+5 points - Minor Combi-Weapon .....................................................................................................+5 points - Magna Combi-Weapon ..................................................................................................+10 points - Volkite Caliver..................................................................................................................+10 points ● For every five models in the unit, one Iron Revenant may exchange their Bolter with one of the following options: - Graviton Gun ...................................................................................................................+10 points - Plasma Gun.......................................................................................................................+10 points - Volkite Culverin............................................................................................................... +15 points - Meltagun........................................................................................................................... +15 points ● The Iron Spectre may take one of the following: - Power Weapon.................................................................................................................+10 points - Power Fist ......................................................................................................................... +15 points - Thunder Hammer.......................................................................................................... +20 points P OINTS A Ld Sv 8 3+ 8 3+ ELITES A Legion Centurion with the Legiones Astartes (World Eaters) Special Rule may be upgraded to a Lanistus Consul instead of selecting any of the standard Consul upgrades, gaining the benefits listed below: Special Rules The Lanistus gains the Familia Gladiatorium Special Rule. Wargear The Lanistus replaces his Chainsword with a Cadere Weapon (or a pair of Falax Blades) at no additional points cost. The Lanistus may not select a Legion Spatha Combat Bike, Legion Scimitar Jetbike, Legion Warhawk Jump Pack, Bolter, or a Minor or Magna Combi-Weapon.</description>
+      <description>A Helfather Covenant may only be included in a Detachment if they are selected as a Retinue Squad. They may only be selected as a Retinue Squad in a Detachment that includes at least one model with the Master of the Legion, Legiones Astartes (Iron Hands), and the Keys of Hel Special Rules. The model which allowed the Helfather Covenant to be selected must be the squad’s leader. A Helfather Covenant unit selected as a Retinue Squad must be deployed with the model selected as its Leader, and the Leader may not voluntarily leave the Retinue Squad during play. A Helfather Covenant unit selected as a Retinue in this way does not use up a Force Organisation slot and is considered part of the same unit as the model selected as the leader.</description>
     </rule>
     <rule id="32de-28e4-16e5-8f4e" name="Devourer Retinue" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="163">
       <description>A Devourer Terminator Squad may be included in a Detachment as a Retinue Squad instead of an Elites Choice. They may only be selected as a Retinue Squad in a Detachment that includes at least one model with the Master of the Legion and Legiones Astartes (World Eaters) Special Rules. The model which allowed the Devourer Terminator Squad to be selected as a Retinue must be the squad’s leader. A Devourer Terminator Squad unit selected as a Retinue Squad must be deployed with the model selected as its Leader, and the Leader may not voluntarily leave the Retinue Squad during play. A Devourer Terminator Squad selected as a Retinue in this way does not use up a Force Organisation slot and is considered part of the same unit as the model selected as the leader. If a Devourer Terminator Squad is selected in this way, they lose the Bitter Duty Special Rule.</description>
@@ -24077,10 +26087,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>A unit that includes any models with this Special Rule may only be joined or be joined by models which also have this Special Rule, and may not be joined by, or join, units which do not. If joined by Aeonid Thiel, the unit gains the Preferred Enemy (Legiones Astartes) Special Rule.</description>
     </rule>
     <rule id="f3e3-49ca-0cfd-de8d" name="Deathshroud Retinue" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="173">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.173. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
-    <rule id="77d0-5daa-013c-86f8" name="Warriors of the Khenetai" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="180">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.180. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>A Deathshroud Cataphractii Terminator Squad may be selected as a Retinue Squad in a Detachment that includes at least one model with both the Master of the Legion and Legiones Astartes (Death Guard) special rules, instead of as an Elites choice. A unit selected as a &apos;Retinue Squad&apos; must have one model with both the Master of the Legion and Legiones Astartes (Death Guard) special rules from the same Detachment selected by the controlling player as the Deathshroud Cataphractii Terminator Squad&apos;s Leader for the purposes of this special rule. A Deathshroud Cataphractii Terminator Squad selected as a Retinue Squad does not use up a Force Organisation slot and is considered part of the same unit as the model selected as its Leader. A Deathshroud Cataphractii Terminator Squad selected as a Retinue Squad must be deployed with the model selected as its Leader deployed as part of the unit and the Leader may not voluntarily leave the Retinue Squad during play. (In the same fashion as Huscarl Retinue, Exemplary Battles Big Update 1.1, page 2.)</description>
     </rule>
     <rule id="9290-4300-9c03-b5f1" name="Freakish Agility" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="186">
       <description>This unit may move through other units, both friendly and enemy, as if they were not present - however the unit must end its movement with all models at least 1” away from an enemy model, and no model within the unit may overlap their base with the base or hull of any other model.</description>
@@ -24095,16 +26102,13 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>Sor Talgron gains the Anathemata and Diabolism disciplines (see pages 106 and 309 of Liber Hereticus, respectively). In addition, Sor Talgron counts as an Esotericist and therefore allows any army with the Traitor allegiance that he is part of to select Ruinstorm Daemon units as described by the Esotericist entry on page 106 of Liber Hereticus.</description>
     </rule>
     <rule id="59d8-372b-7189-aff9" name="Line Breakers" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="193">
-      <description>Once per game, when determining combat resolution scores for a combat that includes a unit with this Special Rule, you may add the total of all remaining Wounds the unit has to its score for determining how many Wounds were inflicted. P OINTS A Ld Sv 4 2 9 2+ 4 3 9 2+ ELITES A Legion Centurion, Legion Cataphractii Centurion, Legion Indomitus Centurion, or Legion Tartaros Centurion with the Legiones Astartes (Salamanders) Special Rule may be upgraded to Pyre Guard Consul instead of selecting any of the standard Consul upgrades, gaining the benefits listed below: Special Rules The Pyre Guard gains +1 to their Weapon Skill Characteristic, as well as the Never Back Down Special Rule (See Liber Astartes page 108). The Pyre Guard may apply the Master-Crafted Special Rule to a single Melee Weapon they are armed with at no additional points cost. For the purposes of Rites of War, the Pyre Guard is counted as a Legion Champion. Wargear The Pyre Guard replaces their Refractor Field for an Iron Halo, and their Bolter for a Minor or Magna Combi-Weapon, at no additional points cost. The Pyre Guard may purchase a Dragonscale Storm Shield for +10 points.</description>
+      <description>Once per game, when determining combat resolution scores for a combat that includes a unit with this Special Rule, you may add the total of all remaining Wounds the unit has to its score for determining how many Wounds were inflicted.</description>
     </rule>
     <rule id="bf21-314d-4114-5e15" name="Graviton Backlash" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="199">
-      <description>If a model with this Special Rule was not locked in combat on the previous turn, any model making a melee attack against the model suffers -1 to any to Hit rolls they make against it. P OINTS A Ld Sv 4 2 8 2+ FAST ATTACK F IRESTORM S QUADRON .....................................................230 Firestorm Bombard Unit Composition ● 1 Firestorm Bombard HEAVY SUPPORT Wargear Centerline Mounted ● Firestorm Canister Launcher Two Sponson Mounted Heavy Bolters ● ● Smoke Launchers ● Magma Plating Options: ● A Firestorm Bombard Squadron may take: - Up to one additional Firestorm Bombard.................................................................+210 points Any Firestorm Bombard may exchange both of their Sponson Mounted Heavy Bolters for ● one of the following options: - Two Sponson Mounted Dragon’s Breath Heavy Flamers................................................... Free - Two Sponson Mounted Autocannons.........................................................................+10 points - Two Sponson Mounted Volkite Culverins ..................................................................+10 points - Two Sponson Mounted Lascannons............................................................................ +15 points Any Firestorm Bombard may take one of the following: ● - Pintle Mounted Twin-Linked Bolter..............................................................................+5 points - Pintle Mounted Dragon’s Breath Heavy Flamer...........................................................+5 points - Pintle Mounted Combi-Weapon (Any Type) ..............................................................+10 points - Pintle Mounted Heavy Bolter........................................................................................+10 points - Pintle Mounted Havoc Launcher ................................................................................. +15 points - Pintle Mounted Conflagration Multi-Melta .............................................................. +20 points Any Firestorm Bombard may take any of the following: ● - One Hull (Front) Mounted Hunter-Killer Missile .......................................................+5 points - Searchlights........................................................................................................................+5 points</description>
+      <description>If a model with this Special Rule was not locked in combat on the previous turn, any model making a melee attack against the model suffers -1 to any to Hit rolls they make against it.</description>
     </rule>
     <rule id="386c-8325-a134-2305" name="Raptor Lieutenant" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="205">
       <description>Navar Hef may only join units of Raptors, Proto-Astartes or Raptors, Mutated.</description>
-    </rule>
-    <rule id="0cb9-716f-2a51-8735" name="Corax's Shame" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="208">
-      <description>Special rule referenced by Liber Centura v1.6 (Liber Panoptica) p.208. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
     </rule>
     <rule id="f7de-6687-cae4-95c1" name="Kiavahran Repulsor Field" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="209">
       <description>All Shrouded Damage Mitigation rolls made by a unit with this Special Rule have their result improved by 1, granting the unit the Shrouded (6+) Special Rule if it does not already have it. Additionally, when targeted by an enemy unit during the Interceptor Reaction, the enemy unit must pass an Initiative test. If this succeeds, proceed as normal. If it fails, the enemy unit’s Ballistic Skill is reduced by 1 for the duration of the Interceptor attacks.</description>
@@ -24116,7 +26120,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>As long as a model with this Special Rule has not been removed as a casualty and is your army’s Warlord, all models in an army that contains them count their Level of Alliance as Fellow Warriors, unless they are already Sworn Brothers.</description>
     </rule>
     <rule id="54ce-3cac-b3dc-99f2" name="Warrants of Trade" hidden="false" publicationId="5fa0-2616-c308-4727" page="14">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.14. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>During Army Selection, a model with the Warrants of Trade Special Rule must select one of the following Warrants; these may grant certain additional effects to the Detachment containing the model with this Special Rule, as well as affecting which Factions and Sub-factions may be included in the same army. A model may never select more than one Warrant of Trade, and if a model with the Warrants of Trade Special Rule is selected as part of an Allied Detachment then no Warrant may be selected.</description>
     </rule>
     <rule id="9fda-a0cf-f357-23ca" name="Heralds of the Advance" hidden="false" publicationId="5fa0-2616-c308-4727" page="46">
       <description>A unit that includes any models with this Special Rule may not join or be joined by any model that does not also have this Special Rule. In addition, a unit that includes any models with this Special Rule never counts as a Scoring unit or a Denial unit regardless of any other Special Rules or Mission rules in use – however, a model with this Special Rule may re-roll all failed Shrouded Damage Mitigation rolls.</description>
@@ -24128,7 +26132,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>Before deploying a unit with this Special Rule (either at the start of the battle or when arriving from Reserves), the unit must be split into two separate units, with models split as evenly as possible. These units are then deployed separately, with the two separate units being allowed to be placed anywhere permitted, but having to follow all normal restrictions for models within each unit for being placed within unit coherency and so on. Once a unit with this Special Rule has separated, each unit counts separately for the purposes of Victory Points, Units Destroyed, and similar rules.</description>
     </rule>
     <rule id="0d67-7f69-f1ab-78ef" name="Master of the Shield Hosts" hidden="false" publicationId="5fa0-2616-c308-4727" page="60">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.60. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>A model with the Master of the Shield Hosts Special Rule is required to select a single Shield-Host upgrade. However, no model may take more than one such upgrade, and no model in your army may select the same Shield-Host upgrade option as another. Each Shield-Host upgrade must be paid for at a cost in points, indicated as part of the army list entry for the unit. Shield-Host upgrades may provide Special Rules, Wargear, Unit Sub-types, or other effects; these are noted in their description, along with any other benefits or restrictions. In all cases, the Shield-Host’s description will indicate all changes, benefits and restrictions.</description>
     </rule>
     <rule id="18a0-0803-2b89-c8aa" name="Slayer of Kings" hidden="false" publicationId="5fa0-2616-c308-4727" page="63">
       <description>A model with this Special Rule gains the Preferred Enemy (Independent Characters) Special Rule, but this Special Rule is not conferred to any model that does not have the Slayer of Kings Special Rule.</description>
@@ -24145,9 +26149,6 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
     <rule id="2522-4381-b0b1-9f39" name="Abominant Aura" hidden="false" publicationId="5fa0-2616-c308-4727" page="100">
       <description>Models with the Traitor Allegiance suffer a penalty of -1 to their Initiative and Leadership Characteristics whilst within 6” of a unit containing a model with this Special Rule. This penalty is cumulative with other effects, and units with the Stubborn Special Rule do suffer penalties to their Leadership from the effects of this Special Rule (note that this only applies to the Stubborn Special Rule, and other Special Rules that ignore penalties to Leadership ignore the effects of the Abominant Aura Special Rule).</description>
     </rule>
-    <rule id="3ded-b9a7-a7aa-9f5b" name="Silent Sisterhood (Chamber Militant is the same as that of" hidden="false" publicationId="5fa0-2616-c308-4727" page="104">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.104. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
     <rule id="8c81-8e8e-8d0b-ef81" name="Armoured Doors" hidden="false" publicationId="5fa0-2616-c308-4727" page="110">
       <description>At the beginning of the Controlling Player’s Movement phase, the Controlling Player must decide if the Otos Transport’s Armoured Doors will be opened. If the doors are declared to be open, then the Otos Transport gains the Open-Topped (4) and Assault Vehicle Special Rules until the beginning of the Controlling Player’s next Movement phase, where they are assumed to automatically close.</description>
     </rule>
@@ -24158,13 +26159,13 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>A unit that includes any models with this Special Rule may not join or be joined by any model that does not also have this Special Rule. In addition, a unit that includes any models with this Special Rule never counts as a Scoring or Denial unit regardless of any other Special Rule or Mission rules in use - however, a model with this Special Rule may re-roll all failed Shrouded Damage Mitigation rolls.</description>
     </rule>
     <rule id="f0d0-436b-c6d9-331b" name="Cohort Doctrines" hidden="false" publicationId="5fa0-2616-c308-4727" page="130">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.130. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>A Detachment that includes at least one model with this Special Rule may select one Cohort Doctrine (Liber Auxilia; additional Cohort Doctrines in Liber Imperatus, page 122).</description>
     </rule>
     <rule id="7bbb-7849-242a-5c44" name="Field Officer" hidden="false" publicationId="5fa0-2616-c308-4727" page="130">
       <description>When this model with this Special Rule joins a unit with the Close- Order Unit Sub-Type, it automatically gains the Close-Order Unit Sub-Type for as long as it remains part of that unit.</description>
     </rule>
     <rule id="a552-1c3d-b16c-0fc4" name="Warlord: Master of the Battlefield" hidden="false" publicationId="5fa0-2616-c308-4727" page="130">
-      <description>If chosen as the army’s Warlord, Ireton MaSade automatically has the Master of the Battlefield Warlord Trait and may not select any other Warlord Trait. At the start of the battle, once all players have deployed all of their units onto the battlefield (including Infiltrators and Scouts) and any rolls to Seize the Initiative have been made, but before the game begins, the Controlling Player may select up to three units that are under their control. The selected units may be redeployed as the Controlling Player wishes, within the constraints of the mission being played. The selected units may be placed into Reserves, but may not be assigned to a Deep Strike Assault, Subterranean Assault or Flanking Assault. If a unit with the Tercio Special Rule is selected, each unit is counted seperately, though that unit may ignore the normal rules for Tercio deployment when it is being redeployed. In addition, the Controlling Player of an army with Ireton MaSade as its Warlord may select one Phase at the start of the battle, before any models are deployed onto the battlefield. During the chosen Phase of their opponent’s turn, an army that includes Ireton MaSade gains an additional Reaction as long as Ireton MaSade has not been removed as a casualty. I M S P 135 A ADE.... OINTS M WS BS S T W I A Ld Sv 6 4 5 3 3 3 3 3 10 2+ 8 4 5 5 5 4 3 3 10 2+ Unit Type ● Ireton MaSade: Infantry (Character, Unique) Ireton MaSade Mechanised: Infantry ● (Character, Unique, Light, Mechanised) Special Rules ● Battle-Hardened (1) ● Cohort Doctrines ● Field Officer ● Hatred (Traitors) ● Independent Character ● Loyalist Stubborn ● ● Warlord: Master of the Battlefield</description>
+      <description>If chosen as the army’s Warlord, Ireton MaSade automatically has the Master of the Battlefield Warlord Trait and may not select any other Warlord Trait. At the start of the battle, once all players have deployed all of their units onto the battlefield (including Infiltrators and Scouts) and any rolls to Seize the Initiative have been made, but before the game begins, the Controlling Player may select up to three units that are under their control. The selected units may be redeployed as the Controlling Player wishes, within the constraints of the mission being played. The selected units may be placed into Reserves, but may not be assigned to a Deep Strike Assault, Subterranean Assault or Flanking Assault. If a unit with the Tercio Special Rule is selected, each unit is counted seperately, though that unit may ignore the normal rules for Tercio deployment when it is being redeployed. In addition, the Controlling Player of an army with Ireton MaSade as its Warlord may select one Phase at the start of the battle, before any models are deployed onto the battlefield. During the chosen Phase of their opponent’s turn, an army that includes Ireton MaSade gains an additional Reaction as long as Ireton MaSade has not been removed as a casualty.</description>
     </rule>
     <rule id="639d-bcc4-9e6c-1286" name="Battle Psyker" hidden="false" publicationId="5fa0-2616-c308-4727" page="132">
       <description>An Auxilia Battle Psyker may select a single Core Psychic Discipline from the following list: Biomancy, Divination, Pyromancy, Telekinesis, Telepathy, Thaumaturgy (see the Horus Heresy: Age of Darkness Core Rulebook, page 322).</description>
@@ -24179,7 +26180,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>For every model in a Detachment with this Special Rule that is also equipped with a Cortex Controller, a single Thallax Cohort or Castellax Battle-Automata Maniple (see Liber Mechanicum) may be included in the army as an Elites choice. A Thallax Cohort selected in this way may not select a Dedicated Transport.</description>
     </rule>
     <rule id="9a1b-65d2-c842-a54b" name="Techo-Arcana: Enginseer" hidden="false" publicationId="5fa0-2616-c308-4727" page="139">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.139. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>A model with this Special Rule is equipped with a servo-arm. While its unit contains any number of Servo-automata, a model with this Special Rule improves its Battlesmith (X) Special Rule to Battlesmith (4+). (Techno-Arcana: Enginseer, Liber Mechanicum, page 29.)</description>
     </rule>
     <rule id="4487-c673-e193-ccf5" name="Artillery Spotters" hidden="false" publicationId="5fa0-2616-c308-4727" page="148">
       <description>A unit with this Special Rule may grant the benefits of a Cognis Signum it has purchased to a single unit with at least one model within 6” of a model from this unit, instead of using the benefit itself. Note that the unit must be from the same Tercio as it to grant it the benefits of the Cognis Signum in this way.</description>
@@ -24239,7 +26240,7 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>If a model with this Special Rule suffers Perils of the Warp, it receives D6 Wounds instead of D3. In addition, the first time in each Game Turn a model with this Special Rule makes a Psychic Check, they may choose to roll three dice instead of two, discarding the die with the highest roll when determining the result of the check. If they do this, when making any further Psychic Checks in the same Game Turn, they must roll three dice instead of two, discarding the die with the lowest roll, when determining the result of the check.</description>
     </rule>
     <rule id="fe6b-6049-4570-4a9c" name="Household Retinue" hidden="false" publicationId="5fa0-2616-c308-4727" page="204">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.204. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>This unit may be selected as the ‘Household Retinue’ of a Warlord with the Bitter Blood Warlord Trait (see Solar Auxilia Warlord Trait: Bitter Blood). While designated the ‘Household Retinue’, all models in the unit increase their Weapon Skill Characteristic by +1, gain the Hatred (Everything!) and Fleet (1) Special Rules, and gain the Line Unit Sub-Type for as long as the Warlord is part of that unit. The Warlord must be deployed as part of the ‘Household Retinue’ unit and may not voluntarily leave that unit during play.</description>
     </rule>
     <rule id="24a8-4551-df75-8a35" name="Among The Flock" hidden="false" publicationId="5fa0-2616-c308-4727" page="208">
       <description>An Imperialis Militia Demagogue Cadre is selected like any other unit, using up a single Force Organisation slot and bought in the same manner. However, before the first turn begins and any models are deployed to the battlefield, all models in an Imperialis Militia Demagogue Cadre must be assigned to another unit from the same Detachment of the army they were selected as part of. Demagogues may only be assigned to units composed entirely of models with the Infantry Unit Type, and either the Militia or Artillery Unit Sub-Types, unless upgraded to a Mounted Demagogue, in which case that model must be assigned to a Unit with the Cavalry Unit Type and the Militia Unit Sub-Type. Once assigned to a unit, the Demagogue is considered part of that unit and may not leave it under any circumstances – if that unit is removed as a casualty then the Demagogue is removed as well. In battles using Victory points, no Victory points are ever scored for removing a Demagogue as a casualty. When assigned to a unit, an Demagogue gains all of the special rules (with the exception of those that specifically forbid it, such as the Bitter Duty Special Rule) and Unit Sub-types listed for the unit to which it is attached, but does not gain access to any additional Wargear options available to the unit to which it is assigned.</description>
@@ -24250,17 +26251,8 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
     <rule id="a812-888d-cbc3-a5ca" name="Shoot Sharp and Scarper" hidden="false" publicationId="5fa0-2616-c308-4727" page="209">
       <description>Shooting Attacks made as part of a Reaction in the Shooting Phase targeting a unit composed entirely of models with this Special Rule are resolved as Snap Shots.</description>
     </rule>
-    <rule id="cbc6-b1c7-26e1-5dc8" name="Provenance (Kinfolk Helots)" hidden="false" publicationId="5fa0-2616-c308-4727" page="211">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.211. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
     <rule id="1bc1-2491-d893-02ea" name="Underground Advance" hidden="false" publicationId="5fa0-2616-c308-4727" page="211">
       <description>During Deployment, a unit with this Special Rule may be given the Subterranean Assault Special Rule and placed into Reserve.</description>
-    </rule>
-    <rule id="234e-d798-0e32-006a" name="Beastmasters" hidden="false" publicationId="5fa0-2616-c308-4727" page="212">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.212. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
-    <rule id="423b-93c9-36d4-c771" name="Provenance (Survivors of the Dark Age)" hidden="false" publicationId="5fa0-2616-c308-4727" page="218">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.218. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
     </rule>
     <rule id="d8a0-0b5d-b60b-949c" name="Exposed Compartment" hidden="false" publicationId="5fa0-2616-c308-4727" page="232">
       <description>Any rolls on the Vehicle Damage Table that target a model with this Special Rule add +1 to the result.</description>
@@ -24274,9 +26266,6 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
     <rule id="6fad-2f7e-0b54-111b" name="Militia Venetaris" hidden="false" publicationId="5fa0-2616-c308-4727" page="238">
       <description>When deployed onto the battlefield (either at the start of the battle or when arriving from Reserves) all models in a unit with this Special Rule must be placed within unit coherency, but afterwards operate independently and are not treated as a single unit. Once a unit with this Special Rule has separated, each model counts as its own unit for the purposes of Units Destroyed or similar rules.</description>
     </rule>
-    <rule id="a8f9-1567-74d2-c8af" name="Provenance (Tainted Flesh)" hidden="false" publicationId="5fa0-2616-c308-4727" page="244">
-      <description>Special rule referenced by Liber Imperatus v1.2 (Liber Panoptica) p.244. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
     <rule id="903b-43c7-7aad-b341" name="Feeding Frenzy" hidden="false" publicationId="5fa0-2616-c308-4727" page="244">
       <description>At the end of an Initiative Step in which an enemy model is slain in close combat as a result of attacks made by a model with this Special Rule, the Controlling Player may roll a D6 for each model slain. On a result of a 6 a model with this Special Rule in the attacking unit immediately regains 1 Wound, up to its starting Wounds Characteristic.</description>
     </rule>
@@ -24284,22 +26273,24 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>Any model with this Special Rule and a Wounds Characteristic which suffers an Unsaved Wound with the Instant Death Special Rule is not immediately removed as a casualty, but instead loses 3 Wounds instead of 1 for each Unsaved Wound with the Instant Death Special Rule inflicted upon it.</description>
     </rule>
     <rule id="e0de-dcb9-53e6-e613" name="The Orders of Lesser Techno-Arcana" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="6">
-      <description>A Magos Prime must take one of the following Orders of Lesser Techno-Arcana; no model may take more than one such upgrade. If your army contains more than one Magos Prime (with or without an Abeyant), then each must possess a different Order of Lesser Techno-Arcana from this list. The various Lesser Techno-Arcana are listed here, but full rules for them can be found in the Appendix: Orders of Lesser Techno-Arcana on page X: Lachrimallion ● ● Macroteknia ● Malaghrae Myrmidae ● ● Ruinor M P AGOS RIME ON Magos Prime on Abeyant Unit Composition ● 1 Magos Prime on Abeyant HQ Wargear Power Weapon ● Laspistol ● Mechanicum Protectiva ● Options: ● The Magos Prime on Abeyant may take any of the following options: - Augury Scanner .................................................................................................................+5 points - Rad Grenades ...................................................................................................................+10 points - Cyber-Familiar ................................................................................................................. +15 points - Cortex Controller............................................................................................................ +15 points ● The Magos Prime on Abeyant may exchange either their Laspistol and/or Power Weapon each for one of the following options: - Volkite Serpenta.................................................................................................................+2 points - Archaeotech Pistol ............................................................................................................+5 points - Lucifex.................................................................................................................................+5 points - Maxima Bolter ...................................................................................................................+5 points - Photon Gauntlet..............................................................................................................+10 points - Plasma Pistol ....................................................................................................................+10 points - Power Fist .........................................................................................................................+10 points - Corposant Stave...............................................................................................................+10 points - Chainfist............................................................................................................................ +15 points The Magos Prime on Abeyant may take one of the following: ● - Servo Arm .........................................................................................................................+10 points - Mechadendrite Hive ....................................................................................................... +15 points - Conversion Beamer.........................................................................................................+25 points - Graviton Imploder...........................................................................................................+25 points - Machinator Array ............................................................................................................+25 points The Magos Prime on Abeyant may take one of the following additional weapon options (a ● Magos Prime with the Myrmidae Order of Lesser Techno-arcana may take up to two selections from the list instead, but may not select a Rad Furnace): - Rotor Cannon ..................................................................................................................+10 points - Graviton Gun ................................................................................................................... +15 points - Meltagun........................................................................................................................... +15 points - Magnarail Lance ............................................................................................................. +20 points - Irad-Cleanser................................................................................................................... +20 points - Phased Plasma-Fusil....................................................................................................... +20 points - Transonic Cannon...........................................................................................................+30 points - Photon Thruster..............................................................................................................+30 points - Rad Furnace......................................................................................................................+30 points ● The Magos Prime on Abeyant may upgrade a single weapon to have the following Special Rule: - Master-Crafted...................................................................................................................+5 points A P BEYANT ................. 145 OINTS M WS BS S T W I A Ld Sv 6 4 5 5 6 5 4 2 9 2+ Unit Type ● Infantry (Character, Monstrous, Antigrav) Special Rules Independent Character ● Stubborn ● Relentless ● Firing Protocols (2) ● Battlesmith (5+) ● Pride of Place ● The Orders of Lesser Techno-Arcana ●</description>
+      <description>A Magos Prime must take one of the following Orders of Lesser Techno-Arcana; no model may take more than one such upgrade. If your army contains more than one Magos Prime (with or without an Abeyant), then each must possess a different Order of Lesser Techno-Arcana from this list. The various Lesser Techno-Arcana are listed here, but full rules for them can be found in the Appendix: Orders of Lesser Techno-Arcana on page X: Lachrimallion, Macroteknia, Malaghrae, Myrmidae, Ruinor.</description>
     </rule>
     <rule id="769f-84e5-fa4b-3f96" name="Command Node" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="10">
       <description>A friendly unit with the Skitarii Sub-type wholly within 12” of a model with this Special Rule may use its unmodified Leadership Characteristic for any Morale or Pinning tests they are required to make.</description>
     </rule>
     <rule id="400f-b984-8267-71e7" name="Command Protocols (Skitarius)" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="10">
-      <description>Special rule referenced by Liber Ingenium v1.3 (Liber Panoptica) p.10. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>Command Protocols: With a merest thought, the War-Leader impels their soldiers to ever greater acts of bravery.
+Skitarius: Once per game, at the start of the Controlling Player’s Shooting phase, you may nominate one unit with the Skitarii Sub-type unit within 12” of this model. This unit can re-roll failed to Hit rolls of 1 during that Shooting Phase.</description>
     </rule>
     <rule id="fb1a-ecaf-3ca8-0a4e" name="Command Protocols (Kill-Clade)" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="11">
-      <description>Special rule referenced by Liber Ingenium v1.3 (Liber Panoptica) p.11. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>Command Protocols: With a merest thought, the War-Leader impels their soldiers to ever greater acts of bravery.
+Kill-Clade: This model, and any unit it has joined, may re-roll the dice for determining Charge distances. In addition, if a model with this Special Rule is your Warlord, all Sicarian Kill-Clades in the same Detachment gain the Line Sub-type for as long as they have not been removed as a casualty.</description>
     </rule>
     <rule id="74ee-5e7e-3fcf-f791" name="Praetorian Retinue" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="12">
       <description>A Praetorian Servitor Maniple may only be included in a Detachment if they are selected as a Retinue Squad. They may only be selected as a Retinue Squad in a Detachment that includes at least one model with the Independent Character Special Rule, and either the Feudal Hierarchy or Command Node Special Rules. The model which allowed the Praetorian Servitor Maniple to be selected must be the squad’s leader. A Praetorian Servitor Maniple selected as a Retinue Squad must be deployed with the model selected as its Leader, and the Leader may not voluntarily leave the Retinue Squad during play. A Praetorian Servitor Maniple selected as a Retinue in this way does not use up a Force Organisation slot and is considered part of the same unit as the model selected as the leader.</description>
     </rule>
     <rule id="838c-4e88-1e7e-48f8" name="Zenith Protocol" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="12">
-      <description>As long as the Praetorian Retinue’s Leader is alive, all Praetorian Servitors in the Maniple gain a bonus of +1 to their Weapon Skill and Ballistic Skill Characteristics. The units made available to all Legiones by this document have access to a number of new Weapons - these can be found below. These function in Liber Mechanicum Rulebook, and operate under the broader Rules and Conventions laid out in the addition to the Weapons found in the Horus Heresy: Age of Darkness Core Rulebook. RANGED WEAPONS</description>
+      <description>As long as the Praetorian Retinue’s Leader is alive, all Praetorian Servitors in the Maniple gain a bonus of +1 to their Weapon Skill and Ballistic Skill Characteristics.</description>
     </rule>
     <rule id="d98c-e169-019d-b751" name="Master Cybertheurgist: Magister Machinis" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="13">
       <description>Arkhan Land has all the Rites and weapons that are part of the Artificia Machina and Artificia Cybernetica arcanas.</description>
@@ -24319,9 +26310,6 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
     <rule id="8e87-3e37-9f44-6b86" name="Defensor-Grid Projector" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="27">
       <description>Any friendly units wholly within 6” of a model with this Special Rule are protected by its Void Shields. As long as the unit with this Special Rule has Void Shields remaining, Shooting attacks directed at units protected by the Void Shields strike the Void Shields instead. If a Shooting attack successfully collapses a Void Shield, and the unit with this Special Rule has no more Void Shields remaining, it instead strikes the originally targeted unit.</description>
     </rule>
-    <rule id="3487-022f-d163-9bf9" name="Void Shields (X)" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="27">
-      <description>Special rule referenced by Liber Ingenium v1.3 (Liber Panoptica) p.27. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
-    </rule>
     <rule id="a5ce-be07-0437-7e42" name="Rad-Saturation" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="32">
       <description>When an enemy unit is locked in combat with one or more models with this Special Rule, they must subtract 1 from their Toughness Characteristic (to a minimum of 1). This effect is not cumulative with Rad Grenades or the effects of the Rad-Phage Special Rule, but does affect Instant Death thresholds. In addition, whenever a unit with this Special Rule is targeted by any attack, reduce that attack’s Strength by -1.</description>
     </rule>
@@ -24336,9 +26324,6 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
     </rule>
     <rule id="b2cd-4e02-7afb-8520" name="Thermal Riders" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="43">
       <description>At the beginning of the Controlling Player’s Movement phase, if a unit with this Special Rule is not currently locked in combat, you may place the unit back into your ongoing reserves. If you do, it can perform a Deep Strike Assault as normal on your Next Player Turn.</description>
-    </rule>
-    <rule id="63c3-5cb6-1111-b0d1" name="Thanatar Maniple" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="54">
-      <description>Special rule referenced by Liber Ingenium v1.3 (Liber Panoptica) p.54. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
     </rule>
     <rule id="15da-76f8-1a39-cf5b" name="Methodical Advance" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="56">
       <description>A model with this Special Rule may never make Sweeping Advances.</description>
@@ -24356,10 +26341,11 @@ Any hit roll equal to or greater than the value of X is an automatic wound witho
       <description>A model with this Special Rule may ignore the Programmed behaviour restrictions applied by the Cybernetica Sub-type as long as there is a friendly model within 24” equipped with a Cortex Controller. A model with this Special Rule may always react, ignoring the restrictions applied on reactions by the Automata Sub-type. In addition, a model with this Special Rule may never be affected by Cybertheurgy from any source, whether friendly or enemy.</description>
     </rule>
     <rule id="e733-829a-9f32-dc32" name="Greuso Protocol" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="71">
-      <description>Special rule referenced by Liber Ingenium v1.3 (Liber Panoptica) p.71. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>A unit that includes one or more models with this special rule may make use of the Greuso Protocol Advanced Reaction.</description>
     </rule>
     <rule id="fe78-99f7-0fc2-8018" name="Moirax Talon" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="71">
-      <description>Special rule referenced by Liber Ingenium v1.3 (Liber Panoptica) p.71. Full text is in the Horus Heresy: Age of Darkness rulebook or the relevant Liber; it was not reproduced in this data file.</description>
+      <description>The Scout Knights of the Taghmata and Questoris Households often roamed the battlefield independently as the vanguard of their orders. While each war machine strode the battlefield distant from their companions, they shared fierce bonds of fealty and brotherhood. 
+When deployed onto the battlefield (either at the start of the battle or when arriving from Reserves) all models in the unit must be placed within unit coherency, but afterwards operate independently and are not treated as a single unit.</description>
     </rule>
     <rule id="5228-c1b6-7ad9-12b9" name="Icon of Authority" hidden="false">
       <description>At the start of the controlling player's turn, a unit containing a model armed with this weapon automatically regroups if it is Falling Back and ceases to be Pinned.</description>

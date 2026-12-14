@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="36dc-14fc-8872-476b" name="LA -   VIII: Night Lords" revision="62" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="36dc-14fc-8872-476b" name="LA -   VIII: Night Lords" revision="63" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="f491-c7fa-f6d3-917d" name="Contekar Terminator Squad" hidden="false" collective="false" import="false" targetId="837e-c3ca-437e-dfbf" type="selectionEntry">
       <modifiers>
@@ -3286,7 +3286,7 @@
       </modifiers>
       <categoryLinks>
         <categoryLink id="c500-0735-3998-f19f" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <categoryLink id="5083-5125-ee74-75f9" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="5083-5125-ee74-75f9" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="1cfa-2dd9-0b97-04df" name="Veteran Assault Squad" hidden="false" collective="false" import="true" targetId="9610-7f5e-00aa-54d2" type="selectionEntry">
@@ -5847,8 +5847,8 @@ Additionally, all models with the Infantry or Cavalry Unit Types in a unit that 
       <infoLinks>
         <infoLink id="0879-249e-067e-ba32" name="Legiones Astartes (Night Lords)" hidden="false" targetId="8280-d4ea-b131-4970" type="rule"/>
         <infoLink id="4824-aac1-eeb4-b890" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
-        <infoLink id="716c-9e40-8564-d1e3" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
-        <infoLink id="c8b1-c7d9-9b2b-f71c" name="Dirty Fighter*" hidden="false" targetId="cd59-f22f-d566-56ae" type="rule"/>
+        <infoLink id="716c-9e40-8564-d1e3" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
+        <infoLink id="c8b1-c7d9-9b2b-f71c" name="Dirty Fighter*" hidden="false" targetId="22cf-ebe1-449e-0cab" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="da1e-42fc-3472-8220" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5924,29 +5924,6 @@ Additionally, all models with the Infantry or Cavalry Unit Types in a unit that 
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup id="9b75-d5fd-4796-9c9f" name="The Daemon Sword The UNIT may exchange their X for one of the followi…" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f831-6c62-016c-bd39"/>
-              </constraints>
-              <entryLinks>
-                <entryLink id="63e3-41d3-a7d7-90d4" name="Option 1" hidden="false" collective="false" import="true" targetId="ce4a-f67d-db0a-615f" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="73c1-1e69-d45b-aa36"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="4349-11a4-51bb-399d" name="Option 2" hidden="false" collective="false" import="true" targetId="dac3-fd25-f700-58e3" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f798-89d5-bbcd-4678"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
           </selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -5975,7 +5952,7 @@ Additionally, all models with the Infantry or Cavalry Unit Types in a unit that 
         </infoLink>
         <infoLink id="1f8e-f92d-afab-7b52" name="Chosen Warriors" hidden="false" targetId="13d1-9270-6539-08ed" type="rule"/>
         <infoLink id="fd7a-0c82-d93d-8aae" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
-        <infoLink id="cfc8-beaa-2e13-7cfb" name="Lords of the Night" hidden="false" targetId="7318-779f-eed1-345f" type="rule"/>
+        <infoLink id="cfc8-beaa-2e13-7cfb" name="Lords of the Night" hidden="false" targetId="33de-beff-3d71-ba95" type="rule"/>
         <infoLink id="7310-8bb3-3ab0-1f22" name="Deep Strike" hidden="false" targetId="f1e1-986f-c783-ca9e" type="rule"/>
         <infoLink id="4a58-8e8c-5eeb-71ce" name="Fear (1)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
           <modifiers>

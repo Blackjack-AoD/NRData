@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6af7-3fee-5bc1-7533" name="LI - Solar Auxilia" revision="51" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6af7-3fee-5bc1-7533" name="LI - Solar Auxilia" revision="52" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <categoryEntries>
     <categoryEntry id="19f3-8727-02db-3ce5" name="Static Artillery" hidden="false">
       <rules>
@@ -8053,9 +8053,9 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2359-520c-ce70-d660"/>
                       </constraints>
                     </entryLink>
-                    <entryLink id="1701-92a7-7b3c-0105" name="one Co-axial Autocannon" hidden="false" collective="false" import="true" targetId="f0b7-2dfa-2984-a9cc" type="selectionEntry">
+                    <entryLink id="1701-92a7-7b3c-0105" name="Co-axial Autocannon" hidden="false" collective="false" import="true" targetId="f0b7-2dfa-2984-a9cc" type="selectionEntry">
                       <modifiers>
-                        <modifier type="set" field="name" value="one Co-axial Autocannon"/>
+                        <modifier type="set" field="name" value="Co-axial Autocannon"/>
                       </modifiers>
                       <constraints>
                         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="bedb-40f6-730d-a862"/>
@@ -10099,16 +10099,185 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="250"/>
       </costs>
       <selectionEntryGroups>
-        <selectionEntryGroup id="9ef9-6c1a-40cb-7910" name="Liber Panoptica:" hidden="false" collective="false" import="true">
-          <entryLinks>
-            <entryLink id="caa9-06df-6923-fbb0" name="Up to 1 additional Valdor Tank Destroyer" hidden="false" collective="false" import="true" targetId="03f2-e0e7-99d5-6dc8" type="selectionEntry">
+        <selectionEntryGroup id="9ef9-6c1a-40cb-7910" name="Liber Panoptica: The unit may include up to 1 additional:" hidden="false" collective="false" import="true">
+          <selectionEntries>
+            <selectionEntry id="e372-f9d7-1138-0264" name="Valdor Tank Destroyer" hidden="false" collective="false" import="true" type="model">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4ebf-a4d9-97e3-6ba5"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="134b-5865-0280-375b"/>
               </constraints>
+              <profiles>
+                          <profile id="73e2-67cc-f593-f5d3" name="Valdor Tank Destroyer" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
+                            <characteristics>
+                              <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Reinforced)</characteristic>
+                              <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">14&quot;</characteristic>
+                              <characteristic name="BS" typeId="51fb-b7d9-aa59-863d">3</characteristic>
+                              <characteristic name="Front" typeId="0ef8-a648-01d0-08ee">13</characteristic>
+                              <characteristic name="Side" typeId="f150-c0dc-c192-9cb3">13</characteristic>
+                              <characteristic name="Rear" typeId="8d4e-2aea-fffc-d556">12</characteristic>
+                              <characteristic name="HP" typeId="a76c-83b1-602f-9e62">5</characteristic>
+                              <characteristic name="Transport Capacity" typeId="0c90-79e2-f768-e547">-</characteristic>
+                              <characteristic name="Access Points" typeId="e217-1b1e-9494-3e3e">-</characteristic>
+                            </characteristics>
+                          </profile>
+                        </profiles>
+              <selectionEntryGroups>
+                          <selectionEntryGroup id="5fb4-4e29-e999-df50" name="1) May replace its Sponson Mounted heavy bolter with one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="a03b-83b9-e6da-e190">
+                            <constraints>
+                              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="096f-15fa-a0ca-5f74" type="min"/>
+                              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="baa0-16b4-5589-8b5f" type="max"/>
+                            </constraints>
+                            <entryLinks>
+                              <entryLink id="7358-d7e1-ff26-4022" name="Autocannon" hidden="false" collective="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="0df9-730e-ce0b-e591" name="Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="bcc9-769f-a908-23d0" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="cd09-e3fe-346b-7b19" name="Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="692b-341a-2018-d83d" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry"/>
+                            </entryLinks>
+                          </selectionEntryGroup>
+                          <selectionEntryGroup id="5c7b-c36d-cf6f-89ad" name="3) May take any of the following:" hidden="false" collective="false" import="true">
+                            <entryLinks>
+                              <entryLink id="cba7-aa2c-c29f-aae5" name="Flare Shield" hidden="false" collective="false" import="true" targetId="0e77-6285-22bb-1534" type="selectionEntry">
+                                <constraints>
+                                  <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9843-a391-d413-5d95" type="max"/>
+                                </constraints>
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="fb99-f4e9-5ea1-b274" name="Dozer Blade" hidden="false" collective="false" import="true" targetId="42e1-f6cf-1f2b-a492" type="selectionEntry">
+                                <constraints>
+                                  <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0e07-0de7-1b27-3b55" type="max"/>
+                                </constraints>
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="479a-06e0-7e92-20b2" name="Hunter-Killer Missile" hidden="false" collective="false" import="true" targetId="1bf8-72f8-c331-6900" type="selectionEntry">
+                                <constraints>
+                                  <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="50a2-91a3-c1fc-5804" type="max"/>
+                                </constraints>
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                </costs>
+                              </entryLink>
+                            </entryLinks>
+                          </selectionEntryGroup>
+                          <selectionEntryGroup id="f4f5-448b-1317-8d49" name="2) May take one of the following Pintle Mounted weapons:" hidden="false" collective="false" import="true">
+                            <constraints>
+                              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aa65-3186-47a5-1975" type="max"/>
+                            </constraints>
+                            <entryLinks>
+                              <entryLink id="8b85-b10e-f4b7-555d" name="Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="42b1-a6f8-9e2a-e831" name="Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="e0e3-a37e-9ad4-6cc3" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                                </costs>
+                              </entryLink>
+                            </entryLinks>
+                          </selectionEntryGroup>
+                <selectionEntryGroup id="302d-8c3b-79d7-7e88" name="Liber Panoptica: A Valdor Tank Destroyer may exchange their Centrelin…" hidden="false" collective="false" import="true">
+                          <constraints>
+                            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="afc4-6d01-39f2-2bc5"/>
+                          </constraints>
+                          <entryLinks>
+                            <entryLink id="db3f-0964-b078-9cb8" name="Centreline Mounted Graviton Annihilator" hidden="false" collective="false" import="true" targetId="0958-88aa-96cb-36c1" type="selectionEntry">
+                              <modifiers>
+                                <modifier type="set" field="name" value="Centreline Mounted Graviton Annihilator"/>
+                              </modifiers>
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f2e-9b7a-2fac-f493"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                              </costs>
+                            </entryLink>
+                            <entryLink id="68cc-cba8-2cd5-cf11" name="Centreline Mounted Volkite Curtall" hidden="false" collective="false" import="true" targetId="5aec-2f78-0bb3-2119" type="selectionEntry">
+                              <modifiers>
+                                <modifier type="set" field="name" value="Centreline Mounted Volkite Curtall"/>
+                              </modifiers>
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0804-5856-b991-ca81"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
+                              </costs>
+                            </entryLink>
+                            <entryLink id="70c2-a184-2396-9087" name="Centreline Mounted Conversion Destructor" hidden="false" collective="false" import="true" targetId="ffff-ea30-5bde-570b" type="selectionEntry">
+                              <modifiers>
+                                <modifier type="set" field="name" value="Centreline Mounted Conversion Destructor"/>
+                              </modifiers>
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="265d-05b9-bb58-9306"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="75"/>
+                              </costs>
+                            </entryLink>
+                          </entryLinks>
+                          <modifiers>
+                            <modifier type="set" value="true" field="hidden">
+                              <conditions>
+                                <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                              </conditions>
+                            </modifier>
+                          </modifiers>
+                        </selectionEntryGroup>
+                        </selectionEntryGroups>
+              <entryLinks>
+                              <entryLink id="538b-6e70-aa64-188a" name="Autocannon" hidden="false" collective="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="7f11-2852-445b-de10" name="Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="0f5d-3645-65e8-f4e1" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="99bd-134a-cd30-75c1" name="Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                                <costs>
+                                  <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                                </costs>
+                              </entryLink>
+                              <entryLink id="769d-ef2f-bd0c-ada3" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry"/>
+                            </entryLinks>
+            
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="235"/>
               </costs>
-            </entryLink>
+            </selectionEntry>
+          </selectionEntries>
+          <entryLinks>
           </entryLinks>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
@@ -13614,7 +13783,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <modifier type="set" field="name" value="Hatred (Traitors)"/>
           </modifiers>
         </infoLink>
-        <infoLink id="3724-29f1-ee2c-b571" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="3724-29f1-ee2c-b571" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="1365-326e-14bd-d095" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="a58c-50c6-463a-d2b1" name="Warlord: Master of the Battlefield" hidden="false" targetId="a552-1c3d-b16c-0fc4" type="rule"/>
       </infoLinks>
@@ -13645,15 +13814,12 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                 <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
                 <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="7cf0-df4d-bbf3-f944" childId="e7f0-29c2-2374-9ad3" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
             </profile>
           </profiles>
           <entryLinks>
-            <entryLink id="e30d-ab7a-58e6-e96d" name="Archaeotech Pistol" hidden="false" collective="false" import="true" targetId="c22a-ed4d-af68-bf00" type="selectionEntry">
-              <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="23c5-c6f4-261d-603b"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9138-bbde-2dff-c6b8"/>
-              </constraints>
-            </entryLink>
             <entryLink id="34cc-77ea-57c7-45b4" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry">
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a57f-fcdc-adc6-ccf3"/>
@@ -13692,16 +13858,25 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup id="80b5-6de2-a224-cf6f" name="Ireton MaSade may be equipped with: Warlord: Master of the Battlefiel…" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="80b5-6de2-a224-cf6f" name="Ireton MaSade may be equipped with:" hidden="false" collective="false" import="true" defaultSelectionEntryId="6713-a100-a21f-dd31">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="610a-0c7a-64fb-81c6"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0584-d43d-962b-a591"/>
+              </constraints>
               <entryLinks>
-                <entryLink id="2a68-afc3-dc3b-0eb2" name="Extremis Warsuit" hidden="false" collective="false" import="true" targetId="e7f0-29c2-2374-9ad3" type="selectionEntry">
+                <entryLink id="6713-a100-a21f-dd31" name="Archaeotech Pistol" hidden="false" collective="false" import="true" targetId="c22a-ed4d-af68-bf00" type="selectionEntry">
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="508c-88f0-fd9e-6225"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c3e9-c7a6-586e-1e93"/>
                   </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
-                  </costs>
                 </entryLink>
+                <entryLink id="2a68-afc3-dc3b-0eb2" name="Extremis Warsuit" hidden="false" collective="false" import="true" targetId="e7f0-29c2-2374-9ad3" type="selectionEntry">
+                              <constraints>
+  <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="197e-9d4b-f3d4-fa82"/>
+</constraints>
+<costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
+                              </costs>
+                            </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -13725,7 +13900,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
       <infoLinks>
         <infoLink id="91f7-fffe-d072-3b32" name="Battle Psyker" hidden="false" targetId="639d-bcc4-9e6c-1286" type="rule"/>
         <infoLink id="6cc3-b5a1-2578-1b88" name="Field Officer" hidden="false" targetId="7bbb-7849-242a-5c44" type="rule"/>
-        <infoLink id="2a65-02a7-fd2b-1f1e" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="2a65-02a7-fd2b-1f1e" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="4c87-ec34-3ec9-3acd" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
       </infoLinks>
       <categoryLinks>
@@ -14113,6 +14288,11 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="1a64-7010-9a2b-c990" name="Feel No Pain (6+)" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
@@ -14126,6 +14306,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </modifiers>
         </infoLink>
         <infoLink id="4b78-0674-8ce3-7104" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+        <infoLink id="3739-3a65-1254-5d03" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="ed8d-dce6-5ad8-814d" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -16218,6 +16399,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="increment" value="25" field="d2ee-04cb-5f8a-2642"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="cc63-5cc3-212a-3d4c" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="20b3-f73d-649f-00e8" name="Forward Defences" hidden="false" targetId="cbb3-9d7a-be1c-b21e" type="rule"/>
@@ -16330,7 +16512,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7fdd-125a-62a8-2c75"/>
                   </constraints>
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -16347,31 +16529,119 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="2a62-1603-0f8e-d5fa" name="The entire unit may select any of the following options:" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="d9aa-eb8f-bc01-79e6" name="Shroud Bombs" hidden="false" collective="false" import="true" targetId="5d4d-36b7-6bf5-fc92" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fccd-a5b6-6273-5f31"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="ba77-1273-416a-8de5" name="Meltabombs" hidden="false" collective="false" import="true" targetId="b9dd-3b21-f3f8-78e3" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6b8a-ef57-c0b4-a54b"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
           </selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="6"/>
           </costs>
         </selectionEntry>
+        <selectionEntry id="d685-8af5-ce1f-203b" name="Pioneer Weapons Team" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+          <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="3641-f6dc-2797-44a2"/>
+        </constraints>
+          <profiles>
+                    <profile id="a839-440f-041c-80e6" name="Pioneer Weapons Team" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="150">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+</characteristic>
+          </characteristics>
+        </profile>
+                  </profiles>
+          <infoLinks>
+            <infoLink id="8d30-2527-12ec-3378" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Bulky (3)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="dc61-398d-2256-1ec4" name="Emplaced Position" hidden="false" targetId="e03b-ea46-ebdd-02c8" type="rule"/>
+            <infoLink id="0860-28ad-cb27-b2d4" name="Crew-Served Weapon" hidden="false" targetId="d8aa-d999-c9ee-ab56" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
+                    <categoryLink id="08a7-83aa-09c0-28ff" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+                  </categoryLinks>
+          <selectionEntryGroups>
+                    <selectionEntryGroup id="2e03-ac89-60d9-9d75" name="Exchange Void Armour" hidden="false" collective="false" import="true" defaultSelectionEntryId="be10-d40d-96a3-363d">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9274-20ec-c96a-97c3"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ef06-af4f-0811-7ca9"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink id="3972-2370-353f-bead" name="Void Armour" hidden="false" collective="false" import="true" targetId="6112-2c54-ceb5-a24d" type="selectionEntry">
+                          <constraints>
+                            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9b61-a2c3-d059-d59a"/>
+                          </constraints>
+                        </entryLink>
+                        <entryLink id="46bd-c302-5c76-3c7a" name="Reinforced Void Armour" hidden="false" collective="false" import="true" targetId="cc63-5cc3-212a-3d4c" type="selectionEntry">
+                          <constraints>
+                            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4574-31f2-0b20-33b0"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                          </costs>
+                        </entryLink>
+                      </entryLinks>
+                    </selectionEntryGroup>
+                    <selectionEntryGroup id="635c-a783-8855-70d5" name="Any model with a Lasrifle may select the following option:" hidden="false" collective="false" import="true">
+                      <entryLinks>
+                        <entryLink id="2757-38fc-7d2e-b947" name="Bayonet" hidden="false" collective="false" import="true" targetId="6904-6936-d6ca-a0eb" type="selectionEntry">
+                          <constraints>
+                            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c122-2b04-0388-114f"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="1"/>
+                          </costs>
+                        </entryLink>
+                      </entryLinks>
+                    </selectionEntryGroup>
+                  </selectionEntryGroups>
+          <entryLinks>
+                    <entryLink id="8f05-a825-86a9-1610" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f3fc-2fab-f6bb-ba26"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2c6a-effa-f91d-e597"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="5e54-e83f-079d-7bd0" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f960-912a-8c41-7072"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="69ae-88c3-63e4-7f51"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="bb60-42d6-b605-743e" name="Breacher Charges" hidden="false" collective="false" import="true" targetId="9622-f67e-4afe-09f3" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Breacher Charges"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d01a-18b0-77d5-a5d7"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0f5a-0ca5-6025-f18e"/>
+                      </constraints>
+                    </entryLink>
+            <entryLink id="a512-2017-b9d7-9b5e" name="Lasrifle" hidden="false" collective="false" import="true" targetId="15f9-817e-275b-c13d" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="82ee-4b76-86a0-570a"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ca1a-d01a-5991-a261"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="9c26-b96a-e3db-3920" name="Mole Mortar" hidden="false" collective="false" import="true" targetId="0eef-1638-24a3-c9e9" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cb17-5a0c-59f9-a38b"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1285-16fb-7bdb-8e73"/>
+              </constraints>
+            </entryLink>
+                  </entryLinks>
+          <costs>
+          <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+        </costs>
+        </selectionEntry>
+
         <selectionEntry id="62eb-c5e8-d7b4-3e83" name="Pioneer Sergeant" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="07be-5f2b-e415-00f2"/>
@@ -16475,7 +16745,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aa6b-148e-7bd9-f016"/>
                   </constraints>
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -16562,26 +16832,6 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="0559-2795-2b57-e3d5" name="The entire unit may select any of the following options:" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="35e6-d976-be5f-248b" name="Shroud Bombs" hidden="false" collective="false" import="true" targetId="5d4d-36b7-6bf5-fc92" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2ea6-07ec-9e8f-df0f"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="71f0-6b8b-eac9-9c79" name="Meltabombs" hidden="false" collective="false" import="true" targetId="b9dd-3b21-f3f8-78e3" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="16c9-c3d5-3338-83a9"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
           </selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -16589,21 +16839,6 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup id="eb31-38d8-1050-e2f7" name="A Solar Auxilia Pioneer Section may include:" hidden="false" collective="false" import="true">
-          <constraints>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b5dd-83dc-95c1-9aa7"/>
-          </constraints>
-          <entryLinks>
-            <entryLink id="da33-ee9a-1d1a-f537" name="Up to 2 Pioneer Weapons Teams" hidden="false" collective="false" import="true" targetId="4767-dbca-74cc-65e7" type="selectionEntry">
-              <constraints>
-                <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="86fa-d50e-e34c-13c6"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
-              </costs>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
         <selectionEntryGroup id="844f-1a67-0c71-4848" name="One Pioneer may select:" hidden="false" collective="false" import="true">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fdb6-5a12-de69-08e1"/>
@@ -16696,6 +16931,26 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <entryLink id="286f-3e6d-197b-6ce0" name="Solar Auxilia Hades Breaching Drill" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
+        <selectionEntryGroup id="a7b4-c94c-c2c5-57e5" name="The entire unit may select any of the following options:" hidden="false" collective="false" import="true">
+                      <entryLinks>
+                        <entryLink id="f283-cc4e-a8d6-9f49" name="Shroud Bombs" hidden="false" collective="false" import="true" targetId="5d4d-36b7-6bf5-fc92" type="selectionEntry">
+                          <constraints>
+                            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="21d1-b567-f43c-3c34"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                          </costs>
+                        </entryLink>
+                        <entryLink id="d89e-b899-3c7a-ee0c" name="Meltabombs" hidden="false" collective="false" import="true" targetId="b9dd-3b21-f3f8-78e3" type="selectionEntry">
+                          <constraints>
+                            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="43d5-f923-e79a-7d19"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                          </costs>
+                        </entryLink>
+                      </entryLinks>
+                    </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="16"/>
@@ -17344,72 +17599,54 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bc45-cf8c-5c70-88a5"/>
                   </constraints>
                 </entryLink>
-                <entryLink id="b8f9-713c-05ee-8738" name="Turret Mounted Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Heavy Bolter"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7d05-7860-71cc-1804"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="4c6b-a487-8442-68d1" name="Turret Mounted Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Heavy Flamer"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1db3-5ebc-0ba8-aa8b"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="a447-1303-f632-4828" name="Turret Mounted Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Twin-Linked Heavy Bolter"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3835-5fcd-3063-8e55"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="2b16-95d4-ff40-1615" name="Turret Mounted Autocannon" hidden="false" collective="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Autocannon"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="adbe-8aae-bf5e-a399"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="962e-8243-f5c9-b0ea" name="Hull (Front) Mounted Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Hull (Front) Mounted Heavy Flamer"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8b25-dc30-bc20-5566"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="0089-a9f5-63e3-01fe" name="Hull (Front) Mounted Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Hull (Front) Mounted Heavy Bolter"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="991b-35fd-ca6d-388a"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
+                <entryLink id="daae-e1a6-9bb3-0518" name="Turret Mounted Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Turret Mounted Heavy Bolter"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="788a-8df6-a20d-4029"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                                  </costs>
+                                </entryLink>
+
+                <entryLink id="e9b1-617a-e269-f512" name="Turret Mounted Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Turret Mounted Heavy Flamer"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7f74-519a-6c9b-8f0d"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                                  </costs>
+                                </entryLink>
+
+                <entryLink id="6cf6-f0bd-18f4-2897" name="Turret Mounted Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Turret Mounted Twin-Linked Heavy Bolter"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5b3f-907e-feab-969b"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                                  </costs>
+                                </entryLink>
+
+                <entryLink id="9482-0c1d-9fcf-6ec2" name="Turret Mounted Autocannon" hidden="false" collective="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Turret Mounted Autocannon"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c7b2-7714-eeeb-1d37"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                                  </costs>
+                                </entryLink>
+
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="5255-7767-b59f-0fe2" name="Exchange Hull (Front) Mounted Multi-Laser" hidden="false" collective="false" import="true" defaultSelectionEntryId="081e-92a2-a6e0-3041">
@@ -17426,50 +17663,30 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0c6b-8f1f-b200-a2a7"/>
                   </constraints>
                 </entryLink>
-                <entryLink id="a525-b473-55cb-8ccd" name="Turret Mounted Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Heavy Bolter"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3083-be25-0606-606d"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="1517-aee1-892c-358b" name="Turret Mounted Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Heavy Flamer"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a3c8-8f05-5824-a838"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="50dc-4088-a017-3e00" name="Turret Mounted Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Twin-Linked Heavy Bolter"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4e4c-0465-0859-554d"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="9f57-6ebd-9eb0-862d" name="Turret Mounted Autocannon" hidden="false" collective="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Autocannon"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ea7e-888a-8de9-e7e9"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </costs>
-                </entryLink>
+                <entryLink id="ef8e-4af6-1a37-3e6f" name="Hull (Front) Mounted Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Hull (Front) Mounted Heavy Flamer"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="142e-4792-f2b7-de49"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                                  </costs>
+                                </entryLink>
+
+                <entryLink id="7b8b-188e-6a32-11f9" name="Hull (Front) Mounted Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Hull (Front) Mounted Heavy Bolter"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b19c-786b-fd5a-df4e"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                                  </costs>
+                                </entryLink>
+
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="d22b-ae30-99cb-57ab" name="An Auxilia Chimera Transport may select one of the following options:" hidden="false" collective="false" import="true">
@@ -17522,7 +17739,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                     <modifier type="set" field="name" value="Hull (Front) Mounted Hunter-Killer Missile"/>
                   </modifiers>
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e57d-44bc-fe6e-786c"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="e57d-44bc-fe6e-786c"/>
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
@@ -19570,102 +19787,14 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a382-a3a3-c97d-65a1"/>
               </constraints>
             </entryLink>
+            <entryLink id="be51-ead1-b3a1-d159" name="Auxilia Tempestor Land Speeder" hidden="false" collective="false" import="true" targetId="4371-5399-d9a4-3267" type="selectionEntry">
+                              <constraints>
+              <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="be82-04d5-ea90-34a9"/>
+              <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="82b9-34d5-f1b0-eed2"/>
+            </constraints>
+                            </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup id="0f5e-dc6b-b566-dcfe" name="Exchange Auxilia Tempestor Land Speeder" hidden="false" collective="false" import="true" defaultSelectionEntryId="800e-cedc-d719-d789">
-              <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c551-8f59-71e5-7b2d"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="25d2-0680-bc46-cf0f"/>
-              </constraints>
-              <entryLinks>
-                <entryLink id="800e-cedc-d719-d789" name="Auxilia Tempestor Land Speeder" hidden="false" collective="false" import="true" targetId="4371-5399-d9a4-3267" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="72b7-d0fd-86bd-f283"/>
-                  </constraints>
-                </entryLink>
-                <entryLink id="5690-812c-11e8-e0a0" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8db9-934d-72bd-2133"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="fc5d-537f-90d9-76bd" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1e76-78c2-f71f-a20a"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="652a-465a-8862-3a9f" name="Graviton Gun" hidden="false" collective="false" import="true" targetId="5303-5a3e-de51-1707" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c2e6-a900-0499-ca0e"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="4f0a-d84f-8bd4-fe0b" name="Kheres Assault Cannon" hidden="false" collective="false" import="true" targetId="fe77-2e74-160d-c7af" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e20d-ac55-f144-799c"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="138e-8d6a-b5f1-7a6d" name="Volkite Culverin" hidden="false" collective="false" import="true" targetId="170d-44e0-455c-8207" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="72e7-8e2d-25bd-6313"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="c358-05e2-9bd9-e166" name="Twin-Linked Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Twin-Linked Multi-Laser"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="32e8-85d3-9a36-5a0b"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="d23a-13b5-4f24-0f1c" name="Twin-linked Volkite Culverin" hidden="false" collective="false" import="true" targetId="eb0b-f445-05c8-c9b8" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="37dc-7706-24f2-8de9"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="4ea3-cdd0-4c23-2bc5" name="Twin-Linked Kheres Assault Cannon" hidden="false" collective="false" import="true" targetId="fe77-2e74-160d-c7af" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Twin-Linked Kheres Assault Cannon"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ad99-bc94-c208-908b"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="f115-5750-ded3-1953" name="Cyclone Missile Launcher (with Frag, Krak, and Flak missiles)" hidden="false" collective="false" import="true" targetId="3e5a-ad5d-4607-7489" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Cyclone Missile Launcher (with Frag, Krak, and Flak missiles)"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5e19-491f-d5c3-5820"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
             <selectionEntryGroup id="5131-e6e2-b82b-760d" name="Any Tempestor Land Speeder may select up to two of the following opti…" hidden="false" collective="false" import="true">
               <constraints>
                 <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="a4d4-026d-dd22-076f"/>
@@ -19676,12 +19805,125 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                     <modifier type="set" field="name" value="One Hunter-Killer Missile"/>
                   </modifiers>
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7ce0-af67-6c61-2061"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="7ce0-af67-6c61-2061"/>
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="71b5-31ca-b0b6-d045" name="Exchange Multi-Laser" hidden="false" collective="false" import="true" defaultSelectionEntryId="ba51-29d3-970d-7938">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c3e5-884c-4f8f-0a23"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0eca-0ec6-46e5-34f6"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="ba51-29d3-970d-7938" name="Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Multi-Laser"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f609-6209-380c-70ec"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="49df-7245-622e-d21e" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="42a8-ed17-99a1-7adc"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                              </costs>
+                            </entryLink>
+                <entryLink id="ed17-5fc3-66c0-ce04" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3067-e069-b6f8-969b"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                              </costs>
+                            </entryLink>
+                <entryLink id="2d46-3a4a-3c15-9503" name="Graviton Gun" hidden="false" collective="false" import="true" targetId="5303-5a3e-de51-1707" type="selectionEntry">
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ade8-1a91-acf9-5b16"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                              </costs>
+                            </entryLink>
+                <entryLink id="2b52-8d86-4421-05f5" name="Kheres Assault Cannon" hidden="false" collective="false" import="true" targetId="fe77-2e74-160d-c7af" type="selectionEntry">
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7969-115d-3a79-a1ee"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                              </costs>
+                            </entryLink>
+                <entryLink id="b8d4-e1b2-b2e9-8372" name="Volkite Culverin" hidden="false" collective="false" import="true" targetId="170d-44e0-455c-8207" type="selectionEntry">
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="65e6-9357-fbd4-df69"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                              </costs>
+                            </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="9a54-0d6b-5312-3ca5" name="Exchange Havoc Launcher" hidden="false" collective="false" import="true" defaultSelectionEntryId="c881-83aa-fbca-ec3e">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e76c-faf0-5f4b-d009"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="20fc-17f5-c8af-0072"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="c881-83aa-fbca-ec3e" name="Havoc Launcher" hidden="false" collective="false" import="true" targetId="bde9-5abf-ec3d-2273" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Havoc Launcher"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e02c-cfbd-82f9-d352"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="9386-9678-2c49-4b8f" name="Twin-Linked Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                              <modifiers>
+                                <modifier type="set" field="name" value="Twin-Linked Multi-Laser"/>
+                              </modifiers>
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="af48-4e31-703f-03cb"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                              </costs>
+                            </entryLink>
+                <entryLink id="c984-6aa0-de21-f6a2" name="Twin-linked Volkite Culverin" hidden="false" collective="false" import="true" targetId="eb0b-f445-05c8-c9b8" type="selectionEntry">
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9f0f-aaf4-73f6-e7a5"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                              </costs>
+                            </entryLink>
+                <entryLink id="e679-2212-7e54-eecd" name="Twin-Linked Kheres Assault Cannon" hidden="false" collective="false" import="true" targetId="fe77-2e74-160d-c7af" type="selectionEntry">
+                              <modifiers>
+                                <modifier type="set" field="name" value="Twin-Linked Kheres Assault Cannon"/>
+                              </modifiers>
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="71a1-7b1b-9eec-fd39"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                              </costs>
+                            </entryLink>
+                <entryLink id="71b5-24d9-e0ac-9d37" name="Cyclone Missile Launcher (with Frag, Krak, and Flak missiles)" hidden="false" collective="false" import="true" targetId="3e5a-ad5d-4607-7489" type="selectionEntry">
+                              <modifiers>
+                                <modifier type="set" field="name" value="Cyclone Missile Launcher (with Frag, Krak, and Flak missiles)"/>
+                              </modifiers>
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="892e-2484-a88b-1b60"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                              </costs>
+                            </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -19753,61 +19995,30 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c36e-a027-bf3a-57d4"/>
                   </constraints>
                 </entryLink>
-                <entryLink id="d57f-0d14-7b54-0ef8" name="Turret Mounted Chem Cannon" hidden="false" collective="false" import="true" targetId="f39a-15b1-2508-4eee" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Chem Cannon"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5e93-b6f9-f9ee-8b0e"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="beab-82ab-c404-7908" name="Turret Mounted Melta Cannon" hidden="false" collective="false" import="true" targetId="7a16-0e23-c633-c668" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Melta Cannon"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3bd5-e791-16d8-42b7"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="21c5-4d41-f1d9-6b23" name="Hull (Front) Mounted Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Hull (Front) Mounted Heavy Bolter"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c465-e719-88b7-6b77"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="e5da-e81a-f607-35aa" name="Hull (Front) Mounted Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Hull (Front) Mounted Multi-Laser"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3b67-c06a-596b-e3bb"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="2d24-fbe1-0ff7-c4ae" name="Hull (Front) Mounted Multi-Melta" hidden="false" collective="false" import="true" targetId="9332-3834-cf3a-56b4" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Hull (Front) Mounted Multi-Melta"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="351d-a7e0-fd46-566c"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </costs>
-                </entryLink>
+                <entryLink id="0790-f3de-af8f-7747" name="Turret Mounted Chem Cannon" hidden="false" collective="false" import="true" targetId="f39a-15b1-2508-4eee" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Turret Mounted Chem Cannon"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e5d0-ffeb-147e-f1fd"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                  </costs>
+                                </entryLink>
+
+                <entryLink id="4418-d850-736b-1e96" name="Turret Mounted Melta Cannon" hidden="false" collective="false" import="true" targetId="7a16-0e23-c633-c668" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Turret Mounted Melta Cannon"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a0af-1638-e59c-e3c9"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                                  </costs>
+                                </entryLink>
+
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="e651-2592-3747-869e" name="Exchange Hull (Front) Mounted Heavy Flamer" hidden="false" collective="false" import="true" defaultSelectionEntryId="c1fd-ed14-3b13-9f01">
@@ -19824,28 +20035,42 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="95e9-919c-4e87-feef"/>
                   </constraints>
                 </entryLink>
-                <entryLink id="8172-993f-495c-3f90" name="Turret Mounted Chem Cannon" hidden="false" collective="false" import="true" targetId="f39a-15b1-2508-4eee" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Chem Cannon"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="14af-c65d-1be5-a0e6"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="c8a1-650d-a63f-60db" name="Turret Mounted Melta Cannon" hidden="false" collective="false" import="true" targetId="7a16-0e23-c633-c668" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Melta Cannon"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="66ab-002d-c640-2c3a"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
-                </entryLink>
+                <entryLink id="5665-7a9e-065c-151a" name="Hull (Front) Mounted Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Hull (Front) Mounted Heavy Bolter"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0e42-d8ca-0e8c-ac29"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                                  </costs>
+                                </entryLink>
+
+                <entryLink id="5b65-5d8a-37c8-c1ff" name="Hull (Front) Mounted Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Hull (Front) Mounted Multi-Laser"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5110-af66-8227-1c72"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                                  </costs>
+                                </entryLink>
+
+                <entryLink id="be55-3c70-a181-7465" name="Hull (Front) Mounted Multi-Melta" hidden="false" collective="false" import="true" targetId="9332-3834-cf3a-56b4" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Hull (Front) Mounted Multi-Melta"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="eb72-3b95-376d-5bab"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                  </costs>
+                                </entryLink>
+
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="7e61-3028-f0fd-3200" name="Any Auxilia Hellhound may select one of the following options:" hidden="false" collective="false" import="true">
@@ -20280,34 +20505,90 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup id="d504-71f8-346e-468a" name="Exchange Three Centreline Mounted Twin-Linked Lascannons" hidden="false" collective="false" import="true" defaultSelectionEntryId="5527-0405-e1bf-d2a7">
+            <selectionEntryGroup id="d504-71f8-346e-468a" name="May exchange up to two Centreline Mounted Twin-Linked Lascannons, each for Two Hull (Front) Mounted Hellstrike Missiles" hidden="false" collective="false" import="true" defaultSelectionEntryId="5f14-f72b-9abc-f1bb">
+            <constraints>
+              <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3470-998b-4a61-93e2"/>
+              <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="741b-9a74-2fdc-667e"/>
+            </constraints>
+            <selectionEntries>
+            <selectionEntry id="5f14-f72b-9abc-f1bb" name="Three Centreline Mounted Twin-Linked Lascannons" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="171">
+            <constraints>
+              <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="48e9-e340-889b-1d86"/>
+            </constraints>
+            <entryLinks>
+            <entryLink id="6bef-bb10-5452-0969" name="Centreline Mounted Twin-Linked Lascannon" hidden="false" collective="false" import="true" targetId="3adf-7150-9ee6-b2de" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" field="name" value="Centreline Mounted Twin-Linked Lascannon"/>
+              </modifiers>
               <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="39f4-9f20-bb80-a32f"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f1b4-68c1-fc5b-2aef"/>
+                <constraint type="min" value="3" field="selections" scope="parent" shared="true" id="7b08-ce9a-4b72-d187"/>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="1cfd-0926-14dd-1316"/>
               </constraints>
-              <entryLinks>
-                <entryLink id="5527-0405-e1bf-d2a7" name="Three Centreline Mounted Twin-Linked Lascannons" hidden="false" collective="false" import="true" targetId="3adf-7150-9ee6-b2de" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Three Centreline Mounted Twin-Linked Lascannons"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="74ad-e9a0-7582-850f"/>
-                  </constraints>
-                </entryLink>
-                <entryLink id="07f4-2a51-db15-932e" name="Two Hull (Front) Mounted Hellstrike Missiles" hidden="false" collective="false" import="true" targetId="5e24-bdca-a89c-0f40" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Two Hull (Front) Mounted Hellstrike Missiles"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="71f2-a5ba-4ce7-87e3"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
+            </entryLink>
+            </entryLinks>
+            <costs>
+              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+            </costs>
+            </selectionEntry>
+            <selectionEntry id="d295-f2e3-d0df-b09f" name="Two Centreline Mounted Twin-Linked Lascannons and Two Hull (Front) Mounted Hellstrike Missiles" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="171">
+            <constraints>
+              <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="eada-87a0-5bb5-c112"/>
+            </constraints>
+            <entryLinks>
+            <entryLink id="af75-646d-ce6e-da6f" name="Centreline Mounted Twin-Linked Lascannon" hidden="false" collective="false" import="true" targetId="3adf-7150-9ee6-b2de" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" field="name" value="Centreline Mounted Twin-Linked Lascannon"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="77d6-833c-93f4-44dc"/>
+                <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="f56a-13bb-1b7c-dfbb"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="314d-731e-b815-ce69" name="Hull (Front) Mounted Hellstrike Missile" hidden="false" collective="false" import="true" targetId="5e24-bdca-a89c-0f40" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" field="name" value="Hull (Front) Mounted Hellstrike Missile"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="d525-e7fb-3f55-ac23"/>
+                <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="bff0-6b3a-4521-ac52"/>
+              </constraints>
+            </entryLink>
+            </entryLinks>
+            <costs>
+              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+            </costs>
+            </selectionEntry>
+            <selectionEntry id="bfa2-9f61-9409-7de4" name="One Centreline Mounted Twin-Linked Lascannon and Four Hull (Front) Mounted Hellstrike Missiles" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="171">
+            <constraints>
+              <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a415-3f8d-f937-7d51"/>
+            </constraints>
+            <entryLinks>
+            <entryLink id="de6f-72f2-7c59-d18d" name="Centreline Mounted Twin-Linked Lascannon" hidden="false" collective="false" import="true" targetId="3adf-7150-9ee6-b2de" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" field="name" value="Centreline Mounted Twin-Linked Lascannon"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3aeb-3d3f-d95a-9358"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d44a-5f10-eb1b-85b6"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="63bd-e89b-e62a-e758" name="Hull (Front) Mounted Hellstrike Missile" hidden="false" collective="false" import="true" targetId="5e24-bdca-a89c-0f40" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" field="name" value="Hull (Front) Mounted Hellstrike Missile"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="4" field="selections" scope="parent" shared="true" id="6ea4-e3db-56b4-6448"/>
+                <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="887d-f720-b239-2bb2"/>
+              </constraints>
+            </entryLink>
+            </entryLinks>
+            <costs>
+              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+            </costs>
+            </selectionEntry>
+            </selectionEntries>
             </selectionEntryGroup>
-            <selectionEntryGroup id="a12b-b775-1611-e3e9" name="Any Auxilia Kelaino may select one of the following options:" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="a12b-b775-1611-e3e9" name="Any Auxilia Aello may select one of the following options:" hidden="false" collective="false" import="true">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="505d-c105-696a-e01f"/>
               </constraints>
@@ -20869,9 +21150,9 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
                   </costs>
                 </entryLink>
-                <entryLink id="c784-aed5-732c-c479" name="Centerline Mounted Subjugator Cannon" hidden="false" collective="false" import="true" targetId="1260-7ccf-8038-a1e5" type="selectionEntry">
+                <entryLink id="c784-aed5-732c-c479" name="Centreline Mounted Subjugator Cannon (replaces Turret Mounted Praetorian Battle Cannon and Kheres Assault Cannon)" hidden="false" collective="false" import="true" targetId="1260-7ccf-8038-a1e5" type="selectionEntry">
                   <modifiers>
-                    <modifier type="set" field="name" value="Centerline Mounted Subjugator Cannon"/>
+                    <modifier type="set" field="name" value="Centreline Mounted Subjugator Cannon (replaces Turret Mounted Praetorian Battle Cannon and Kheres Assault Cannon)"/>
                   </modifiers>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e71d-bd14-89da-e7a3"/>
@@ -20883,6 +21164,10 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="0a4e-100e-d0cf-33d0" name="Exchange Turret Mounted Praetorian Battle Cannon" hidden="false" collective="false" import="true" defaultSelectionEntryId="e064-2a3c-25de-1ff7">
+              <modifiers>
+                <modifier type="set" value="0" field="8fd5-723d-dec0-415b"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="1260-7ccf-8038-a1e5" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+                <modifier type="set" value="0" field="720c-5558-83e9-b55e"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="1260-7ccf-8038-a1e5" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8fd5-723d-dec0-415b"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="720c-5558-83e9-b55e"/>
@@ -20961,6 +21246,9 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="d322-971a-439b-f26f" name="Any Auxilia Praetorian Heavy Tank which is not equipped with a Subjug…" hidden="false" collective="false" import="true">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="1260-7ccf-8038-a1e5" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b907-dd16-b2b5-4ea4"/>
               </constraints>
@@ -22050,6 +22338,10 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
       </costs>
     </selectionEntry>
     <selectionEntry id="9d1a-36bf-72d0-d931" name="Auxilia Carnodon Tercio" hidden="false" collective="false" import="true" type="unit" publicationId="5fa0-2616-c308-4727" page="165">
+      <infoLinks>
+        <infoLink id="c459-6492-2d5a-9269" name="Tercio" hidden="false" targetId="6516-f81d-457b-a2cc" type="rule"/>
+        <infoLink id="e7c0-0a74-aeb0-5543" name="Solar Auxilia Command Tank" hidden="false" targetId="bf74-20ed-ddc9-8ea1" type="rule"/>
+      </infoLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <conditions>
@@ -23044,6 +23336,7 @@ The 2nd bullet point about Veletaris Assault Squadrons getting Outflank is not i
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="true" field="hidden"><conditions><condition type="equalTo" value="0" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
           </modifiers>
         </selectionEntry>
         <selectionEntry id="1984-e02d-0167-9460" name="Echoes of Lost Glory" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="122">
@@ -23104,6 +23397,7 @@ The 2nd bullet point about Veletaris Assault Squadrons getting Outflank is not i
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="true" field="hidden"><conditions><condition type="notInstanceOf" value="0" field="selections" scope="force" childId="d4f2-6da5-b6de-06ec" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></modifier>
           </modifiers>
         </selectionEntry>
         <selectionEntry id="cb45-6b5c-1ceb-68bd" name="Linebreaker Pattern Cohorts" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="122">
@@ -23184,6 +23478,7 @@ The 2nd bullet point about Veletaris Assault Squadrons getting Outflank is not i
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="true" field="hidden"><conditions><condition type="instanceOf" value="0" field="selections" scope="force" childId="d4f2-6da5-b6de-06ec" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></modifier>
           </modifiers>
         </selectionEntry>
       </selectionEntries>

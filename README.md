@@ -48,6 +48,8 @@ Changes from Second Edition:
 - Legion Rhino Advancer (Liber Panoptica Units toggle) added as a dedicated transport for the Legion units that could take a Rhino but not the Advancer: Iron Revenants, Infernus Strike-Clade Squad, Red-Marked Squad
 - Liber Panoptica Rites of War fixed: legion rites (The Iron Without, Bolt From Blue Skies, The Gates of Hel, The Red Marked, Rukal Breacher Battalion) now only show for their own legion, and all eight Panoptica rites need the Expanded Rites toggle. Allegiance and allied-detachment limits from the book are applied. Rule text for the five legion rites corrected from Liber Centura v1.6 (it had picked up the wrong section), and Shifting Tides moved from Storm-Lance Tumen to Tactica Obliqua
 - Removed the six draft Rites of War made from 3rd edition extra detachments (Planetfall Speartip, Storm Battery, Veteran Cadre, Maelstrom Sentry Battery, Apothecarion Delegation, Linebreaker Echelon). Kept on the 3e-detachment-extras branch
+- Liber Panoptica content rechecked against Liber Centura v1.6, Imperatus v1.2 and Ingenium v1.3: Traitor/Loyalist-only units and upgrades now respect allegiance (e.g. Possessed Legionnaires are Traitor-only), wrong force org slots, empty wargear, missing or truncated rules, merged or mispriced options and missing Warlord Traits fixed. Details in LIBER_PANOPTICA_IMPORT.md
+- TODO: Army of Dark Compliance (Liber Imperatus page 194) still needs adding. It mixes Legiones Astartes and Imperialis Militia units in one Traitor Primary Detachment, so it needs its own catalogue(s) and force type
 
 ### Mechanicum/Titan Legions
 - Added Galvanic rifle from 40k to Secutarii Peltasts so Regular rangers can be proxied in, Radium Jazzail also added

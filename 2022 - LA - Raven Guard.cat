@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="d21e-9c80-a7f8-728c" name="LA - XIX: Raven Guard" revision="52" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="d21e-9c80-a7f8-728c" name="LA - XIX: Raven Guard" revision="53" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="84cc-e59c-174e-fb25" name="Mor Deythan Squad" hidden="false" collective="false" import="false" targetId="c268-08ac-5b90-d034" type="selectionEntry">
       <categoryLinks>
@@ -3111,7 +3111,7 @@
       </modifiers>
       <categoryLinks>
         <categoryLink id="4027-155d-32f6-2aa0" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <categoryLink id="86ec-fc99-0e40-386e" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+        <categoryLink id="86ec-fc99-0e40-386e" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="539f-473c-8c90-1591" name="Veteran Assault Squad" hidden="false" collective="false" import="true" targetId="9610-7f5e-00aa-54d2" type="selectionEntry">
@@ -4366,6 +4366,9 @@ Corvus Corax may still Run on a turn when the Korvidine Pinions have been activa
       </costs>
     </selectionEntry>
     <selectionEntry id="5d1d-8348-ed95-d366" name="Deliverers Squad" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="roster" childId="ca59-b2ee-312b-97d6" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions></modifier>
+      </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a825-305b-4c29-19a3" type="max"/>
       </constraints>
@@ -4683,7 +4686,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
       </modifiers>
       <infoLinks>
         <infoLink id="fe2e-7a06-6db9-34dc" name="Legiones Astartes (Raven Guard)" hidden="false" targetId="9924-9434-baa1-0894" type="rule"/>
-        <infoLink id="d348-c28f-5478-ca4c" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="d348-c28f-5478-ca4c" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="40fb-b817-3e75-f046" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="433e-7f40-01a7-e2c5" name="Shrouded (4+)" hidden="false" targetId="10c3-fdb0-089f-ca65" type="rule">
           <modifiers>
@@ -4788,7 +4791,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="35de-31c5-c08a-2ac3" name="Two Paragon Blades and a Corvid Pattern Jump Pack:" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="35de-31c5-c08a-2ac3" name="Two Paragon Blades and a Corvid Pattern Jump Pack" hidden="false" collective="false" import="true" type="upgrade">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9cf0-1eec-c886-b9c0"/>
                   </constraints>
@@ -4845,10 +4848,20 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="23ea-f593-2627-344d" name="Warlord: No Witnesses" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="205">
+          <description>If chosen as the army's Warlord, Navar Hef automatically has No Witnesses as his Warlord Trait and may not select any other Warlord Trait. Navar Hef and any model in a unit he is part of that has the Legiones Astartes (Raven Guard) special rule gain +1 to their Weapon Skill Characteristic on any turn in which they make a successful charge which is not Disordered. In addition, an army with Navar Hef as its Warlord may make an additional Reaction during their opponent’s Assault phase as long as Navar Hef has not been removed as a casualty.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="fc80-3cf1-5f81-8d3a" name="Legiones Astartes (Raven Guard)" hidden="false" targetId="9924-9434-baa1-0894" type="rule"/>
-        <infoLink id="54f9-489d-5e96-bf0e" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="54f9-489d-5e96-bf0e" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="c752-280b-c112-f8cc" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="3314-f02d-7a5c-91a7" name="Fearless" hidden="false" targetId="b48c-d7e1-2a83-2f5b" type="rule"/>
         <infoLink id="a446-dada-5e12-5d23" name="Fleet (1)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
@@ -4862,6 +4875,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
           </modifiers>
         </infoLink>
         <infoLink id="8d53-7b81-6f2c-ade5" name="Raptor Lieutenant" hidden="false" targetId="386c-8325-a134-2305" type="rule"/>
+        <infoLink id="168e-ec92-712f-8ec9" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="bb1c-fbfe-48f7-bbcb" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5018,6 +5032,16 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cd0e-2637-3f8b-55b1"/>
               </constraints>
             </entryLink>
+            <entryLink id="ed12-26e1-c697-69cc" name="Bolter" hidden="false" collective="false" import="true" targetId="1ade-0c02-5612-252b" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="0" field="da50-f46d-f3f3-a1be"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+                <modifier type="set" value="0" field="14d6-639d-4423-ea2c"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="da50-f46d-f3f3-a1be"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="14d6-639d-4423-ea2c"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup id="2dcd-fcb1-80f3-4938" name="Exchange Chainsword" hidden="false" collective="false" import="true" defaultSelectionEntryId="4df6-9362-632f-6a30">
@@ -5055,7 +5079,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
-                <entryLink id="8138-d184-e939-97b8" name="Two Raven's Talons" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
+                <entryLink id="8138-d184-e939-97b8" name="Two Raven's Talons (replaces Bolter and Chainsword)" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Two Raven's Talons"/>
                   </modifiers>
@@ -5200,6 +5224,16 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f74a-4dcd-db2d-87b9"/>
               </constraints>
             </entryLink>
+            <entryLink id="55c8-b42c-a81c-849e" name="Bolter" hidden="false" collective="false" import="true" targetId="1ade-0c02-5612-252b" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="0" field="7d0b-b574-93d3-0ff9"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+                <modifier type="set" value="0" field="c9b3-6035-5e50-685d"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7d0b-b574-93d3-0ff9"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c9b3-6035-5e50-685d"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup id="89b7-db75-924b-4249" name="Exchange Chainsword" hidden="false" collective="false" import="true" defaultSelectionEntryId="0505-7225-3d24-724c">
@@ -5237,7 +5271,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
-                <entryLink id="4af1-9f91-9b96-7421" name="Two Raven's Talons" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
+                <entryLink id="4af1-9f91-9b96-7421" name="Two Raven's Talons (replaces Bolter and Chainsword)" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Two Raven's Talons"/>
                   </modifiers>
@@ -5433,6 +5467,11 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="69d4-9b95-a354-bf85" name="Legiones Astartes (Raven Guard)" hidden="false" targetId="9924-9434-baa1-0894" type="rule"/>
@@ -5448,6 +5487,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
             <modifier type="set" field="name" value="Feel No Pain (5+)"/>
           </modifiers>
         </infoLink>
+        <infoLink id="34f2-d6e8-30d5-4cd9" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="2713-427a-e6e9-ca6d" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5505,6 +5545,16 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5464-826b-eb37-8c26"/>
               </constraints>
             </entryLink>
+            <entryLink id="ebc5-7b8b-a336-83a3" name="Raptor Claws" hidden="false" collective="false" import="true" targetId="1423-f7ff-f29f-f2f8" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="0" field="21a4-68fd-113b-59f2"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+                <modifier type="set" value="0" field="649d-045f-0530-9363"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="21a4-68fd-113b-59f2"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="649d-045f-0530-9363"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup id="4133-60a3-0d43-9e7b" name="Exchange Bolter" hidden="false" collective="false" import="true" defaultSelectionEntryId="7207-e619-a92f-8834">
@@ -5526,7 +5576,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
                   </costs>
                 </entryLink>
-                <entryLink id="7ae1-afc9-6241-b706" name="Two Raven's Talons" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
+                <entryLink id="7ae1-afc9-6241-b706" name="Two Raven's Talons (replaces Bolter and Raptor Claws)" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Two Raven's Talons"/>
                   </modifiers>
@@ -5634,7 +5684,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
                   </costs>
                 </entryLink>
-                <entryLink id="2828-db33-c475-2c15" name="Two Raven's Talons" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
+                <entryLink id="2828-db33-c475-2c15" name="Two Raven's Talons (replaces Bolter and Raptor Claws)" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Two Raven's Talons"/>
                   </modifiers>
@@ -5691,6 +5741,50 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
+            <selectionEntryGroup id="6bc4-c827-358a-79ef" name="Exchange Raptor Claws" hidden="false" collective="false" import="true" defaultSelectionEntryId="ec96-3073-2b9e-7dec">
+              <modifiers>
+                <modifier type="set" value="0" field="47bc-3822-584e-451f"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+                <modifier type="set" value="0" field="a7f7-270c-1895-3f77"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="47bc-3822-584e-451f"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a7f7-270c-1895-3f77"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="ec96-3073-2b9e-7dec" name="Raptor Claws" hidden="false" collective="false" import="true" targetId="1423-f7ff-f29f-f2f8" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3770-d761-64f0-8ca9"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="4cb2-62ae-42e4-1966" name="Power Weapon" hidden="false" collective="false" import="true" targetId="8d9c-9f80-c0fd-adcf" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0874-14a5-da10-a9b3"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="7445-c4bd-eb10-df57" name="One Raven&apos;s Talon" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="One Raven&apos;s Talon"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1249-4f73-6dce-9b71"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ab29-7e84-a6f5-bb4e" name="Power Fist" hidden="false" collective="false" import="true" targetId="768d-b89b-7328-d749" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="df16-f4dd-8e86-dd16"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
           </selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -5740,6 +5834,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="roster" childId="5d1d-8348-ed95-d366" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions></modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="a014-d269-6221-bfc2" name="Legiones Astartes (Raven Guard)" hidden="false" targetId="9924-9434-baa1-0894" type="rule"/>
@@ -5750,7 +5845,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
             <modifier type="set" field="name" value="Bulky (2)"/>
           </modifiers>
         </infoLink>
-        <infoLink id="7a55-f82a-14cd-7377" name="Corax's Shame" hidden="false" targetId="0cb9-716f-2a51-8735" type="rule"/>
+        <infoLink id="7a55-f82a-14cd-7377" name="Corax's Shame" hidden="false" targetId="e61b-37aa-0364-68da" type="rule"/>
         <infoLink id="b51d-f957-6f18-f355" name="Deep Strike" hidden="false" targetId="f1e1-986f-c783-ca9e" type="rule"/>
       </infoLinks>
       <categoryLinks>
@@ -5821,7 +5916,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
-                <entryLink id="a198-5e87-254c-d445" name="Two Raven's Talons" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
+                <entryLink id="a198-5e87-254c-d445" name="Two Raven's Talons (replaces Combi-Bolter and Power Weapon)" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Two Raven's Talons"/>
                   </modifiers>
@@ -5835,6 +5930,10 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="229f-73b6-91fa-4b28" name="Exchange Combi-Bolter" hidden="false" collective="false" import="true" defaultSelectionEntryId="6490-be32-b8b7-0c81">
+              <modifiers>
+                <modifier type="set" value="0" field="6556-3894-6df9-f8f5"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+                <modifier type="set" value="0" field="7844-622f-5865-ff84"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6556-3894-6df9-f8f5"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7844-622f-5865-ff84"/>
@@ -5933,7 +6032,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
-                <entryLink id="6333-60ac-efc8-2d68" name="Two Raven's Talons" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
+                <entryLink id="6333-60ac-efc8-2d68" name="Two Raven's Talons (replaces Combi-Bolter and Power Weapon)" hidden="false" collective="false" import="true" targetId="09d8-64f5-1936-e8ab" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Two Raven's Talons"/>
                   </modifiers>
@@ -5947,6 +6046,10 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="1171-92cb-bb24-36ee" name="Exchange Combi-Bolter" hidden="false" collective="false" import="true" defaultSelectionEntryId="2f10-2514-037d-8fdc">
+              <modifiers>
+                <modifier type="set" value="0" field="374a-f625-39ff-e317"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+                <modifier type="set" value="0" field="cb95-ac5f-9621-2e28"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="09d8-64f5-1936-e8ab" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="374a-f625-39ff-e317"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb95-ac5f-9621-2e28"/>
@@ -6133,6 +6236,20 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="225"/>
       </costs>
     </selectionEntry>
+    <selectionEntry id="1423-f7ff-f29f-f2f8" name="Raptor Claws" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="207">
+      <profiles>
+        <profile id="fc1b-428c-0bab-cfc6" name="Raptor Claws" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" publicationId="af7e-f582-e97c-b5e5" page="207">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist Weapon, Breaching (5+)</characteristic>
+          </characteristics>
+        </profile>
+    
+      </profiles>
+    </selectionEntry>
+
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup id="d1aa-12d3-aee7-e709" name="Deliverer Ranged Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="265b-6415-da86-a271">
