@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" name="BlackJack AoD" revision="20" battleScribeVersion="2.03" type="gameSystem">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" name="BlackJack AoD" revision="21" battleScribeVersion="2.03" type="gameSystem">
   <publications>
     <publication name="Github" hidden="false" id="4ccbb79d-4a99-4828-af69-e600b4c38743" publisherUrl="https://github.com/Blackjack-AoD/NRData" shortName="Blackjack-AoD/NRData"/>
     <publication id="e77a-823a-da94-16b9" name="Warhammer: The Horus Heresy - Age of Darkness Rulebook" shortName="Main Rules" publicationDate="June 2022"/>
@@ -19707,7 +19707,19 @@ Detachment.
           </constraints>
           <rules>
             <rule id="6ac1-5e6f-c32e-c8b3" name="Breacher Spearhead" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="64">
-              <description>Void combat and hive warfare share much in common; they are both often a brutal and claustrophobic affair, where dim lighting and tight corridors render only a blunt-force attack effective. Into such battle-zones are Legion Breacher Spearheads deployed; ranks of shields and heavily armoured troops rendered impervious to most forms of harm as they stride the darkened walkways… Effects ● Any model with a Boarding Shield which is in base-to-base contact with at least one other friendly model from the same unit gains +1 to their Invulnerable Save provided by a Boarding Shield, to a maximum of 4+. ● Legion Tactical Support Squads may be equipped with Boarding Shields for +5 points per model. (If this upgrade is selected, the whole squad must be so upgraded). Any units upgraded in this manner gain the Heavy Sub-type. ● Legion Veteran Squads may be equipped with Boarding Shields for +5 points per model. (If this upgrade is selected, the whole squad must be so upgraded). Any units upgraded in this manner gain the Heavy Sub-type. ● Any unit with the Infantry (Heavy) sub-type gains the Relentless Special Rule. ● Any unit with the Infantry (Heavy) sub-type equipped with Boarding Shields gains the Heart of the Legion Special Rule. Limitations ● Units composed entirely of the Infantry (Heavy) sub-type and equipped with Boarding Shields must be taken as Compulsory Troops choices for a Detachment using this Rite of War (note that this does not override the Support Squad Special Rule). ● The Detachment must include an Independent Character equipped with a Boarding Shield as its Warlord. ● An army whose Primary Detachment is using this Rite of War may not select any units equipped with any type of Jump or Jet Pack, or any type of Bike or Jetbike. ● This Detachment must contain more Infantry units with the (Heavy) sub-type than Infantry units without the (Heavy) Sub-type. ● An Allied Detachment may not use this Rite of War. ● A Detachment using this Rite of War may not select any Fortification choices.</description>
+              <description>Effects
+• Any model with a Boarding Shield which is in base-to-base contact with at least one other friendly model from the same unit gains +1 to their Invulnerable Save provided by a Boarding Shield, to a maximum of 4+.
+• Legion Tactical Support Squads may be equipped with Boarding Shields for +5 points per model. (If this upgrade is selected, the whole squad must be so upgraded). Any units upgraded in this manner gain the Heavy Sub-type.
+• Legion Veteran Squads may be equipped with Boarding Shields for +5 points per model. (If this upgrade is selected, the whole squad must be so upgraded). Any units upgraded in this manner gain the Heavy Sub-type.
+• Any unit with the Infantry (Heavy) sub-type gains the Relentless Special Rule.
+• Any unit with the Infantry (Heavy) sub-type equipped with Boarding Shields gains the Heart of the Legion Special Rule.
+Limitations
+• Units composed entirely of the Infantry (Heavy) sub-type and equipped with Boarding Shields must be taken as Compulsory Troops choices for a Detachment using this Rite of War (note that this does not override the Support Squad Special Rule).
+• The Detachment must include an Independent Character equipped with a Boarding Shield as its Warlord.
+• An army whose Primary Detachment is using this Rite of War may not select any units equipped with any type of Jump or Jet Pack, or any type of Bike or Jetbike.
+• This Detachment must contain more Infantry units with the (Heavy) sub-type than Infantry units without the (Heavy) Sub-type.
+• An Allied Detachment may not use this Rite of War.
+• A Detachment using this Rite of War may not select any Fortification choices.</description>
             </rule>
           </rules>
           <costs>
@@ -19737,7 +19749,20 @@ Detachment.
           </constraints>
           <rules>
             <rule id="e8fe-382d-3dfa-dd28" name="Tactica Obliqua" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="64">
-              <description>The Tactica Obliqua was a late addition to the Legiones Astartes ways of waging war, and represented a shift in how companies and their support elements were arranged to better allow the Legions to counter threats in an evolving manner on the battlefield. The brainchild of Roboute Guilliman, the Tactica Obliqua was the first true representation of what would evolve into the Codex Astartes’ designs for battle companies – and once witnessed in battle, none could deny its ability to change the tides of battle in favour of the Legions – though few outside of the Legions which remained Loyal to Terra adopted its use. Effects ● A Detachment using this Rite of War gains access to the Shifting Tides Special Rule. ● Legion Veteran Squads and Legion Veteran Assault Squads may benefit from any of the Doctrines provided by the Shifting Tides Special Rule – in the case of the Tactical Advance Doctrine, gaining the Heart of the Legion Special Rule (but not the range increase) for the turn in which it is active. Limitations ● A Detachment using this Rite of War must select at least two Legion Tactical Squads, and these squads must be used to fill its Compulsory Troops Slots. These squads must be at their maximum unit size. ● A Detachment using this Rite of War must select at least one Legion Assault Squad or Legion Despoiler Squad. ● A Detachment using this Rite of War must select at least one Legion Heavy Support Squad. ● This Rite of War may only be selected by a Detachment with the Loyalist Allegiance. ● This Rite of War may only be selected by a Primary Detachment. Shifting Tides At the start of your turn, you may activate one of the following doctrines. These last until the start of your next turn. You may not select the same doctrine more than once per game, and may only activate one doctrine per turn. Ranged Devastation All Legion Tactical Support Squads and Legion Heavy Support Squads gain +1BS and the Split Fire Special Rule until the start of your next turn. Vicious Assault All Legion Assault Squads, Legion Assault Support Squads, and Legion Despoiler Squads gain +1WS and the Furious Charge (1) Special Rule until the start of your next turn. Tactical Advance All Legion Tactical Squads increase the range of their Heart of the Legion Special Rule from 6” to 12”, and gain the Relentless Special Rule, until the start of your next turn.</description>
+              <description>Effects
+• A Detachment using this Rite of War gains access to the Shifting Tides Special Rule.
+• Legion Veteran Squads and Legion Veteran Assault Squads may benefit from any of the Doctrines provided by the Shifting Tides Special Rule – in the case of the Tactical Advance Doctrine, gaining the Heart of the Legion Special Rule (but not the range increase) for the turn in which it is active.
+Limitations
+• A Detachment using this Rite of War must select at least two Legion Tactical Squads, and these squads must be used to fill its Compulsory Troops Slots. These squads must be at their maximum unit size.
+• A Detachment using this Rite of War must select at least one Legion Assault Squad or Legion Despoiler Squad.
+• A Detachment using this Rite of War must select at least one Legion Heavy Support Squad.
+• This Rite of War may only be selected by a Detachment with the Loyalist Allegiance.
+• This Rite of War may only be selected by a Primary Detachment.
+Shifting Tides
+At the start of your turn, you may activate one of the following doctrines. These last until the start of your next turn. You may not select the same doctrine more than once per game, and may only activate one doctrine per turn.
+• Ranged Devastation: All Legion Tactical Support Squads and Legion Heavy Support Squads gain +1BS and the Split Fire Special Rule until the start of your next turn.
+• Vicious Assault: All Legion Assault Squads, Legion Assault Support Squads, and Legion Despoiler Squads gain +1WS and the Furious Charge (1) Special Rule until the start of your next turn.
+• Tactical Advance: All Legion Tactical Squads increase the range of their Heart of the Legion Special Rule from 6” to 12”, and gain the Relentless Special Rule, until the start of your next turn.</description>
             </rule>
           </rules>
           <costs>
@@ -19768,7 +19793,18 @@ Detachment.
           </constraints>
           <rules>
             <rule id="3a00-9c30-07af-2fc5" name="Storm-Lance Tumen" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="64">
-              <description>Particularly favoured by the White Scars, but common enough a tactic to be recognised in almost every legion, the Storm-Lance Tumen was a formation that hearkened back to the elder days of Terra, when the great horse-back clans ruled the steppe. Massed waves of bikes crash into the enemy with the devastating raw speed of a cavalry charge, and the ground itself would shake with the roar of throaty engines. Effects ● Legion Outrider Squadrons and Legion Spatha Attack Bike Squadrons may be taken as Troops choices in a Detachment using this Rite of War. ● Any Legion Outrider Squadrons taken as Troops choices gain the Line Sub-type. ● Any model equipped with a Legion Spatha Attack Bike gains the Hammer of Wrath (2) Special Rule. ● Legion Hussar Squadrons taken in a Detachment using this Rite of War gain the Scout Special Rule. Limitations ● Your Warlord must be equipped with a Legion Spatha Combat Bike. ● Models with the Vehicle Unit Type included in a Detachment using this Rite of War must have one of the following Unit Sub-types: Flyer, Fast, or Skimmer. ● All units in a Detachment using this Rite of War composed entirely of models with the Infantry Unit Type must begin the battle Embarked upon a model with both the Flyer and Transport Sub-types. ● A Detachment using this Rite of War may not include any models with the Dreadnought or Automata Unit Type. ● An Allied Detachment may not use this Rite of War. ● A Detachment using this Rite of War may not select any Fortification choices.</description>
+              <description>Effects
+• Legion Outrider Squadrons and Legion Spatha Attack Bike Squadrons may be taken as Troops choices in a Detachment using this Rite of War.
+• Any Legion Outrider Squadrons taken as Troops choices gain the Line Sub-type.
+• Any model equipped with a Legion Spatha Attack Bike gains the Hammer of Wrath (2) Special Rule.
+• Legion Hussar Squadrons taken in a Detachment using this Rite of War gain the Scout Special Rule.
+Limitations
+• Your Warlord must be equipped with a Legion Spatha Combat Bike.
+• Models with the Vehicle Unit Type included in a Detachment using this Rite of War must have one of the following Unit Sub-types: Flyer, Fast, or Skimmer.
+• All units in a Detachment using this Rite of War composed entirely of models with the Infantry Unit Type must begin the battle Embarked upon a model with both the Flyer and Transport Sub-types.
+• A Detachment using this Rite of War may not include any models with the Dreadnought or Automata Unit Type.
+• An Allied Detachment may not use this Rite of War.
+• A Detachment using this Rite of War may not select any Fortification choices.</description>
             </rule>
           </rules>
           <costs>
@@ -19798,7 +19834,15 @@ Detachment.
           </constraints>
           <rules>
             <rule id="5250-536a-74dd-a8a7" name="The Iron Without (IW)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="112">
-              <description>Representing the multitudinous survivors who remained loyal to Terra following both the decimation of the Iron Warriors Legion, and then the culls enacted by Perturabo following his declaration for the Warmaster Horus, a unique way of war was born among the survivors; The Iron Without. Representing a departure from the norm for the Iron Warriors involved, The Iron Without was so named because it relied on mobility and guile to outwit an enemy, to draw them into traps, pincer assaults, and counter-plays with which superior firepower could be used to crush them, even in the face of overwhelming numbers. First pioneered by Warsmith Barabas Dantioch during the Siege of the Schadenhold, this tactic would prove brutally useful against traitors of any stripe during the long wars of the heresy. Effects ● Legion Heavy Support Squads may be taken as non-Compulsory Troops choices in a Detachment using this Rite of War. ● Before the game begins, you must assign at least 3 Infantry or Cavalry units in a Detachment using this Rite of War to a Flanking Assault. Any models assigned in this way automatically gain the Outflank Special Rule. You cannot assign a Lord of War to a Flanking Assault in this way. ● All Infantry and Dreadnought units in a Detachment using this Rite of War gain the Hatred (Traitors) whilst within 18” of the Detachment’s Warlord. Limitations ● A Detachment using this Rite of War must include either a Warsmith, a Siege Breaker Consul, or Barabas Dantioch, and this model must be the army’s Warlord. ● A Detachment with this Rite of War may only take a single Fast Attack choice. ● This Rite of War may only be selected for Detachments with the Loyalist allegiance. ● Any models in a Detachment using this Rite of War may not be assigned to a Deep Strike Assault or a Subterranean Assault.</description>
+              <description>Effects
+• Legion Heavy Support Squads may be taken as non-Compulsory Troops choices in a Detachment using this Rite of War.
+• Before the game begins, you must assign at least 3 Infantry or Cavalry units in a Detachment using this Rite of War to a Flanking Assault. Any models assigned in this way automatically gain the Outflank Special Rule. You cannot assign a Lord of War to a Flanking Assault in this way.
+• All Infantry and Dreadnought units in a Detachment using this Rite of War gain the Hatred (Traitors) whilst within 18” of the Detachment’s Warlord.
+Limitations
+• A Detachment using this Rite of War must include either a Warsmith, a Siege Breaker Consul, or Barabas Dantioch, and this model must be the army’s Warlord.
+• A Detachment with this Rite of War may only take a single Fast Attack choice.
+• This Rite of War may only be selected for Detachments with the Loyalist allegiance.
+• Any models in a Detachment using this Rite of War may not be assigned to a Deep Strike Assault or a Subterranean Assault.</description>
             </rule>
           </rules>
           <costs>
@@ -19830,7 +19874,17 @@ Detachment.
           </constraints>
           <rules>
             <rule id="b3e3-f207-3678-36ad" name="Bolt From Blue Skies (WS)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="124">
-              <description>The image of the Zadyin Arga, calling down bolts of lightning from the Altak’s endless blue skies left an indelible mark on the psyche of many a member of the Ordu. This has directly influenced the tactics employed by a number of Khans, with their troops held out of sight, hidden away for long enough for the enemy to advance to the optimum position, before crashing down upon the unwitting foe. Their speed lends them greater strength and momentum, shots seem to hit harder and blows land with more surety. Any enemies not caught by the initial strike feel the creeping hand of their demise on their shoulder, as the Scars quickly change direction and hunt down those left alive. Effects ● All models in a Detachment using this Rite of War with the Legiones Astartes (White Scars) Special Rule may add +1” to their Charge distance if the unit they are in ends its move its maximum Movement distance from its starting position in the preceding Movement phase. ● All models in a Detachment using this Rite of War with the Legiones Astartes (White Scars) Special Rule may re-roll rolls of 1 to Wound and failed Armour Penetration rolls, if the unit ends its move its maximum Movement distance from its starting position in the preceding Movement phase. ● Legion Outrider Squadrons and Legion Sky-Hunter Squadrons may be selected as Troops choices in a Detachment using this Rite of War. ● Legion Outrider Squadrons and Legion Sky-Hunter Squadrons taken as Compulsory Troops gain the Line Unit Sub-Type in a Detachment using this Rite of War. ● All units with the Cavalry Unit Type and the Antigrav Unit Sub-type taken in a Detachment using this Rite of War gain the Shrouded (6+) Special Rule if they moved in the preceding Movement Phase. Limitations ● All units with the Independent Character Special Rule must take a Legion Scimitar Jetbike, Shamshir Jetbike, Sojutsu Pattern Voidbike, or Legion Spatha Combat Bike. ● If all units with the Cavalry Unit Type in a Detachment using this Rite of War are removed from play, your Opponent gains an additional +D3 Victory Points. ● You may only select Heavy Support or Lords of War choices if they have a Movement Characteristic of 16 or higher in a Detachment using this Rite of War. ● Legion Outrider Squadrons or Legion Sky-Hunter Squadrons must be selected as Compulsory Troops choices in a Detachment using this Rite of War.</description>
+              <description>Effects
+• All models in a Detachment using this Rite of War with the Legiones Astartes (White Scars) Special Rule may add +1” to their Charge distance if the unit they are in ends its move its maximum Movement distance from its starting position in the preceding Movement phase.
+• All models in a Detachment using this Rite of War with the Legiones Astartes (White Scars) Special Rule may re-roll rolls of 1 to Wound and failed Armour Penetration rolls, if the unit ends its move its maximum Movement distance from its starting position in the preceding Movement phase.
+• Legion Outrider Squadrons and Legion Sky-Hunter Squadrons may be selected as Troops choices in a Detachment using this Rite of War.
+• Legion Outrider Squadrons and Legion Sky-Hunter Squadrons taken as Compulsory Troops gain the Line Unit Sub-Type in a Detachment using this Rite of War.
+• All units with the Cavalry Unit Type and the Antigrav Unit Sub-type taken in a Detachment using this Rite of War gain the Shrouded (6+) Special Rule if they moved in the preceding Movement Phase.
+Limitations
+• All units with the Independent Character Special Rule must take a Legion Scimitar Jetbike, Shamshir Jetbike, Sojutsu Pattern Voidbike, or Legion Spatha Combat Bike.
+• If all units with the Cavalry Unit Type in a Detachment using this Rite of War are removed from play, your Opponent gains an additional +D3 Victory Points.
+• You may only select Heavy Support or Lords of War choices if they have a Movement Characteristic of 16 or higher in a Detachment using this Rite of War.
+• Legion Outrider Squadrons or Legion Sky-Hunter Squadrons must be selected as Compulsory Troops choices in a Detachment using this Rite of War.</description>
             </rule>
           </rules>
           <costs>
@@ -19861,7 +19915,17 @@ Detachment.
           </constraints>
           <rules>
             <rule id="97f3-5347-5f7e-f0ee" name="The Gates of Hel (IH)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="150">
-              <description>After the death of Ferrus Manus, some among his Legion saw his resistance to a wider supplanting of flesh with technology as one of the flaws that had allowed him to be destroyed by the Traitors; for the impetuous rage that led him to his death was born of flesh and that flesh had failed him. Thereafter, in the dark times that followed, some among the Iron Hands saw virtue in what had once been forbidden and, it is said, turned the keys to open The Gates of Hel. Effects ● Iron Revenants may be selected as Troops choices in a Detachment using this Rite of War. ● Iron Revenants taken as Compulsory Troops gain the Line Unit Sub-Type and the Heart of the Legion Special Rule in a Detachment using this Rite of War. ● Any unit with the Ghola Sub-type in a Detachment using this Rite of War that has at least a single model within 12” of a Legion Techmarine or a model with the Independent Character Special Rule as well as the Legiones Astartes (Iron Hands) Special Rule may re-roll Feel No Pain rolls of 1. ● Thallax Cohorts (see Liber Mechanicum) may be selected as non-compulsory Troops choices in an Detachment using this Rite of War. Limitations ● A Detachment using this Rite of War must include a model with the Keys of Hel upgrade, or Lord Crius, as the Warlord. ● A Detachment using this Rite of War may not include the Primarch Ferrus Manus. ● A Detachment using this Rite of War may not select an Allied Detachment. ● In a Detachment using this Rite of War, all Compulsory Troops must be Iron Revenants. ● A Detachment using this Rite of War may not select any Fortification choices.</description>
+              <description>Effects
+• Iron Revenants may be selected as Troops choices in a Detachment using this Rite of War.
+• Iron Revenants taken as Compulsory Troops gain the Line Unit Sub-Type and the Heart of the Legion Special Rule in a Detachment using this Rite of War.
+• Any unit with the Ghola Sub-type in a Detachment using this Rite of War that has at least a single model within 12” of a Legion Techmarine or a model with the Independent Character Special Rule as well as the Legiones Astartes (Iron Hands) Special Rule may re-roll Feel No Pain rolls of 1.
+• Thallax Cohorts (see Liber Mechanicum) may be selected as non-compulsory Troops choices in an Detachment using this Rite of War.
+Limitations
+• A Detachment using this Rite of War must include a model with the Keys of Hel upgrade, or Lord Crius, as the Warlord.
+• A Detachment using this Rite of War may not include the Primarch Ferrus Manus.
+• A Detachment using this Rite of War may not select an Allied Detachment.
+• In a Detachment using this Rite of War, all Compulsory Troops must be Iron Revenants.
+• A Detachment using this Rite of War may not select any Fortification choices.</description>
             </rule>
           </rules>
           <costs>
@@ -19892,7 +19956,15 @@ Detachment.
           </constraints>
           <rules>
             <rule id="286a-dde2-fb0f-d2e6" name="The Red Marked (UM)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="166">
-              <description>Lord Guilliman, like many of his brothers, never dared to admit openly he had imagined the possibility of the legions fighting one another - and even went as far as to openly shame any Legionnaires who showed even a hint of these treasonous thoughts. Whether or not this was foreseen by The Emperor, the dark days came all the same, and with legion fighting legion, brother against brother, even he could no longer deny the effectiveness of tactics designed to combat the astartes. Across the galaxy, the one thing that was in the XIIIth favour were the deeds of a singular sergeant, whose dedication to a one-in-a-billion possibility could be said to have saved the legion. For this great deed, the Red Mark that was originally a symbol of shame and censure became one of the highest honours in the Legion. These marines would go on to further teach and lead their brothers through the darkest days of the Heresy. Effects ● All models in a Detachment using this Rite of War with the Legiones Astartes (Ultramarines) Special Rule gain the Hatred (Traitors) Special Rule. ● Red-Marked Squads may be selected as Troops choices in a Detachment using this Rite of War. ● Red-Marked Squads taken as Compulsory Troops gain the Line Unit Sub-Type in a Detachment using this Rite of War. ● Models with the Independent Character Special Rule in a Detachment using this Rite of War may purchase the Brothers in Censure Special Rule for +10 points (see the Red-Marked Squad for the Brothers in Censure Special Rule). Limitations ● A Detachment using this Rite of War may not include the Primarch Roboute Guilliman. ● A Detachment using this Rite of War may not select an Allied Detachment. ● In a Detachment using this Rite of War, you must select Aeonid Thiel as your Compulsory HQ choice, and he must be your Warlord.</description>
+              <description>Effects
+• All models in a Detachment using this Rite of War with the Legiones Astartes (Ultramarines) Special Rule gain the Hatred (Traitors) Special Rule.
+• Red-Marked Squads may be selected as Troops choices in a Detachment using this Rite of War.
+• Red-Marked Squads taken as Compulsory Troops gain the Line Unit Sub-Type in a Detachment using this Rite of War.
+• Models with the Independent Character Special Rule in a Detachment using this Rite of War may purchase the Brothers in Censure Special Rule for +10 points (see the Red-Marked Squad for the Brothers in Censure Special Rule).
+Limitations
+• A Detachment using this Rite of War may not include the Primarch Roboute Guilliman.
+• A Detachment using this Rite of War may not select an Allied Detachment.
+• In a Detachment using this Rite of War, you must select Aeonid Thiel as your Compulsory HQ choice, and he must be your Warlord.</description>
             </rule>
           </rules>
           <costs>
@@ -19923,7 +19995,16 @@ Detachment.
           </constraints>
           <rules>
             <rule id="4ddf-196c-8393-79cb" name="Rukal Breacher Battalion (SoH)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="184">
-              <description>Those that serve amongst the Rukal Breacher Battalion are often considered to be some of the most brutal warriors of the XVI Legion – possessed of a unique menace and hyper-lethality in combat that goes unmatched outside of the 1st Company. The Rukal are often deployed in support of other forces, particularly during boarding actions and siege operations. Effects ● Models with the Legiones Astartes (Sons of Horus) Special Rule taken as part of a Detachment using this Rite of War gain the Rage (2) Special Rule when they successfully Charge an enemy unit which is already locked in combat with one or more units or an enemy unit that is the target of at least one other Charge in the same Charge sub-phase. ● Rukal Breacher Squads may be selected as Troops choices for Detachments using this Rite of War. ● Rukal Breacher Squads selected as Compulsory Troops choices for Detachments using this Rite of War gain the Line Sub-type. ● Any unit with the Infantry (Heavy) Sub-type equipped with Boarding Shields gains the Chosen Warriors Special Rule. ● Any unit with the Infantry (Heavy) Sub-type equipped with Boarding Shields gains the Heart of the Legion Special Rule. Limitations ● A Detachment using this Rite of War must take a Legion Centurion with the Legiones Consularis: Dark Emissary upgrade as a HQ choice, in addition to the Legion Praetor or other characters whose presence allows for the use of a Rite of War. ● A Detachment with this Rite of War must be of the Traitor Allegiance. ● A Detachment using this Rite of War must include more units with the Heavy Sub-type than without.</description>
+              <description>Effects
+• Models with the Legiones Astartes (Sons of Horus) Special Rule taken as part of a Detachment using this Rite of War gain the Rage (2) Special Rule when they successfully Charge an enemy unit which is already locked in combat with one or more units or an enemy unit that is the target of at least one other Charge in the same Charge sub-phase.
+• Rukal Breacher Squads may be selected as Troops choices for Detachments using this Rite of War.
+• Rukal Breacher Squads selected as Compulsory Troops choices for Detachments using this Rite of War gain the Line Sub-type.
+• Any unit with the Infantry (Heavy) Sub-type equipped with Boarding Shields gains the Chosen Warriors Special Rule.
+• Any unit with the Infantry (Heavy) Sub-type equipped with Boarding Shields gains the Heart of the Legion Special Rule.
+Limitations
+• A Detachment using this Rite of War must take a Legion Centurion with the Legiones Consularis: Dark Emissary upgrade as a HQ choice, in addition to the Legion Praetor or other characters whose presence allows for the use of a Rite of War.
+• A Detachment with this Rite of War must be of the Traitor Allegiance.
+• A Detachment using this Rite of War must include more units with the Heavy Sub-type than without.</description>
             </rule>
           </rules>
           <costs>
