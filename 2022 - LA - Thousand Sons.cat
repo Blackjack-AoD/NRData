@@ -5903,6 +5903,9 @@ Additionally, a unit that includes any models with this special rule may not be 
               <constraints>
                 <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="fffa-6acd-fdb4-d32c"/>
               </constraints>
+              <infoLinks>
+                <infoLink id="16cc-c912-5f31-79a1" name="Achean Force" hidden="false" targetId="c56f-80ff-5d8e-1af4" type="rule"/>
+              </infoLinks>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
               </costs>

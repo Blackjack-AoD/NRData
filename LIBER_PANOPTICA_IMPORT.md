@@ -405,10 +405,8 @@ Everything above was rechecked against Liber Centura v1.6, Liber Imperatus v1.2 
 - Huscarl Retinue and Deathshroud Retinue: written from the Huscarl Retinue rule in Exemplary Battles Big Update 1.1 (pdfs/Exemplary-BigUpdate-1.1.pdf, page 2).
 - Supercharged Reactor and Reinforced Superstructure: Liber Ingenium page 104 ("Super-Charged Reactor", "Reinforced Super-Structure"). The Reinforced Superstructure's +1 Hull Points and armour is applied to the Ordinatus-Exemplar profile in New Recruit.
 
-### Still without a profile
-
-- Aether-Fire Pistol (Khenetai Isirian Cabal option, Liber Centura page 180): no 2nd edition profile exists; 3rd edition has an Æther-fire pistol.
-- Electrocoil Whip (Koriel Zeth's wargear, Liber Ingenium page 15).
+- Electrocoil Whip: Koriel Zeth's wargear list calls it the Electrocoil Whip but the profile on the same page (Liber Ingenium page 15) is printed as the Electroscourge Whip; that profile is used.
+- Aether-Fire Pistol (Khenetai Isirian Cabal, Liber Centura page 180): no 2nd edition profile exists, so it is converted from the 3rd edition Æther-fire pistol in the same way as the 2nd edition Æther-Fire Blaster: 10", S6, AP4, Pistol 1, Rending (6+), Achean Force.
 
 ### Not imported
 

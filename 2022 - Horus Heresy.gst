@@ -12689,7 +12689,17 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       </infoLinks>
     </selectionEntry>
 
-    <selectionEntry id="1bef-9055-e33d-ec7c" name="Aether-Fire Pistol" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="180"/>
+    <selectionEntry id="1bef-9055-e33d-ec7c" name="Aether-Fire Pistol" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="180">
+      <profiles>
+        <profile id="cc24-ac9c-b844-a049" name="Aether-Fire Pistol" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon"><characteristics><characteristic name="Range" typeId="95ba-cda7-b831-6066">10&quot;</characteristic><characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic><characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic><characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Pistol 1, Rending (6+), Achean Force</characteristic></characteristics></profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="f32e-24a0-0133-1a00" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule"><modifiers><modifier type="set" field="name" value="Rending (6+)"/></modifiers></infoLink>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="1606-01b0-bb49-cfbb" name="Achea Pattern Force Weapon" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="181">
       <selectionEntryGroups>
         <selectionEntryGroup id="9c62-a117-30f3-6490" name="Achea Pattern Force Weapon type" hidden="false" collective="false" import="true">
@@ -15389,7 +15399,23 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="5865-75ca-09d9-750d" name="Electrocoil Whip" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="15"/>
+    <selectionEntry id="5865-75ca-09d9-750d" name="Electrocoil Whip" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="15">
+      <profiles>
+        <profile id="ea6b-28ca-3993-92f5" name="Electroscourge Whip" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon"><characteristics><characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic><characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic><characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic><characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Disruption (6+), Reach (1), Reaping Blow (1)</characteristic></characteristics></profile>
+    
+        <profile id="f40a-ab0b-15de-aa44" name="Electrocoil Whip" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item"><characteristics><characteristic name="Description" typeId="347e-ee4a-764f-6be3">Listed as Electrocoil Whip in Koriel Zeth&apos;s Wargear; its profile is printed as the Electroscourge Whip. The Electroscourge Whip counts as a &apos;Power&apos; weapon for all rules which affect such weapons.</characteristic></characteristics></profile>
+    
+      </profiles>
+      <infoLinks>
+        <infoLink id="2203-8d19-03a4-f720" name="Disruption (X)" hidden="false" targetId="4eb9-9e5e-bb27-3644" type="rule"><modifiers><modifier type="set" field="name" value="Disruption (6+)"/></modifiers></infoLink>
+    
+        <infoLink id="d380-d210-5f18-1892" name="Reach (X)" hidden="false" targetId="19bf-62a2-5737-890b" type="rule"><modifiers><modifier type="set" field="name" value="Reach (1)"/></modifiers></infoLink>
+    
+        <infoLink id="6cad-71a3-3a60-7c37" name="Reaping Blow (X)" hidden="false" targetId="bd8c-4f52-d682-1b40" type="rule"><modifiers><modifier type="set" field="name" value="Reaping Blow (1)"/></modifiers></infoLink>
+    
+      </infoLinks>
+    </selectionEntry>
+
     <selectionEntry id="da24-a2e1-3a4b-44e2" name="Personal Void" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="15">
       <profiles>
         <profile id="9464-efd9-30bb-6985" name="Personal Void" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
