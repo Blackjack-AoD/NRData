@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="d901-0eca-48b5-304a" name="LA -  XII: World Eaters" revision="59" battleScribeVersion="2.03" authorName="UrsinePatriarch" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="d901-0eca-48b5-304a" name="LA -  XII: World Eaters" revision="60" battleScribeVersion="2.03" authorName="UrsinePatriarch" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="d647-fd99-73e0-bd57" name="Angron" hidden="false" collective="false" import="false" targetId="6352-8efa-0cc4-cfa7" type="selectionEntry">
       <modifiers>
@@ -5263,12 +5263,19 @@
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="978f-c206-0788-dd4a" name="Legiones Astartes (World Eaters)" hidden="false" targetId="405d-019f-9ef6-423c" type="rule"/>
         <infoLink id="50a2-6519-2978-9cb2" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="459c-1373-4165-39a6" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
-        <infoLink id="1989-5177-fa37-4212" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="1989-5177-fa37-4212" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
+        <infoLink id="d05c-dcd6-9caf-e48b" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
+        <infoLink id="f01f-de59-f5a0-3d38" name="Never Back Down" hidden="false" targetId="5c27-751a-155a-a66f" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="5d07-f0d1-d2fa-85c9" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5785,54 +5792,167 @@
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup id="c536-baa0-3d91-af07" name="Exchange Two Mansplitter Blades" hidden="false" collective="false" import="true" defaultSelectionEntryId="38cd-6fa0-b325-8dd9">
+            <selectionEntryGroup id="6a5f-5d03-fe9d-3cd4" name="Exchange Mansplitter Blade (first)" hidden="false" collective="false" import="true" defaultSelectionEntryId="ca69-4dfc-17c4-a5da">
               <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1e4e-8ac6-b753-c397"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3fcc-4557-7461-b897"/>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4595-0bce-4f36-b625"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4409-2e01-3b4b-06f4"/>
               </constraints>
               <entryLinks>
-                <entryLink id="38cd-6fa0-b325-8dd9" name="Two Mansplitter Blades" hidden="false" collective="false" import="true" targetId="7b62-826a-9c80-374b" type="selectionEntry">
+                <entryLink id="ca69-4dfc-17c4-a5da" name="Mansplitter Blade" hidden="false" collective="false" import="true" targetId="7b62-826a-9c80-374b" type="selectionEntry">
                   <modifiers>
-                    <modifier type="set" field="name" value="Two Mansplitter Blades"/>
+                    <modifier type="set" field="name" value="Mansplitter Blade"/>
                   </modifiers>
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="85cd-2d17-fcba-aedc"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="04d1-ddeb-5bd0-c33b"/>
                   </constraints>
                 </entryLink>
-                <entryLink id="a1b3-78c8-f62c-fe8c" name="Power Fist" hidden="false" collective="false" import="true" targetId="768d-b89b-7328-d749" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4439-ea14-88ca-8177"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="c03a-bd83-b88a-731f" name="Chainfist" hidden="false" collective="false" import="true" targetId="7347-c5b1-5da3-a78f" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f697-2a58-8773-3140"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="feee-a716-0de6-6fbc" name="Two Lightning Claws" hidden="false" collective="false" import="true" targetId="6923-4e42-5691-b13f" type="selectionEntry">
+                <entryLink id="822c-0bb8-faa2-45fe" name="Power Fist" hidden="false" collective="false" import="true" targetId="768d-b89b-7328-d749" type="selectionEntry">
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f88-459f-7170-1132"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                                  </costs>
+                                </entryLink>
+                <entryLink id="7dd4-e5ce-8a2e-127b" name="Chainfist" hidden="false" collective="false" import="true" targetId="7347-c5b1-5da3-a78f" type="selectionEntry">
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5e07-ece9-1874-27ae"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                  </costs>
+                                </entryLink>
+                <entryLink id="f081-d55e-389d-f3d9" name="Two Lightning Claws (replaces both Mansplitter Blades)" hidden="false" collective="false" import="true" targetId="6923-4e42-5691-b13f" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Two Lightning Claws"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9804-7fe2-8b2f-9920"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                  </costs>
+                                </entryLink>
+              </entryLinks>
+              <selectionEntries>
+                <selectionEntry id="864b-c93f-5add-fa26" name="A single Caedere Weapon (or a pair of Falax Blades)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="163">
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="88dd-62cc-2b48-d141"/>
+                                  </constraints>
+                                  <selectionEntryGroups>
+                                    <selectionEntryGroup id="9732-1a07-25bd-bd74" name="Caedere Weapon" hidden="false" collective="false" import="true">
+                                      <constraints>
+                                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="eb56-513e-5d37-d649"/>
+                                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1d5f-bf4a-e0ec-b831"/>
+                                      </constraints>
+                                      <selectionEntries>
+                                                          <selectionEntry id="b803-56a6-6ea1-2238" name="Meteor hammer" hidden="false" collective="false" import="true" type="upgrade">
+                                                            <profiles>
+                                                              <profile id="9976-a4d2-53a2-b070" name="Meteor hammer" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                                                                <characteristics>
+                                                                  <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                                                                  <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+                                                                  <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                                                                  <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee</characteristic>
+                                                                </characteristics>
+                                                              </profile>
+                                                            </profiles>
+                                                            <costs>
+                                                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                                                            </costs>
+                                                          </selectionEntry>
+                                                          <selectionEntry id="873d-d278-fcdc-894b" name="Excoriator chainaxe" hidden="false" collective="false" import="true" type="upgrade">
+                                                            <profiles>
+                                                              <profile id="48b1-7ad5-edd6-a973" name="Excoriator chainaxe" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                                                                <characteristics>
+                                                                  <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                                                                  <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+                                                                  <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                                                                  <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Breaching (6+), Shred</characteristic>
+                                                                </characteristics>
+                                                              </profile>
+                                                            </profiles>
+                                                            <infoLinks>
+                                                              <infoLink id="bdeb-4d69-f8b9-2b14" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+                                                                <modifiers>
+                                                                  <modifier type="set" field="name" value="Breaching (6+)"/>
+                                                                </modifiers>
+                                                              </infoLink>
+                                                              <infoLink id="884c-d0f3-a413-5ffa" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule">
+                                                                <modifiers>
+                                                                  <modifier type="set" field="name" value="Shred (6+)"/>
+                                                                </modifiers>
+                                                              </infoLink>
+                                                            </infoLinks>
+                                                            <costs>
+                                                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                                                            </costs>
+                                                          </selectionEntry>
+                                                          <selectionEntry id="dd54-d218-2568-8202" name="Paired falax blades" hidden="false" collective="false" import="true" type="upgrade">
+                                                            <profiles>
+                                                              <profile id="6be3-1a62-0802-b345" name="Paired falax blades" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                                                                <characteristics>
+                                                                  <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                                                                  <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                                                                  <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                                                                  <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee</characteristic>
+                                                                </characteristics>
+                                                              </profile>
+                                                            </profiles>
+                                                            <costs>
+                                                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                                                            </costs>
+                                                          </selectionEntry>
+                                                          <selectionEntry id="dae8-66c5-00f9-0747" name="Barb-hook lash" hidden="false" collective="false" import="true" type="upgrade">
+                                                            <profiles>
+                                                              <profile id="85b1-83f3-eb66-f741" name="Barb-hook lash" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                                                                <characteristics>
+                                                                  <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                                                                  <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                                                                  <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                                                                  <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Murderous Strike (6+), Fleshbane</characteristic>
+                                                                </characteristics>
+                                                              </profile>
+                                                            </profiles>
+                                                            <infoLinks>
+                                                              <infoLink id="7cbd-aea8-ac5e-a43e" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+                                                                <modifiers>
+                                                                  <modifier type="set" field="name" value="Rending (6+)"/>
+                                                                </modifiers>
+                                                              </infoLink>
+                                                              <infoLink id="6d07-803a-8261-d0cc" name="Fleshbane" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+                                                            </infoLinks>
+                                                            <costs>
+                                                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                                                            </costs>
+                                                          </selectionEntry>
+                                                        </selectionEntries>
+                                
+                                    </selectionEntryGroup>
+                                  </selectionEntryGroups>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                                  </costs>
+                                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="b815-289a-8cc5-9ce3" name="Exchange Mansplitter Blade (second)" hidden="false" collective="false" import="true" defaultSelectionEntryId="1d57-f544-d807-3fd3">
+              <modifiers>
+                <modifier type="set" value="0" field="272d-7f76-067e-bc72"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="6923-4e42-5691-b13f" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="864b-c93f-5add-fa26" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+                <modifier type="set" value="0" field="b19f-e50f-81fa-cd8e"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="6923-4e42-5691-b13f" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="864b-c93f-5add-fa26" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="272d-7f76-067e-bc72"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b19f-e50f-81fa-cd8e"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="1d57-f544-d807-3fd3" name="Mansplitter Blade" hidden="false" collective="false" import="true" targetId="7b62-826a-9c80-374b" type="selectionEntry">
                   <modifiers>
-                    <modifier type="set" field="name" value="Two Lightning Claws"/>
+                    <modifier type="set" field="name" value="Mansplitter Blade"/>
                   </modifiers>
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="90dd-88e0-0cd9-dd73"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0097-3d4b-dfbd-ecd8"/>
                   </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="421b-f982-30de-9390" name="A single Caedere Weapon (or a pair of Falax Blades)" hidden="false" collective="false" import="true" targetId="9cbf-9ef6-fd00-ab8b" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5699-c117-bfbe-78ec"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>

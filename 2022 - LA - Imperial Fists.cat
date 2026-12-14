@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="8866-00ec-715f-f21a" name="LA -   VII: Imperial Fists" revision="55" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="8866-00ec-715f-f21a" name="LA -   VII: Imperial Fists" revision="56" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="b3e4-1487-4ab7-7515" name="Alexis Polux" hidden="false" collective="false" import="false" targetId="9229-b4f9-2213-9672" type="selectionEntry">
       <modifiers>
@@ -5502,6 +5502,9 @@ Both weapons are counted as ‘Power’ weapons for those rules that affect such
       </costs>
     </selectionEntry>
     <selectionEntry id="4420-5ce0-beb7-cb5e" name="Huscarl Squad" hidden="false" collective="false" import="true" type="upgrade">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="roster" childId="3571-23d3-8c84-603e" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions></modifier>
+      </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="69e1-6db6-c554-0f87" type="max"/>
       </constraints>
@@ -6250,6 +6253,7 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="roster" childId="4420-5ce0-beb7-cb5e" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions></modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="288f-bbfa-adbe-5a3a" name="Legiones Astartes (Imperial Fists)" hidden="false" targetId="e876-4f8f-a30f-8b22" type="rule"/>
@@ -6260,7 +6264,7 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
             <modifier type="set" field="name" value="Bulky (2)"/>
           </modifiers>
         </infoLink>
-        <infoLink id="bb8d-bd43-897d-20e4" name="Iron Bulwark" hidden="false" targetId="a71c-518f-5ba3-bd14" type="rule"/>
+        <infoLink id="bb8d-bd43-897d-20e4" name="Iron Bulwark" hidden="false" targetId="235c-ee1f-442b-bd63" type="rule"/>
         <infoLink id="c4bf-b9b6-3805-2137" name="Huscarl Retinue" hidden="false" targetId="b5c7-ac87-a3d7-b3be" type="rule"/>
         <infoLink id="9df7-f78b-fbb0-ec82" name="Deep Strike" hidden="false" targetId="f1e1-986f-c783-ca9e" type="rule"/>
       </infoLinks>
@@ -6348,7 +6352,7 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
             <profile id="8367-d76e-99b7-614f" name="Huscarl-Master Indomitus" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="136">
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Heavy)</characteristic>
-                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">2+ 6</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
                 <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
                 <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
                 <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>

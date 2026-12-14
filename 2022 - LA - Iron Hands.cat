@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="b73e-125f-db29-17f2" name="LA -  X: Iron Hands" revision="60" battleScribeVersion="2.03" authorName="Figjam Bohica" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="b73e-125f-db29-17f2" name="LA -  X: Iron Hands" revision="61" battleScribeVersion="2.03" authorName="Figjam Bohica" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="6107-168e-198e-2e94" name="X: Iron Hands" hidden="false" collective="false" import="false" targetId="bfc9-c99c-bf8a-3917" type="selectionEntry">
       <modifiers>
@@ -3147,7 +3147,7 @@
       </modifiers>
       <categoryLinks>
         <categoryLink id="6f1b-8051-55d5-e9b8" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <categoryLink id="973a-e39f-243d-4760" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="973a-e39f-243d-4760" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="3333-3e80-b8ea-2bc1" name="Veteran Assault Squad" hidden="false" collective="false" import="true" targetId="9610-7f5e-00aa-54d2" type="selectionEntry">
@@ -4876,7 +4876,7 @@
       <infoLinks>
         <infoLink id="82d8-b78c-b52a-f061" name="Legiones Astartes (Iron Hands)" hidden="false" targetId="2e45-4b61-44fb-260b" type="rule"/>
         <infoLink id="6d34-76fb-dd99-1df2" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
-        <infoLink id="6592-b06d-fc97-4e76" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="6592-b06d-fc97-4e76" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="a233-6108-600b-044a" name="Spearhead Commander" hidden="false" targetId="1f20-ab80-2677-d8b6" type="rule"/>
       </infoLinks>
       <categoryLinks>
@@ -4971,11 +4971,21 @@
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="ef98-1a08-72da-88cc" name="Warlord: Gorgon Plating" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="153">
+          <description>If chosen as the army's Warlord, Kardozia automatically has Gorgon Plating as his Warlord Trait and may not select any other Warlord Trait. Before the game begins, you may select up to 3 vehicles in the same detachment as Kardozia with both the Legiones Astartes (Iron Hands) Special Rule and the Vehicle type. For the duration of the game, these vehicles gain a 5+ Invulnerable save. If a vehicle already has an Invulnerable Save, you must choose which you are using before any saves are rolled. In addition, an army with Kardozia as its Warlord may make an additional Reaction during the opponent’s Movement phase as long as Kardozia has not been removed as a casualty.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="a79d-ae04-01de-00be" name="Legiones Astartes (Iron Hands)" hidden="false" targetId="2e45-4b61-44fb-260b" type="rule"/>
         <infoLink id="ffc2-00e7-d9d0-fe85" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
-        <infoLink id="3506-e4d8-1fdc-490f" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="3506-e4d8-1fdc-490f" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="730f-7e6d-5ba4-070e" name="Battlesmith (3+)" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Battlesmith (3+)"/>
@@ -4991,6 +5001,7 @@
             <modifier type="set" field="name" value="Feel No Pain (6+)"/>
           </modifiers>
         </infoLink>
+        <infoLink id="e096-e220-3311-fe44" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="5183-ee12-c856-ca87" name="Dreadnought Unit Type" hidden="false" targetId="4280-4963-02b5-e31d" primary="false"/>
@@ -5072,7 +5083,7 @@
       </modifiers>
       <infoLinks>
         <infoLink id="c07e-ca70-ea99-6e15" name="Legiones Astartes (Iron Hands)" hidden="false" targetId="2e45-4b61-44fb-260b" type="rule"/>
-        <infoLink id="fe31-a6c6-18cf-32df" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="fe31-a6c6-18cf-32df" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="4c76-5504-5b9c-3c67" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="9ada-1396-dde0-22da" name="Hatred (Traitors)" hidden="false" targetId="dc0b-fe69-6b71-e0a4" type="rule">
           <modifiers>
@@ -5175,10 +5186,20 @@
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="4fa7-4626-5621-b915" name="Warlord: Fist of the Gorgon" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="155">
+          <description>If chosen as the army's Warlord, Gabriel Santar automatically has Fist of the Gorgon as his Warlord Trait and may not select any other Warlord Trait. Gabriel Santar and any models with the Legiones Astartes (Iron Hands) Special Rule in a unit he has joined gain the Furious Charge (1) Special Rule and may ignore the first Wound inflicted on that unit in each Phase. No Saves or Damage Mitigation rolls are made for this Wound; it is simply discarded, and no other Special Rules or abilities may be triggered because of it. In addition, an army with Gabriel Santar as its Warlord may make an additional Reaction during the opponent’s Assault phase as long as Gabriel Santar has not been removed as a casualty.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="7ab9-3558-53b0-51aa" name="Legiones Astartes (Iron Hands)" hidden="false" targetId="2e45-4b61-44fb-260b" type="rule"/>
-        <infoLink id="fe66-37c9-08dd-f18c" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="fe66-37c9-08dd-f18c" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="4995-0922-4549-5814" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="e0a0-ad7b-20d9-54d3" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="2b1a-8579-9b75-e4de" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
@@ -5192,6 +5213,7 @@
             <modifier type="set" field="name" value="Bulky (2)"/>
           </modifiers>
         </infoLink>
+        <infoLink id="2646-8bc3-7c20-c325" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="610e-3b63-de02-f188" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>

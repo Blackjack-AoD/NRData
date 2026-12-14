@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="1df7-bbbc-b70e-6a3f" name="LA -  XVII: Word Bearers" revision="62" battleScribeVersion="2.03" authorName="UrsinePatriarch" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="1df7-bbbc-b70e-6a3f" name="LA -  XVII: Word Bearers" revision="63" battleScribeVersion="2.03" authorName="UrsinePatriarch" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <categoryEntries>
     <categoryEntry id="821c-0c83-5ed0-ff6b" name="Harbinger of Chaos Restriction" hidden="false">
       <modifiers>
@@ -7261,7 +7261,7 @@ Threatening Entreaties - Kor Phaeron and the unit he has joined gain the Fearles
       </modifiers>
       <infoLinks>
         <infoLink id="a30f-5631-48d9-e644" name="Legiones Astartes (Word Bearers)" hidden="false" targetId="21ba-24fc-3fad-00fe" type="rule"/>
-        <infoLink id="7d09-44ad-be53-a426" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="7d09-44ad-be53-a426" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="8f7c-5103-602f-7298" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="d9a9-6248-eba3-9d6b" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="103b-9081-6f79-7124" name="Hexapentic Ward" hidden="false" targetId="1571-270a-af3f-d3a9" type="rule"/>
@@ -7360,13 +7360,24 @@ Threatening Entreaties - Kor Phaeron and the unit he has joined gain the Fearles
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="f3c8-da35-b876-ef10" name="Warlord: Enslaved by Darkness" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="191">
+          <description>If chosen as the army's Warlord, Sor Talgron automatically has Enslaved by Darkness as his Warlord Trait and may not select any other Warlord Trait (see Liber Hereticus page 304).</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="9ce2-474f-3d32-68b8" name="Legiones Astartes (Word Bearers)" hidden="false" targetId="21ba-24fc-3fad-00fe" type="rule"/>
-        <infoLink id="f51f-aa05-2c0a-7b48" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="f51f-aa05-2c0a-7b48" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="8c5b-74b0-1aaa-6ce8" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="583d-a29a-858a-12e1" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="8fad-baa2-7dca-2c65" name="Fires of Faith" hidden="false" targetId="eb64-a12d-622e-873c" type="rule"/>
+        <infoLink id="2f6f-cd37-ae2c-0612" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="326d-08d1-7518-c2c8" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -7550,7 +7561,7 @@ Threatening Entreaties - Kor Phaeron and the unit he has joined gain the Fearles
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c6a1-d318-83ff-ab03"/>
               </constraints>
               <entryLinks>
-                <entryLink id="9531-5cff-a98c-6a1f" name="Two Tainted Talons" hidden="false" collective="false" import="true" targetId="7c54-6942-ead0-e8a2" type="selectionEntry">
+                <entryLink id="9531-5cff-a98c-6a1f" name="Two Tainted Talons (replaces Combi-Bolter and Tainted Weapon)" hidden="false" collective="false" import="true" targetId="7c54-6942-ead0-e8a2" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Two Tainted Talons"/>
                   </modifiers>
@@ -7698,6 +7709,10 @@ Threatening Entreaties - Kor Phaeron and the unit he has joined gain the Fearles
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup id="9d80-4d56-995a-c877" name="Exchange Tainted Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="8cec-8e28-8992-2202">
+              <modifiers>
+                <modifier type="set" value="0" field="3c35-4cdb-7783-70e6"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="7c54-6942-ead0-e8a2" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+                <modifier type="set" value="0" field="4694-1291-7f68-cb29"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="7c54-6942-ead0-e8a2" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3c35-4cdb-7783-70e6"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4694-1291-7f68-cb29"/>
@@ -7745,7 +7760,7 @@ Threatening Entreaties - Kor Phaeron and the unit he has joined gain the Fearles
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
-                <entryLink id="38e3-f0d0-0962-9615" name="Two Tainted Talons" hidden="false" collective="false" import="true" targetId="7c54-6942-ead0-e8a2" type="selectionEntry">
+                <entryLink id="38e3-f0d0-0962-9615" name="Two Tainted Talons (replaces Combi-Bolter and Tainted Weapon)" hidden="false" collective="false" import="true" targetId="7c54-6942-ead0-e8a2" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Two Tainted Talons"/>
                   </modifiers>
@@ -7838,6 +7853,10 @@ Threatening Entreaties - Kor Phaeron and the unit he has joined gain the Fearles
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup id="4be0-f017-eceb-b0b3" name="Exchange Tainted Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="7e30-23fc-8eb7-30a9">
+              <modifiers>
+                <modifier type="set" value="0" field="4402-7c7f-7674-53b3"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="7c54-6942-ead0-e8a2" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+                <modifier type="set" value="0" field="35cb-6941-5f25-5027"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="7c54-6942-ead0-e8a2" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4402-7c7f-7674-53b3"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="35cb-6941-5f25-5027"/>
@@ -7885,7 +7904,7 @@ Threatening Entreaties - Kor Phaeron and the unit he has joined gain the Fearles
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
-                <entryLink id="b1c6-d507-a18c-c479" name="Two Tainted Talons" hidden="false" collective="false" import="true" targetId="7c54-6942-ead0-e8a2" type="selectionEntry">
+                <entryLink id="b1c6-d507-a18c-c479" name="Two Tainted Talons (replaces Combi-Bolter and Tainted Weapon)" hidden="false" collective="false" import="true" targetId="7c54-6942-ead0-e8a2" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Two Tainted Talons"/>
                   </modifiers>
@@ -7943,7 +7962,7 @@ Threatening Entreaties - Kor Phaeron and the unit he has joined gain the Fearles
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup id="ffbb-7dca-fbfe-53d4" name="The Anointed Sergeant may a: Line Breakers Once per game, when determ…" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="ffbb-7dca-fbfe-53d4" name="The Anointed Champion may take a:" hidden="false" collective="false" import="true">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3617-6c69-323e-5dc7"/>
           </constraints>

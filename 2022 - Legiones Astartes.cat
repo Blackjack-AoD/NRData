@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6393-649c-7213-a327" name="Legions Astartes" revision="256" battleScribeVersion="2.03" authorName="Various" authorUrl="https://github.com/BlackJack-AoD/NRData" library="true" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6393-649c-7213-a327" name="Legions Astartes" revision="257" battleScribeVersion="2.03" authorName="Various" authorUrl="https://github.com/BlackJack-AoD/NRData" library="true" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <publications>
     <publication id="0594-a9b0-6f10-090e" name="Legion Javelin Squadron update" publisher="Warhammer Community Downloads" publicationDate="May 2023" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2023/05/hd7WOnm2lKCHkskG.pdf"/>
     <publication id="acdb-27b7-6b7e-932f" name="Legion Mastodon update" publisher="Warhammer Community Downloads" publicationDate="May 2023" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2023/05/AopGHpxowuowkwJw.pdf"/>
@@ -54104,15 +54104,34 @@ Additionally, at the end of any Phase in which a model with Gorgon Terminator ar
           </modifiers>
         </selectionEntryGroup>
         <selectionEntryGroup id="1cba-eac8-bb6d-8d5b" name="Liber Panoptica: If the unit contains at least three models, one Legi…" hidden="false" collective="false" import="true">
-          <entryLinks>
-            <entryLink id="c33f-0737-9639-d5c7" name="Legion Spatha Attack Bike Sergeant" hidden="false" collective="false" import="true" targetId="797b-4845-3f2d-7317" type="selectionEntry">
+          <selectionEntries>
+            <selectionEntry id="c33f-0737-9639-d5c7" name="Legion Spatha Attack Bike Sergeant" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="38">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b01a-2512-cf9b-efcb"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d374-ea18-c1eb-d287"/>
               </constraints>
+              <profiles>
+                <profile id="7c43-05ba-9fc6-86c5" name="Legion Attack Bike Sergeant" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="38">
+                  <characteristics>
+                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Skirmish)</characteristic>
+                    <characteristic name="Move" typeId="893e-2d76-8f04-44e5">14</characteristic>
+                    <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                    <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
+                    <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                    <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                    <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                    <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                    <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                    <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">8</characteristic>
+                    <characteristic name="Save" typeId="e593-6b3c-f169-04f0">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
-            </entryLink>
+            </selectionEntry>
+          </selectionEntries>
+          <entryLinks>
           </entryLinks>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
@@ -54120,6 +54139,7 @@ Additionally, at the end of any Phase in which a model with Gorgon Terminator ar
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="true" field="hidden"><conditions><condition type="lessThan" value="3" field="selections" scope="parent" childId="a0ea-afcb-5c88-a699" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
           </modifiers>
         </selectionEntryGroup>
         <selectionEntryGroup id="dfbc-1f40-fe9d-eb05" name="Liber Panoptica (DA): exchange Heavy Bolter for Xenobane Cannon" hidden="false" collective="false" import="true">
@@ -56537,16 +56557,320 @@ Additionally, at the end of any Phase in which a model with Gorgon Terminator ar
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup id="5e2b-d873-4bf4-d26b" name="Liber Panoptica: A Legion Whirlwind Squadron may include:" hidden="false" collective="false" import="true">
-          <entryLinks>
-            <entryLink id="2fc4-47b8-131b-2987" name="Up to two additional Legion Whirlwinds" hidden="false" collective="false" import="true" targetId="9180-4814-5d8c-4c16" type="selectionEntry">
+        <selectionEntryGroup id="5e2b-d873-4bf4-d26b" name="Liber Panoptica: The unit may include up to 2 additional:" hidden="false" collective="false" import="true">
+          <selectionEntries>
+            <selectionEntry id="172f-0e5c-89bb-95c1" name="Legion Whirlwind" hidden="false" collective="false" import="true" type="model">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="23ae-e05e-570f-c46a"/>
+                <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="8ba3-d102-af90-442e"/>
               </constraints>
+              <profiles>
+                      <profile id="a01f-9272-5f21-ed93" name="Whirlwind" publicationId="d0df-7166-5cd3-89fd" page="27" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
+                        <modifiers>
+                          <modifier type="set" field="3614-4a2d-bffb-90e4" value="13*">
+                            <conditions>
+                              <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                            </conditions>
+                          </modifier>
+                        </modifiers>
+                        <characteristics>
+                          <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle</characteristic>
+                          <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">12&quot;</characteristic>
+                          <characteristic name="BS" typeId="51fb-b7d9-aa59-863d">4</characteristic>
+                          <characteristic name="Front" typeId="0ef8-a648-01d0-08ee">11</characteristic>
+                          <characteristic name="Side" typeId="f150-c0dc-c192-9cb3">11</characteristic>
+                          <characteristic name="Rear" typeId="8d4e-2aea-fffc-d556">10</characteristic>
+                          <characteristic name="HP" typeId="a76c-83b1-602f-9e62">3</characteristic>
+                          <characteristic name="Transport Capacity" typeId="0c90-79e2-f768-e547">-</characteristic>
+                          <characteristic name="Access Points" typeId="e217-1b1e-9494-3e3e">-</characteristic>
+                        </characteristics>
+                      </profile>
+                    </profiles>
+              <infoLinks>
+                      <infoLink id="734f-0933-9284-a236" name="Legiones Hereticus (Emperor’s Children)" hidden="false" targetId="b9e-b2ef-86e-e52d" type="rule"/>
+                    </infoLinks>
+              <selectionEntryGroups>
+                      <selectionEntryGroup id="a7f6-d73c-91e5-d6b8" name="Pintle mounted Weapon Options" hidden="false" collective="false" import="true">
+                        <constraints>
+                          <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c7bf-2052-54ea-3902" type="max"/>
+                        </constraints>
+                        <entryLinks>
+                          <entryLink id="0d7b-e0af-0e5f-4b70" name="Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="397e-4518-7d15-aa2f" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="6ef9-ae78-c56f-8b3d" name="Multi-Melta" hidden="false" collective="false" import="true" targetId="9332-3834-cf3a-56b4" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="0089-5c31-dad1-039b" name="Havoc Launcher" hidden="false" collective="false" import="true" targetId="bde9-5abf-ec3d-2273" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="ddc4-8586-5ef9-6dae" name="Dragon&apos;s Breath Heavy Flamer" hidden="false" collective="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="2a43-1fa2-daa7-71e4" name="Heavy Alchem Flamer" hidden="false" collective="false" import="true" targetId="2a3d-a4bb-5326-a16a" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="4f23-f827-76e8-63ef" name="Minor Combi-Weapon - Alchem Flamer" hidden="false" collective="false" import="true" targetId="b941-687c-c95e-31a6" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="77cf-eff0-b61e-20c1" name="Magna Combi-Weapon - Plasma Gun" hidden="false" collective="false" import="true" targetId="cc98-8596-c713-516c" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="c12a-766f-b486-ba11" name="Magna Combi-Weapon - Meltagun" hidden="false" collective="false" import="true" targetId="0d1c-227e-a3f8-cd63" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="43a9-7d15-9455-b480" name="Minor Combi-Weapon - Flamer" hidden="false" collective="false" import="true" targetId="34c4-db99-db36-0f2a" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="b5aa-9f30-4910-4445" name="Minor Combi-Weapon - Grenade Launcher" hidden="false" collective="false" import="true" targetId="aa3c-f5a5-9ce9-1497" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="bf3e-17f8-a4f5-ede4" name="Minor Combi-Weapon - Volkite Charger" hidden="false" collective="false" import="true" targetId="7e5c-3d25-5c88-32e0" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="0e58-5290-67db-ada4" name="Shrapnel Cannon" hidden="false" collective="false" import="true" targetId="975e-14eb-caed-4b5b" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="10c0-4414-b529-bd2a" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                        </entryLinks>
+                      </selectionEntryGroup>
+                      <selectionEntryGroup id="2012-1990-4443-146d" name="May take:" hidden="false" collective="false" import="true">
+                        <entryLinks>
+                          <entryLink id="e074-f616-c808-6423" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+                            <constraints>
+                              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="93a2-7032-e38f-c2bb" type="max"/>
+                              <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="76ca-be30-88fa-9e5f" type="min"/>
+                            </constraints>
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="1137-75b9-2f10-2138" name="Hunter-Killer Missile" hidden="false" collective="false" import="true" targetId="1bf8-72f8-c331-6900" type="selectionEntry">
+                            <modifiers>
+                              <modifier type="set" field="name" value="Hull (Front) Mounted Hunter Killer Missile"/>
+                            </modifiers>
+                            <constraints>
+                              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dab0-b2b4-00bd-5747" type="max"/>
+                              <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b276-b407-cea3-e98e" type="min"/>
+                            </constraints>
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="f20b-52fa-2703-6b9f" name="Dozer Blade" hidden="false" collective="false" import="true" targetId="42e1-f6cf-1f2b-a492" type="selectionEntry">
+                            <constraints>
+                              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ce6a-7d50-7510-9ad8" type="max"/>
+                              <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b710-1864-6e95-73a8" type="min"/>
+                            </constraints>
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                        </entryLinks>
+                      </selectionEntryGroup>
+                      <selectionEntryGroup id="b7bd-d684-cfa6-0bd1" name="Legiones Unit Upgrades:" hidden="false" collective="false" import="true">
+                        <entryLinks>
+                          <entryLink id="4f2f-7bcf-375d-83af" name="Preysight" hidden="false" collective="false" import="true" targetId="b905-4d78-c141-4e63" type="selectionEntry">
+                            <constraints>
+                              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d0c4-c666-675f-506d" type="max"/>
+                            </constraints>
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                            </costs>
+                          </entryLink>
+                        </entryLinks>
+                      </selectionEntryGroup>
+                      
+                      <selectionEntryGroup id="070e-f71d-dbe6-37b0" name="Liber Panoptica (DA): exchange Heavy Bolter for Xenobane Cannon" hidden="false" collective="false" import="true">
+                        <constraints>
+                          <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="81f2-c1ba-aef0-0dd6"/>
+                        </constraints>
+                        <entryLinks>
+                          <entryLink id="ec51-9be7-8c4e-570e" name="Xenobane Cannon" hidden="false" collective="false" import="true" targetId="bbf0-8ea3-1e69-2e2b" type="selectionEntry">
+                            <constraints>
+                              <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="6f85-ef2f-6605-8eb2"/>
+                            </constraints>
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
+                            </costs>
+                          </entryLink>
+                        </entryLinks>
+                        <modifiers>
+                          <modifier type="set" value="true" field="hidden">
+                            <conditionGroups>
+                              <conditionGroup type="or">
+                                <conditions>
+                                  <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                                  <condition type="equalTo" value="0" field="selections" scope="force" childId="b2b4-2198-0b90-dd9f" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                                </conditions>
+                              </conditionGroup>
+                            </conditionGroups>
+                          </modifier>
+                        </modifiers>
+                      </selectionEntryGroup>
+                      <selectionEntryGroup id="24a4-55d9-9ab6-b84e" name="Liber Panoptica (SAL): exchange Multi-Melta for Conflagration Multi-M…" hidden="false" collective="false" import="true">
+                        <constraints>
+                          <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="94ca-d78d-634b-e807"/>
+                        </constraints>
+                        <entryLinks>
+                          <entryLink id="d85f-7ea4-affb-b552" name="Conflagration Multi-Melta" hidden="false" collective="false" import="true" targetId="9702-d612-00a4-dc80" type="selectionEntry">
+                            <constraints>
+                              <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="10b1-3574-91fa-da19"/>
+                            </constraints>
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                        </entryLinks>
+                        <modifiers>
+                          <modifier type="set" value="true" field="hidden">
+                            <conditionGroups>
+                              <conditionGroup type="or">
+                                <conditions>
+                                  <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                                  <condition type="equalTo" value="0" field="selections" scope="force" childId="c805-ca3a-ff93-5e2f" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                                </conditions>
+                              </conditionGroup>
+                            </conditionGroups>
+                          </modifier>
+                        </modifiers>
+                      </selectionEntryGroup>
+                      <selectionEntryGroup id="465a-8369-0a42-084f" name="Liber Panoptica (SAL): may purchase Magma Plating" hidden="false" collective="false" import="true">
+                        <entryLinks>
+                          <entryLink id="6b2a-5ba7-b0b7-e186" name="Magma Plating" hidden="false" collective="false" import="true" targetId="64cb-cb67-435c-5e55" type="selectionEntry">
+                            <constraints>
+                              <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="eaf3-9c0e-33b4-b71a"/>
+                            </constraints>
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                            </costs>
+                          </entryLink>
+                        </entryLinks>
+                        <modifiers>
+                          <modifier type="set" value="true" field="hidden">
+                            <conditionGroups>
+                              <conditionGroup type="or">
+                                <conditions>
+                                  <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                                  <condition type="equalTo" value="0" field="selections" scope="force" childId="c805-ca3a-ff93-5e2f" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                                </conditions>
+                              </conditionGroup>
+                            </conditionGroups>
+                          </modifier>
+                        </modifiers>
+                      </selectionEntryGroup>
+                    </selectionEntryGroups>
+              <entryLinks>
+                          <entryLink id="3497-61b6-8073-e319" name="Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="46bc-2dd0-eb70-2a72" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="5773-0ee0-0880-935d" name="Multi-Melta" hidden="false" collective="false" import="true" targetId="9332-3834-cf3a-56b4" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="60f0-1a86-4570-552b" name="Havoc Launcher" hidden="false" collective="false" import="true" targetId="bde9-5abf-ec3d-2273" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="e5b7-e04f-d048-4f5a" name="Dragon&apos;s Breath Heavy Flamer" hidden="false" collective="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="6adf-e1a2-5e7f-1077" name="Heavy Alchem Flamer" hidden="false" collective="false" import="true" targetId="2a3d-a4bb-5326-a16a" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="e05f-4b3e-70df-2876" name="Minor Combi-Weapon - Alchem Flamer" hidden="false" collective="false" import="true" targetId="b941-687c-c95e-31a6" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="93d3-1454-72b0-e1ed" name="Magna Combi-Weapon - Plasma Gun" hidden="false" collective="false" import="true" targetId="cc98-8596-c713-516c" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="631f-874a-b695-4135" name="Magna Combi-Weapon - Meltagun" hidden="false" collective="false" import="true" targetId="0d1c-227e-a3f8-cd63" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="88c3-7a25-2d88-2996" name="Minor Combi-Weapon - Flamer" hidden="false" collective="false" import="true" targetId="34c4-db99-db36-0f2a" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="4422-300c-4418-fd89" name="Minor Combi-Weapon - Grenade Launcher" hidden="false" collective="false" import="true" targetId="aa3c-f5a5-9ce9-1497" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="4e11-904f-37fe-1d6e" name="Minor Combi-Weapon - Volkite Charger" hidden="false" collective="false" import="true" targetId="7e5c-3d25-5c88-32e0" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="368b-067b-1af6-c9b3" name="Shrapnel Cannon" hidden="false" collective="false" import="true" targetId="975e-14eb-caed-4b5b" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
+                            </costs>
+                          </entryLink>
+                          <entryLink id="ea21-68db-68b1-e267" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                            <costs>
+                              <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                            </costs>
+                          </entryLink>
+                        </entryLinks>
+            
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
               </costs>
-            </entryLink>
+            </selectionEntry>
+          </selectionEntries>
+          <entryLinks>
           </entryLinks>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
@@ -59821,12 +60145,16 @@ The Reacting unit may make a Shooting Attack, targeting the unit that triggered 
         </selectionEntryGroup>
         <selectionEntryGroup id="6df1-961b-9ade-73a3" name="Liber Panoptica:" hidden="false" collective="false" import="true">
           <entryLinks>
-            <entryLink id="7ea3-8c47-b327-795c" name="Phosphex Canister Shot" hidden="false" collective="false" import="true" targetId="934d-7dfa-356c-363b" type="selectionEntry">
+            <entryLink id="7ea3-8c47-b327-795c" name="Phosphex Canister Shot" hidden="false" collective="false" import="true" targetId="9bbe-701f-0a83-6ce8" type="selectionEntry">
+              <modifiers>
+                <modifier type="increment" value="20" field="d2ee-04cb-5f8a-2642"><repeats><repeat value="1" repeats="1" field="selections" scope="4996-8971-603f-e2a2" childId="model" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="false"/></repeats></modifier>
+                <modifier type="set" value="true" field="hidden"><conditionGroups><conditionGroup type="and"><conditions><condition type="equalTo" value="0" field="selections" scope="force" childId="9335-7da8-087e-30de" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="equalTo" value="0" field="selections" scope="force" childId="0aec-eabc-1d11-c1aa" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1c0a-fd7e-0d97-3d53"/>
               </constraints>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -86278,7 +86606,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
           </modifiers>
         </infoLink>
         <infoLink id="9663-f0fc-7d4f-5c3d" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
-        <infoLink id="5586-2f45-c636-79d3" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="5586-2f45-c636-79d3" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="636f-4d14-572d-15ed" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -86521,7 +86849,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
           </modifiers>
         </infoLink>
         <infoLink id="4eac-a7d2-6411-ff49" name="Legiones Consularis" hidden="false" targetId="5a1d-d2f6-692b-d834" type="rule"/>
-        <infoLink id="79fa-6718-d923-59f0" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="79fa-6718-d923-59f0" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="d091-60d6-0ca4-adbb" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -86746,7 +87074,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             <modifier type="set" field="name" value="Battle Hardened (1)"/>
           </modifiers>
         </infoLink>
-        <infoLink id="a159-0f41-fc85-0375" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="a159-0f41-fc85-0375" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="341a-5042-5a2c-9a9e" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -87432,6 +87760,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="roster" childId="4e3d-d2d8-db4c-01bc" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions></modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="6a19-3a21-c5a9-e819" name="Legiones Astartes (X)" hidden="false" targetId="ffcb-13b4-9b4c-84da" type="rule">
@@ -87441,6 +87770,9 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
         </infoLink>
         <infoLink id="811d-f22d-3d23-24c1" name="Pater Consularis" hidden="false" targetId="19b5-d362-eb85-27b4" type="rule"/>
       </infoLinks>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" id="f0ad-5b8f-1231-4bee"/>
+      </constraints>
       <categoryLinks>
         <categoryLink id="94fc-64f3-fd1e-fb6a" name="Dreadnought Unit Type" hidden="false" targetId="4280-4963-02b5-e31d" primary="false"/>
         <categoryLink id="ec7b-1042-9c38-fbca" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
@@ -87466,6 +87798,9 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                 <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
                 <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier type="set" value="10" field="e8a6-1da9-d384-8727"><conditions><condition type="atLeast" value="1" field="selections" scope="8bb4-c2ba-b75e-0519" childId="f399-51ac-e6b6-9bf3" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
             </profile>
           </profiles>
           <entryLinks>
@@ -87738,8 +88073,9 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="6b73-b5fd-0ab2-1078" name="Pater Consularis A Legion Contemptor Centurion must select a single P…" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="6b73-b5fd-0ab2-1078" name="Pater Consularis (must select one)" hidden="false" collective="false" import="true">
               <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9018-6d83-f739-33f5"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="eb5e-93ec-390c-5aba"/>
               </constraints>
               <entryLinks>
@@ -87901,6 +88237,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="roster" childId="8bb4-c2ba-b75e-0519" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions></modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="4b4d-3370-aa04-73bc" name="Legiones Astartes (X)" hidden="false" targetId="ffcb-13b4-9b4c-84da" type="rule">
@@ -87910,6 +88247,9 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
         </infoLink>
         <infoLink id="078c-ab77-3408-1fc6" name="Pater Consularis" hidden="false" targetId="19b5-d362-eb85-27b4" type="rule"/>
       </infoLinks>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" id="b2f9-c9d7-76b8-4526"/>
+      </constraints>
       <categoryLinks>
         <categoryLink id="e920-107f-b348-1009" name="Dreadnought Unit Type" hidden="false" targetId="4280-4963-02b5-e31d" primary="false"/>
         <categoryLink id="388f-052a-2844-413c" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
@@ -87936,6 +88276,9 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                 <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
                 <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier type="set" value="10" field="e8a6-1da9-d384-8727"><conditions><condition type="atLeast" value="1" field="selections" scope="4e3d-d2d8-db4c-01bc" childId="f399-51ac-e6b6-9bf3" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
             </profile>
           </profiles>
           <entryLinks>
@@ -88195,50 +88538,6 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
                   </costs>
                 </entryLink>
-                <entryLink id="b7c0-bc2d-6e53-8169" name="In-built Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="In-built Heavy Flamer"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="07b2-6167-3acc-7644"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="54de-8dde-f08f-1754" name="In-built Plasma Blaster" hidden="false" collective="false" import="true" targetId="cd52-e9e8-3ab1-995c" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="In-built Plasma Blaster"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f01-d3c5-8a78-06cd"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="87ce-15a7-fafd-fdbd" name="In-built Graviton Gun" hidden="false" collective="false" import="true" targetId="5303-5a3e-de51-1707" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="In-built Graviton Gun"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="367b-e491-6aa2-4fd5"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="08b4-4b79-9282-3ba3" name="In-built Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="In-built Meltagun"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9597-23b2-d41b-517e"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
-                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="bce2-1b71-5ede-ecd1" name="The Legion Castra Ferrum Centurion may take any of the following:" hidden="false" collective="false" import="true">
@@ -88277,8 +88576,9 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="3265-c47d-62a2-53fe" name="Pater Consularis A Legion Castra Ferrum Centurion must select a singl…" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="3265-c47d-62a2-53fe" name="Pater Consularis (must select one)" hidden="false" collective="false" import="true">
               <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="da5c-baa7-762a-e212"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5004-b1df-263a-0ca2"/>
               </constraints>
               <entryLinks>
@@ -88338,6 +88638,57 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
                   </costs>
                 </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="7a6c-efa3-0c04-2cce" name="May replace an in-built Combi-Bolter with one of the following:" hidden="false" collective="false" import="true" publicationId="af7e-f582-e97c-b5e5">
+              <constraints>
+              <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d952-685a-3c93-3743"/>
+            </constraints>
+              <entryLinks>
+            <entryLink id="b7c0-bc2d-6e53-8169" name="In-built Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                              <modifiers>
+                                <modifier type="set" field="name" value="In-built Heavy Flamer"/>
+                              </modifiers>
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="07b2-6167-3acc-7644"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                              </costs>
+                            </entryLink>
+            <entryLink id="54de-8dde-f08f-1754" name="In-built Plasma Blaster" hidden="false" collective="false" import="true" targetId="cd52-e9e8-3ab1-995c" type="selectionEntry">
+                              <modifiers>
+                                <modifier type="set" field="name" value="In-built Plasma Blaster"/>
+                              </modifiers>
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f01-d3c5-8a78-06cd"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                              </costs>
+                            </entryLink>
+            <entryLink id="87ce-15a7-fafd-fdbd" name="In-built Graviton Gun" hidden="false" collective="false" import="true" targetId="5303-5a3e-de51-1707" type="selectionEntry">
+                              <modifiers>
+                                <modifier type="set" field="name" value="In-built Graviton Gun"/>
+                              </modifiers>
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="367b-e491-6aa2-4fd5"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                              </costs>
+                            </entryLink>
+            <entryLink id="08b4-4b79-9282-3ba3" name="In-built Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
+                              <modifiers>
+                                <modifier type="set" field="name" value="In-built Meltagun"/>
+                              </modifiers>
+                              <constraints>
+                                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9597-23b2-d41b-517e"/>
+                              </constraints>
+                              <costs>
+                                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                              </costs>
+                            </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -90042,6 +90393,11 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="61ca-167f-be8f-e1ea" name="Legiones Astartes (X)" hidden="false" targetId="ffcb-13b4-9b4c-84da" type="rule">
@@ -90060,6 +90416,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
           </modifiers>
         </infoLink>
         <infoLink id="9065-3fb1-97e1-1d79" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+        <infoLink id="e45a-6247-bab3-dcf8" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="b645-2146-7693-9766" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -91521,7 +91878,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c5fa-ecc8-174e-7a6a"/>
                   </constraints>
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink id="1ff7-fcdf-7a88-6e74" name="Power Weapon" hidden="false" collective="false" import="true" targetId="8d9c-9f80-c0fd-adcf" type="selectionEntry">
@@ -91633,6 +91990,75 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="cc59-bc13-787e-6fe3" name="Exchange Bolt Pistol" hidden="false" collective="false" import="true" defaultSelectionEntryId="26f9-242d-ad35-b9c0">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fcb3-32fc-e0fc-1ce8"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2bf8-9eee-0e91-caf9"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="26f9-242d-ad35-b9c0" name="Bolt Pistol" hidden="false" collective="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2172-ff95-3c2e-4ec8"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="af7f-240b-79c6-3afd" name="Volkite Serpenta" hidden="false" collective="false" import="true" targetId="d535-1da8-290d-69a6" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="418d-edfb-610e-bf6f"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="e075-a6fc-ad41-5856" name="Hand Flamer" hidden="false" collective="false" import="true" targetId="e337-adf4-a11f-0280" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2e9e-0c91-b8a9-9e27"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="8aea-7a30-297b-8fae" name="Plasma Pistol" hidden="false" collective="false" import="true" targetId="717f-cf0a-1593-4bd8" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="117f-b864-840f-6c50"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="53c9-3636-d12a-6c37" name="Lightning Claw" hidden="false" collective="false" import="true" targetId="6923-4e42-5691-b13f" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3a37-6c5e-5104-7fc8"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="6547-6a96-4397-16f2" name="Power Weapon" hidden="false" collective="false" import="true" targetId="8d9c-9f80-c0fd-adcf" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e555-c3e9-1c6f-db78"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ef01-580c-bb3e-1659" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb75-3f1a-73b7-e2f0"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="97dd-0b0b-f65c-59aa" name="Power Fist" hidden="false" collective="false" import="true" targetId="768d-b89b-7328-d749" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="dda9-ffe8-a296-a629"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -91870,18 +92296,6 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="d709-1b35-4838-c3c7" name="The entire unit may take:" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="76fb-00ae-3d60-3393" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d73e-6b89-4425-d24f"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
             <selectionEntryGroup id="1393-26a2-6662-b8fe" name="Any model with a Bolter may take a:" hidden="false" collective="false" import="true">
               <entryLinks>
                 <entryLink id="032c-adf1-65ac-af32" name="Bayonet" hidden="false" collective="false" import="true" targetId="6904-6936-d6ca-a0eb" type="selectionEntry">
@@ -92027,18 +92441,6 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="d6e6-72f3-a0f1-fc5a" name="The entire unit may take:" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="ec4f-375b-4791-cd4a" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a5c9-1b51-19b8-1ddc"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
             <selectionEntryGroup id="a8f6-8275-ceaa-5b96" name="Any model with a Bolter may take a:" hidden="false" collective="false" import="true">
               <entryLinks>
                 <entryLink id="1744-fafa-04d0-5fe0" name="Bayonet" hidden="false" collective="false" import="true" targetId="6904-6936-d6ca-a0eb" type="selectionEntry">
@@ -92128,76 +92530,60 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup id="fead-2405-b634-85e6" name="For every ten models in the unit beyond its original starting size, o…" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="fead-2405-b634-85e6" name="For every ten models in the unit beyond its original starting size, one Legion Novitiate may be upgraded to a:" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="39df-9e5f-84ff-7564"/>
+            <constraint type="max" value="-1" field="selections" scope="parent" shared="true" id="39df-9e5f-84ff-7564"/>
           </constraints>
           <modifiers>
             <modifier type="increment" field="39df-9e5f-84ff-7564" value="1">
               <repeats>
-                <repeat field="selections" scope="unit" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
+                <repeat field="selections" scope="unit" value="10" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
             </modifier>
           </modifiers>
-          <entryLinks>
-            <entryLink id="70bb-f68b-a068-58ba" name="Legion Veteran Sergeant" hidden="false" collective="false" import="true" targetId="eff0-2b83-9a35-bfa9" type="selectionEntry">
+          <selectionEntries>
+            <selectionEntry id="70bb-f68b-a068-58ba" name="Legion Veteran Sergeant" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="29">
               <constraints>
-                <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="4841-ad01-7e85-738e"/>
+                <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="0084-7c98-a828-1436"/>
               </constraints>
+              <profiles>
+                <profile id="5125-2d54-2d44-004c" name="Legion Veteran Sergeant" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="af7e-f582-e97c-b5e5" page="29">
+                              <characteristics>
+                                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character)</characteristic>
+                                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                                <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
+                                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">8</characteristic>
+                                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">3+</characteristic>
+                              </characteristics>
+                            </profile>
+            
+              </profiles>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
               </costs>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
-        <selectionEntryGroup id="3bf9-a1bf-e6dc-3f4e" name="Liber Panoptica (SW): exchange Bolt Pistol for Helfrost Pistol" hidden="false" collective="false" import="true">
+            </selectionEntry>
+          </selectionEntries>
           <entryLinks>
-            <entryLink id="3b25-ddf9-67fc-2f83" name="Helfrost Pistol" hidden="false" collective="false" import="true" targetId="113f-49c3-4ab5-da22" type="selectionEntry">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="092c-0d35-d893-cdf8"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-              </costs>
-            </entryLink>
           </entryLinks>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
-                    <condition type="equalTo" value="0" field="selections" scope="force" childId="4916-965e-8339-44f6" shared="true" includeChildSelections="true" includeChildForces="false"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
         </selectionEntryGroup>
-        <selectionEntryGroup id="3fdb-2454-4c7e-dad2" name="Liber Panoptica (IH): exchange Power Weapon for Medusan Zweihander" hidden="false" collective="false" import="true">
-          <entryLinks>
-            <entryLink id="30ef-5025-e8c6-d400" name="Medusan Zweihander" hidden="false" collective="false" import="true" targetId="fb3c-ff0f-74e5-6f6b" type="selectionEntry">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ff55-76cf-9bbc-b1d9"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-              </costs>
-            </entryLink>
-          </entryLinks>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
-                    <condition type="equalTo" value="0" field="selections" scope="force" childId="bfc9-c99c-bf8a-3917" shared="true" includeChildSelections="true" includeChildForces="false"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </selectionEntryGroup>
+        <selectionEntryGroup id="097b-dc70-fda3-afae" name="The entire unit may take:" hidden="false" collective="false" import="true">
+                      <entryLinks>
+                        <entryLink id="3fb3-0f2d-23ac-ef79" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+                          <constraints>
+                            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e5e-99e9-49cb-152d"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                          </costs>
+                        </entryLink>
+                      </entryLinks>
+                    </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="36"/>
@@ -93538,35 +93924,48 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
           </constraints>
           <entryLinks>
             <entryLink id="a872-73bd-6ae5-5712" name="Incendiary Shells" hidden="false" collective="false" import="true" targetId="cdf4-00f7-8fd7-7c43" type="selectionEntry">
+              <modifiers>
+                <modifier type="increment" value="5" field="d2ee-04cb-5f8a-2642"><repeats><repeat value="1" repeats="1" field="selections" scope="0863-d0ab-de42-5e35" childId="81ba-1913-1d1b-c785" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="false"/></repeats></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="829f-4165-6e25-38d9"/>
               </constraints>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </entryLink>
             <entryLink id="0954-7b5d-8d19-2bde" name="Splinter Shells" hidden="false" collective="false" import="true" targetId="ceb2-55d7-a2a2-235b" type="selectionEntry">
+              <modifiers>
+                <modifier type="increment" value="5" field="d2ee-04cb-5f8a-2642"><repeats><repeat value="1" repeats="1" field="selections" scope="0863-d0ab-de42-5e35" childId="81ba-1913-1d1b-c785" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="false"/></repeats></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="9206-0d18-eadd-f4a7"/>
               </constraints>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </entryLink>
             <entryLink id="89b0-d842-6d5f-5c48" name="Shatter Shells" hidden="false" collective="false" import="true" targetId="49d2-55e6-1338-d03f" type="selectionEntry">
+              <modifiers>
+                <modifier type="increment" value="10" field="d2ee-04cb-5f8a-2642"><repeats><repeat value="1" repeats="1" field="selections" scope="0863-d0ab-de42-5e35" childId="81ba-1913-1d1b-c785" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="false"/></repeats></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="925f-91f6-9521-c720"/>
               </constraints>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </entryLink>
-            <entryLink id="43d6-cb55-7665-b3a3" name="Phosphex Canister Shot" hidden="false" collective="false" import="true" targetId="934d-7dfa-356c-363b" type="selectionEntry">
+            <entryLink id="43d6-cb55-7665-b3a3" name="Phosphex Canister Shot" hidden="false" collective="false" import="true" targetId="9bbe-701f-0a83-6ce8" type="selectionEntry">
+              <modifiers>
+                <modifier type="increment" value="15" field="d2ee-04cb-5f8a-2642"><repeats><repeat value="1" repeats="1" field="selections" scope="0863-d0ab-de42-5e35" childId="81ba-1913-1d1b-c785" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="false"/></repeats></modifier>
+                <modifier type="set" value="true" field="hidden"><conditionGroups><conditionGroup type="and"><conditions><condition type="equalTo" value="0" field="selections" scope="force" childId="9335-7da8-087e-30de" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="equalTo" value="0" field="selections" scope="force" childId="0aec-eabc-1d11-c1aa" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
               <constraints>
                 <constraint type="max" value="99" field="selections" scope="parent" shared="true" id="faf5-b2fc-987e-46a4"/>
               </constraints>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -95607,28 +96006,31 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </selectionEntryGroup>
             <selectionEntryGroup id="556c-5d71-4521-04d8" name="A Legion Banesword may take up to two pairs of side sponsons, with ea…" hidden="false" collective="false" import="true">
               <entryLinks/>
+              <constraints>
+                <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="00a4-85b6-99b1-3ffd"/>
+              </constraints>
               <selectionEntries>
-                <selectionEntry id="30c4-98a4-d789-c79d" name="One Lascannon &amp; one Twin-Linked Heavy Flamer" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="30c4-98a4-d789-c79d" name="Pair of Sponsons: Lascannon &amp; Twin-Linked Heavy Flamer" hidden="false" collective="false" import="true" type="upgrade">
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c2dc-97c0-a2a0-1f8b"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="c2dc-97c0-a2a0-1f8b"/>
                   </constraints>
                   <entryLinks>
-                    <entryLink id="2006-dcaa-905a-9f0c" name="One Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                    <entryLink id="2006-dcaa-905a-9f0c" name="Sponson Mounted Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
                       <modifiers>
-                        <modifier type="set" field="name" value="One Lascannon"/>
+                        <modifier type="set" field="name" value="Sponson Mounted Lascannon"/>
                       </modifiers>
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a59d-6518-ec52-2cb6"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3444-910e-a874-c87f"/>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="a59d-6518-ec52-2cb6"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="3444-910e-a874-c87f"/>
                       </constraints>
                     </entryLink>
-                    <entryLink id="78fd-2b1a-3aef-a0cb" name="one Twin-Linked Heavy Flamer" hidden="false" collective="false" import="true" targetId="18ea-34ad-326b-281b" type="selectionEntry">
+                    <entryLink id="78fd-2b1a-3aef-a0cb" name="Sponson Mounted Twin-Linked Heavy Flamer" hidden="false" collective="false" import="true" targetId="18ea-34ad-326b-281b" type="selectionEntry">
                       <modifiers>
-                        <modifier type="set" field="name" value="one Twin-Linked Heavy Flamer"/>
+                        <modifier type="set" field="name" value="Sponson Mounted Twin-Linked Heavy Flamer"/>
                       </modifiers>
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fb2e-a4d4-0a6b-6d79"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2b6a-5a73-09f4-fd86"/>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="fb2e-a4d4-0a6b-6d79"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="2b6a-5a73-09f4-fd86"/>
                       </constraints>
                     </entryLink>
                   </entryLinks>
@@ -95636,27 +96038,27 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="0c76-e64a-92ff-2e7e" name="One Lascannon &amp; one Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="0c76-e64a-92ff-2e7e" name="Pair of Sponsons: Lascannon &amp; Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a89a-e779-713b-cc38"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="a89a-e779-713b-cc38"/>
                   </constraints>
                   <entryLinks>
-                    <entryLink id="821a-7e95-67e6-170f" name="One Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                    <entryLink id="821a-7e95-67e6-170f" name="Sponson Mounted Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
                       <modifiers>
-                        <modifier type="set" field="name" value="One Lascannon"/>
+                        <modifier type="set" field="name" value="Sponson Mounted Lascannon"/>
                       </modifiers>
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9c27-3381-7e1c-97c4"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0a21-4761-f21a-4a60"/>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="9c27-3381-7e1c-97c4"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="0a21-4761-f21a-4a60"/>
                       </constraints>
                     </entryLink>
-                    <entryLink id="ca30-e62d-7c21-0320" name="one Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry">
+                    <entryLink id="ca30-e62d-7c21-0320" name="Sponson Mounted Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry">
                       <modifiers>
-                        <modifier type="set" field="name" value="one Twin-Linked Heavy Bolter"/>
+                        <modifier type="set" field="name" value="Sponson Mounted Twin-Linked Heavy Bolter"/>
                       </modifiers>
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="40cb-6f2a-2635-f461"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c555-1542-ea14-4d67"/>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="40cb-6f2a-2635-f461"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="c555-1542-ea14-4d67"/>
                       </constraints>
                     </entryLink>
                   </entryLinks>
@@ -95998,28 +96400,31 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </selectionEntryGroup>
             <selectionEntryGroup id="7f14-a223-68ac-529f" name="A Legion Doomhammer may take up to two pairs of side sponsons, with e…" hidden="false" collective="false" import="true">
               <entryLinks/>
+              <constraints>
+                <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="e584-5635-47fe-4218"/>
+              </constraints>
               <selectionEntries>
-                <selectionEntry id="9c2a-f518-bd30-aaf6" name="One Lascannon &amp; one Twin-Linked Heavy Flamer" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="9c2a-f518-bd30-aaf6" name="Pair of Sponsons: Lascannon &amp; Twin-Linked Heavy Flamer" hidden="false" collective="false" import="true" type="upgrade">
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ffd3-e7ac-75cf-3265"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="ffd3-e7ac-75cf-3265"/>
                   </constraints>
                   <entryLinks>
-                    <entryLink id="5112-7190-acf1-29b1" name="One Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                    <entryLink id="5112-7190-acf1-29b1" name="Sponson Mounted Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
                       <modifiers>
-                        <modifier type="set" field="name" value="One Lascannon"/>
+                        <modifier type="set" field="name" value="Sponson Mounted Lascannon"/>
                       </modifiers>
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9c73-b44d-cd12-70dc"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e9d-132e-b296-224c"/>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="9c73-b44d-cd12-70dc"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="3e9d-132e-b296-224c"/>
                       </constraints>
                     </entryLink>
-                    <entryLink id="3d72-ce08-d6c2-8bac" name="one Twin-Linked Heavy Flamer" hidden="false" collective="false" import="true" targetId="18ea-34ad-326b-281b" type="selectionEntry">
+                    <entryLink id="3d72-ce08-d6c2-8bac" name="Sponson Mounted Twin-Linked Heavy Flamer" hidden="false" collective="false" import="true" targetId="18ea-34ad-326b-281b" type="selectionEntry">
                       <modifiers>
-                        <modifier type="set" field="name" value="one Twin-Linked Heavy Flamer"/>
+                        <modifier type="set" field="name" value="Sponson Mounted Twin-Linked Heavy Flamer"/>
                       </modifiers>
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c7dc-22aa-3a8c-8d45"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5c12-bc8c-23cc-e92f"/>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="c7dc-22aa-3a8c-8d45"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="5c12-bc8c-23cc-e92f"/>
                       </constraints>
                     </entryLink>
                   </entryLinks>
@@ -96027,27 +96432,27 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="11ee-d8b6-f7f8-c2fb" name="One Lascannon &amp; one Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="11ee-d8b6-f7f8-c2fb" name="Pair of Sponsons: Lascannon &amp; Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6381-7720-4daa-e722"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="6381-7720-4daa-e722"/>
                   </constraints>
                   <entryLinks>
-                    <entryLink id="5176-3e98-02a6-c4f2" name="One Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                    <entryLink id="5176-3e98-02a6-c4f2" name="Sponson Mounted Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
                       <modifiers>
-                        <modifier type="set" field="name" value="One Lascannon"/>
+                        <modifier type="set" field="name" value="Sponson Mounted Lascannon"/>
                       </modifiers>
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5375-0cbd-0d3a-1466"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="49d2-96bd-137a-6de6"/>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="5375-0cbd-0d3a-1466"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="49d2-96bd-137a-6de6"/>
                       </constraints>
                     </entryLink>
-                    <entryLink id="0c3c-461c-e829-8a8e" name="one Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry">
+                    <entryLink id="0c3c-461c-e829-8a8e" name="Sponson Mounted Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry">
                       <modifiers>
-                        <modifier type="set" field="name" value="one Twin-Linked Heavy Bolter"/>
+                        <modifier type="set" field="name" value="Sponson Mounted Twin-Linked Heavy Bolter"/>
                       </modifiers>
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="bbcc-9007-60a6-815d"/>
-                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="45d8-6e75-1167-9f10"/>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="bbcc-9007-60a6-815d"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="45d8-6e75-1167-9f10"/>
                       </constraints>
                     </entryLink>
                   </entryLinks>
@@ -96638,16 +97043,16 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </profile>
           </profiles>
           <entryLinks>
-            <entryLink id="c25b-06d8-f35a-059f" name="Emplacement-Mounted Earthshaker Cannon (with Earthshaker and" hidden="false" collective="false" import="true" targetId="088a-c6dc-a61c-d469" type="selectionEntry">
+            <entryLink id="c25b-06d8-f35a-059f" name="Emplacement-Mounted Earthshaker Cannon (with Earthshaker and Airburst Shells)" hidden="false" collective="false" import="true" targetId="088a-c6dc-a61c-d469" type="selectionEntry">
               <modifiers>
-                <modifier type="set" field="name" value="Emplacement-Mounted Earthshaker Cannon (with Earthshaker and"/>
+                <modifier type="set" field="name" value="Emplacement-Mounted Earthshaker Cannon (with Earthshaker and Airburst Shells)"/>
               </modifiers>
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="88ee-6cf4-f72a-f4d0"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c9e6-2f1e-2c8d-0e06"/>
               </constraints>
             </entryLink>
-            <entryLink id="8b51-0324-bbac-4ace" name="Airburst Shells) Fire Point (One Per Hull Arc, 4)" hidden="false" collective="false" import="true" targetId="2a78-0f97-20ff-f5e0" type="selectionEntry">
+            <entryLink id="8b51-0324-bbac-4ace" name="Fire Point (One Per Hull Arc, 4)" hidden="false" collective="false" import="true" targetId="2a78-0f97-20ff-f5e0" type="selectionEntry">
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d763-c050-9b04-e59b"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c9a2-0057-8169-3bab"/>
@@ -96684,6 +97089,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="25a2-7a52-632a-6b2c" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="3766-ea98-0aa7-62d0" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="f806-8a4e-d0d6-beaa" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></modifier>
       </modifiers>
       <rules>
         <rule id="d5ad-8c53-cd2a-682c" name="Lord Cypher (DA)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="98">
@@ -96709,6 +97115,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="25a2-7a52-632a-6b2c" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="3766-ea98-0aa7-62d0" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="f806-8a4e-d0d6-beaa" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></modifier><modifier type="set" value="true" field="hidden"><conditions><condition type="equalTo" value="0" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
       </modifiers>
       <rules>
         <rule id="8a95-3eed-3f9b-c87f" name="Kakophonix Prime (EC)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="104">
@@ -96734,6 +97141,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="25a2-7a52-632a-6b2c" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="3766-ea98-0aa7-62d0" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="f806-8a4e-d0d6-beaa" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></modifier>
       </modifiers>
       <rules>
         <rule id="519f-3b05-bc5d-caf1" name="Priest of Iron (SW)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="132">
@@ -96759,6 +97167,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="25a2-7a52-632a-6b2c" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="3766-ea98-0aa7-62d0" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="f806-8a4e-d0d6-beaa" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></modifier>
       </modifiers>
       <rules>
         <rule id="c764-6a1d-1b06-9022" name="Seraphim Majoris (BA)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="144">
@@ -96784,6 +97193,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="25a2-7a52-632a-6b2c" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="3766-ea98-0aa7-62d0" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="f806-8a4e-d0d6-beaa" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></modifier>
       </modifiers>
       <rules>
         <rule id="6473-7dc9-5157-298b" name="Lanistus (WE)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="160">
@@ -96809,6 +97219,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="25a2-7a52-632a-6b2c" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="3766-ea98-0aa7-62d0" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="f806-8a4e-d0d6-beaa" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></modifier>
       </modifiers>
       <rules>
         <rule id="c75d-67f5-f5cf-6312" name="Alchymus (DG)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="172">
@@ -96834,6 +97245,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="25a2-7a52-632a-6b2c" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="3766-ea98-0aa7-62d0" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="f806-8a4e-d0d6-beaa" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></modifier>
       </modifiers>
       <rules>
         <rule id="9048-c184-c2e8-244f" name="Pyre Guard (SAL)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="196">
@@ -96859,6 +97271,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="25a2-7a52-632a-6b2c" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="3766-ea98-0aa7-62d0" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="f806-8a4e-d0d6-beaa" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></modifier>
       </modifiers>
       <rules>
         <rule id="d517-a441-24cc-7d4d" name="Animatus (AL)" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="212">
@@ -96915,7 +97328,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Reach (1), Achaen Force</characteristic>
           </characteristics>
         </profile>
@@ -96950,7 +97363,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">18"</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Heavy Beam, Breaching (5+), Psychic Focus</characteristic>
           </characteristics>
         </profile>
@@ -96958,7 +97371,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">18"</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Blast (3"), Crawling Fire, Psychic Focus</characteristic>
           </characteristics>
         </profile>
@@ -96993,7 +97406,7 @@ In addition, Any wounds taken as a result of the Gets Hot Special rule on a mode
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">24"</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Barrage, Ignores Cover, Massive Blast (7"), Psychic Focus</characteristic>
           </characteristics>
         </profile>
@@ -100378,12 +100791,25 @@ Any Solar Auxilia Rifles Sections included through the use of the Overseer’s R
             </rule>
           </rules>
           <costs>
-            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
           </costs>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
               <conditions>
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="25a2-7a52-632a-6b2c" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="cd0e-57aa-1eea-f082" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="3766-ea98-0aa7-62d0" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="f806-8a4e-d0d6-beaa" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="equalTo" value="0" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -100398,12 +100824,25 @@ Any Solar Auxilia Rifles Sections included through the use of the Overseer’s R
             </rule>
           </rules>
           <costs>
-            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
           </costs>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
               <conditions>
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="25a2-7a52-632a-6b2c" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="cd0e-57aa-1eea-f082" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="3766-ea98-0aa7-62d0" shared="true" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="f806-8a4e-d0d6-beaa" shared="true" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="equalTo" value="0" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
             </modifier>
           </modifiers>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="2f2b-1f31-c455-1701" name="LI - Custodes" revision="32" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="2f2b-1f31-c455-1701" name="LI - Custodes" revision="33" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <categoryEntries>
     <categoryEntry id="ccca-a9de-0cd9-f8be" name="Legio Custodes" hidden="false">
       <infoLinks>
@@ -4703,7 +4703,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </modifiers>
       <infoLinks>
         <infoLink id="da9b-7e9f-1111-b8d6" name="Legio Custodes" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
-        <infoLink id="c932-9e3a-2d1d-7267" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="c932-9e3a-2d1d-7267" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="321c-40be-31e5-b137" name="Bulky (3)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Bulky (3)"/>
@@ -4947,10 +4947,15 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="8b99-7fde-7d87-ee5d" name="Legio Custodes" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
-        <infoLink id="1d91-530e-cea8-15f8" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="1d91-530e-cea8-15f8" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="fa9d-292f-cfc3-05c4" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="aa50-8f88-4d8a-e95f" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="dadd-05e6-bc70-fa63" name="Firing Protocols (2)" hidden="false" targetId="32a3-f599-5c92-2945" type="rule">
@@ -4966,6 +4971,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
         </infoLink>
         <infoLink id="e451-42b2-e38e-2d42" name="Deep Strike" hidden="false" targetId="f1e1-986f-c783-ca9e" type="rule"/>
         <infoLink id="e0e2-1ea9-e07d-0cd0" name="Outflank" hidden="false" targetId="bfbf-e75c-49a2-0285" type="rule"/>
+        <infoLink id="9d89-d71b-7faf-895b" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="31e9-1917-cf9e-4d1d" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
@@ -5156,7 +5162,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </modifiers>
       <infoLinks>
         <infoLink id="f386-7055-8229-9afa" name="Legio Custodes" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
-        <infoLink id="539f-d798-7127-334e" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="539f-d798-7127-334e" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="bd82-a6a3-5761-8679" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="d867-ae91-d6fc-225a" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="20af-ba00-01ba-fdfc" name="Firing Protocols (2)" hidden="false" targetId="32a3-f599-5c92-2945" type="rule">
@@ -5359,6 +5365,11 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="6aa7-2c5e-c7d4-7ccf" name="Legio Custodes" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
@@ -5372,10 +5383,11 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <modifier type="set" field="name" value="Firing Protocols (2)"/>
           </modifiers>
         </infoLink>
-        <infoLink id="5e5c-ef81-801b-9ea0" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="5e5c-ef81-801b-9ea0" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="55e1-6b70-40fb-9fb9" name="Slayer of Kings" hidden="false" targetId="18a0-0803-2b89-c8aa" type="rule"/>
         <infoLink id="604d-75a8-d80e-f1b5" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="5192-03e6-fbe6-2707" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+        <infoLink id="34e0-ac73-abc2-5b3c" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="6a87-0ed3-4f4f-1b34" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5516,12 +5528,61 @@ During a Reaction made in any Phase, a player may not choose to activate a model
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
                   </costs>
                 </entryLink>
-                <entryLink id="3440-b700-cd7c-6aa5" name="Two Solarite Power Talons" hidden="false" collective="false" import="true" targetId="bd49-770c-b509-884f" type="selectionEntry">
+                <entryLink id="3440-b700-cd7c-6aa5" name="Two Solarite Power Talons (replaces Guardian Spear and Balistus Grenade Launcher)" hidden="false" collective="false" import="true" targetId="bd49-770c-b509-884f" type="selectionEntry">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ebfd-4700-0f23-7fcd"/>
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="8d34-b34c-56f5-657a" name="Exchange Balistus Grenade Launcher" hidden="false" collective="false" import="true" defaultSelectionEntryId="60c6-f818-0a53-284f">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="90ff-8079-47f7-da4c"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9888-db7a-05c2-4999"/>
+              </constraints>
+              <modifiers>
+                <modifier type="set" value="0" field="90ff-8079-47f7-da4c"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="bd49-770c-b509-884f" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+                <modifier type="set" value="0" field="9888-db7a-05c2-4999"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="bd49-770c-b509-884f" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
+              <entryLinks>
+                <entryLink id="60c6-f818-0a53-284f" name="Balistus Grenade Launcher" hidden="false" collective="false" import="true" targetId="57d8-afa0-c948-4173" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b7b5-7a56-c03d-f5a4"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="063f-1c3a-ecf3-428e" name="Praesidium Shield" hidden="false" collective="false" import="true" targetId="6f59-3dda-0590-37c7" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="43df-0e27-7cfe-17da"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ab11-9e19-c3f6-701b" name="Lastrum Storm Bolter" hidden="false" collective="false" import="true" targetId="b3bf-5df7-9ac4-c0cf" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9d97-d3d8-0049-f746"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ed6a-32b4-c308-27e0" name="Adrathic Destructor" hidden="false" collective="false" import="true" targetId="8339-4003-fe88-b536" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3f72-f218-9914-11c6"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="061f-ac08-54f8-6cc5" name="Solarite Power Talon" hidden="false" collective="false" import="true" targetId="208d-ad3b-4008-334e" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="643d-bf52-7fc6-6a32"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -5546,7 +5607,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </modifiers>
       <infoLinks>
         <infoLink id="caec-37db-a9c8-10f0" name="Legio Custodes" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
-        <infoLink id="4cd7-416b-9324-6d36" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="4cd7-416b-9324-6d36" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="62b9-24fb-c8c6-6aac" name="Bulky (4)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Bulky (4)"/>
@@ -5679,7 +5740,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                   </costs>
                 </entryLink>
-                <entryLink id="5612-ed10-f7c8-c0d9" name="Two Solarite Power Talons" hidden="false" collective="false" import="true" targetId="bd49-770c-b509-884f" type="selectionEntry">
+                <entryLink id="5612-ed10-f7c8-c0d9" name="Two Solarite Power Talons (replaces Lastrum Storm Bolter and Solarite Power Gauntlet)" hidden="false" collective="false" import="true" targetId="bd49-770c-b509-884f" type="selectionEntry">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2545-5cd6-579e-6e56"/>
                   </constraints>
@@ -5687,12 +5748,53 @@ During a Reaction made in any Phase, a player may not choose to activate a model
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                   </costs>
                 </entryLink>
-                <entryLink id="8d74-d5b7-0319-771a" name="Meridian Swords" hidden="false" collective="false" import="true" targetId="9664-33bc-927e-5ba3" type="selectionEntry">
+                <entryLink id="8d74-d5b7-0319-771a" name="Meridian Swords (replaces Lastrum Storm Bolter and Solarite Power Gauntlet)" hidden="false" collective="false" import="true" targetId="9664-33bc-927e-5ba3" type="selectionEntry">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0f7d-46fe-1ff6-cd03"/>
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="9740-7e73-7c52-0f19" name="Exchange Lastrum Storm Bolter" hidden="false" collective="false" import="true" defaultSelectionEntryId="05d1-49ef-ca0b-fcde">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9aaf-88d7-1f0d-4e9d"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="125b-2738-730a-a6dc"/>
+              </constraints>
+              <modifiers>
+                <modifier type="set" value="0" field="9aaf-88d7-1f0d-4e9d"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="bd49-770c-b509-884f" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="9664-33bc-927e-5ba3" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+                <modifier type="set" value="0" field="125b-2738-730a-a6dc"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="bd49-770c-b509-884f" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="9664-33bc-927e-5ba3" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
+              <entryLinks>
+                <entryLink id="05d1-49ef-ca0b-fcde" name="Lastrum Storm Bolter" hidden="false" collective="false" import="true" targetId="b3bf-5df7-9ac4-c0cf" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e81b-ef2a-a10f-1de9"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="44d2-8e3a-d6a8-039e" name="Solarite Power Talon" hidden="false" collective="false" import="true" targetId="208d-ad3b-4008-334e" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c811-ab24-b405-02c0"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="9c42-afa7-64b1-d8f4" name="Twin-Linked Adrathic Destructor" hidden="false" collective="false" import="true" targetId="6613-a83e-8274-6e06" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e243-b6e4-d586-74d1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="8152-764e-cb81-6417" name="Infernus Firepike" hidden="false" collective="false" import="true" targetId="f944-64cf-5589-d29a" type="selectionEntry">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0e23-4572-5c11-0bf8"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -5714,10 +5816,15 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="b7dc-ed85-8521-c812" name="Legio Custodes" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
-        <infoLink id="bd44-32ad-839f-78c5" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="bd44-32ad-839f-78c5" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="e7a2-7fda-3468-34a5" name="Bulky (4)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Bulky (4)"/>
@@ -5731,6 +5838,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <modifier type="set" field="name" value="Firing Protocols (2)"/>
           </modifiers>
         </infoLink>
+        <infoLink id="5690-b092-be0c-b686" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="f700-686a-bb15-c873" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5869,7 +5977,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
                   </costs>
                 </entryLink>
-                <entryLink id="959c-0e80-0f6f-0c95" name="Venatarii Lance" hidden="false" collective="false" import="true" targetId="ed5f-4ccf-bf7d-fc89" type="selectionEntry">
+                <entryLink id="959c-0e80-0f6f-0c95" name="Venatarii Lance (replaces Tarsus Buckler and Kinetic Destroyer)" hidden="false" collective="false" import="true" targetId="ed5f-4ccf-bf7d-fc89" type="selectionEntry">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2752-c4fe-29cb-4204"/>
                   </constraints>
@@ -5877,7 +5985,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
-                <entryLink id="1bc2-948f-8453-a7a8" name="Two Solarite Power Talons" hidden="false" collective="false" import="true" targetId="bd49-770c-b509-884f" type="selectionEntry">
+                <entryLink id="1bc2-948f-8453-a7a8" name="Two Solarite Power Talons (replaces Tarsus Buckler and Kinetic Destroyer)" hidden="false" collective="false" import="true" targetId="bd49-770c-b509-884f" type="selectionEntry">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ca5f-28b5-e983-7f58"/>
                   </constraints>
@@ -5885,7 +5993,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
-                <entryLink id="ef47-0a3e-d8e5-ab6a" name="Meridian Swords" hidden="false" collective="false" import="true" targetId="9664-33bc-927e-5ba3" type="selectionEntry">
+                <entryLink id="ef47-0a3e-d8e5-ab6a" name="Meridian Swords (replaces Tarsus Buckler and Kinetic Destroyer)" hidden="false" collective="false" import="true" targetId="9664-33bc-927e-5ba3" type="selectionEntry">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="41c9-5b65-69c9-6381"/>
                   </constraints>
@@ -5897,7 +6005,10 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             </selectionEntryGroup>
             <selectionEntryGroup id="ba1d-d9e8-aa7d-2ded" name="The Venataris Shield Captain may select the following option, in addi…" hidden="false" collective="false" import="true">
               <entryLinks>
-                <entryLink id="877c-5d20-6f9a-2a28" name="Kinetic Destroyer" hidden="false" collective="false" import="true" targetId="d232-87d0-dcb8-fbae" type="selectionEntry">
+                <entryLink id="877c-5d20-6f9a-2a28" name="Kinetic Destroyer" hidden="false" collective="false" import="true" targetId="0385-9b61-1f90-f0a0" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="0" field="c19a-bc0c-e6e5-c2e4"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="ed5f-4ccf-bf7d-fc89" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="bd49-770c-b509-884f" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="9664-33bc-927e-5ba3" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+                  </modifiers>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c19a-bc0c-e6e5-c2e4"/>
                   </constraints>
@@ -6023,7 +6134,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
-                <entryLink id="b751-db14-1cf9-7649" name="Pytherite Spear" hidden="false" collective="false" import="true" targetId="7cdd-1a11-a127-f5bd" type="selectionEntry">
+                <entryLink id="b751-db14-1cf9-7649" name="Pyrithite Spear" hidden="false" collective="false" import="true" targetId="4620-e360-7dd2-f908" type="selectionEntry">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9c88-5e44-1ac2-d569"/>
                   </constraints>
@@ -6152,10 +6263,16 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="cc56-fd79-feff-ba21" name="Legio Custodes" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
         <infoLink id="addc-176a-5c42-e7ad" name="Auramite Talon" hidden="false" targetId="d9e3-360c-2534-4a58" type="rule"/>
+        <infoLink id="c578-b40f-664e-abde" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="2332-71ea-924d-524a" name="Dreadnought Unit Type" hidden="false" targetId="4280-4963-02b5-e31d" primary="false"/>
@@ -6763,12 +6880,18 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="fbf2-30ad-576f-acad" name="Legio Custodes" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
         <infoLink id="99ec-c8d9-bfaf-e46e" name="Power of the Machine Spirit" hidden="false" targetId="5a93-13e0-809d-782a" type="rule"/>
         <infoLink id="5445-d8e4-b4d3-a6ba" name="Assault Vehicle" hidden="false" targetId="aa61-11f6-2bb5-7c0e" type="rule"/>
         <infoLink id="5aa2-9c5d-f3e8-9774" name="Gravitic Repulsion" hidden="false" targetId="90c1-55c0-a8f9-c8de" type="rule"/>
+        <infoLink id="c7bf-5a44-f4a0-42d3" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="b378-c553-ade5-f4ac" name="Vehicle:" hidden="false" targetId="e2b6-b770-784c-9e95" primary="false"/>
@@ -7223,12 +7346,18 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="cedd-776b-628c-0a05" name="Legio Custodes" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
         <infoLink id="690b-b73b-416d-62d0" name="Power of the Machine Spirit" hidden="false" targetId="5a93-13e0-809d-782a" type="rule"/>
         <infoLink id="29c3-dd09-687a-051e" name="Assault Vehicle" hidden="false" targetId="aa61-11f6-2bb5-7c0e" type="rule"/>
         <infoLink id="1605-94f1-6a63-3057" name="Gravitic Repulsion" hidden="false" targetId="90c1-55c0-a8f9-c8de" type="rule"/>
+        <infoLink id="b4c7-6ea7-0531-53c1" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="ef13-67e9-8e9b-27ee" name="Vehicle:" hidden="false" targetId="e2b6-b770-784c-9e95" primary="false"/>

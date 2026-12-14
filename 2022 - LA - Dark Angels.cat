@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="ee5e-198e-1b19-4b9f" name="LA -   I: Dark Angels" revision="54" battleScribeVersion="2.03" authorName="revivedtitan" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="ee5e-198e-1b19-4b9f" name="LA -   I: Dark Angels" revision="55" battleScribeVersion="2.03" authorName="revivedtitan" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="7653-8041-8d1c-c872" name="Dreadwing Interemptor Squad" hidden="false" collective="false" import="false" targetId="3008-e8ed-9e97-71c9" type="selectionEntry">
       <categoryLinks>
@@ -3008,7 +3008,7 @@
       </modifiers>
       <categoryLinks>
         <categoryLink id="e05b-ff48-cc34-dd2f" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <categoryLink id="1352-2f9a-0805-5172" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="1352-2f9a-0805-5172" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="c18a-a00e-7445-1d3d" name="Veteran Assault Squad" hidden="false" collective="false" import="true" targetId="9610-7f5e-00aa-54d2" type="selectionEntry">
@@ -6529,14 +6529,25 @@ Legion and Legiones Astartes (Dark Angels) special rules is referred to as the r
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="a4ee-e424-f3c1-c22c" name="Warlord: The Fallen" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="99">
+          <description>If chosen as the army's Warlord, Luther automatically has The Fallen as his Warlord Trait and may not select any other Warlord Trait. Luther and any units with the Legiones Astartes (Dark Angels) Special Rule in a Detachment he is selected in gains the Hatred (Dark Angels) Special Rule. Additionally, an army with Luther as its Warlord may make an additional Reaction during the opponent’s Assault phase as long as Luther has not been removed as a casualty.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="2646-be49-2a2c-818d" name="Legiones Astartes (Dark Angels)" hidden="false" targetId="513e-0647-996a-6229" type="rule"/>
-        <infoLink id="aa05-955c-6749-7aff" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="aa05-955c-6749-7aff" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="b218-c2c3-257a-e1d8" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="2af8-4fd3-d9ad-0f83" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="eced-ab23-1efc-e5c6" name="Secrets and Lies" hidden="false" targetId="b80f-d521-c4a8-dc14" type="rule"/>
         <infoLink id="fd64-51dd-ea5d-4e0e" name="Damnation's Destiny" hidden="false" targetId="ca7c-5d9d-8b14-258f" type="rule"/>
+        <infoLink id="5514-0430-bcde-444d" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="59e9-6a21-dea7-cd3c" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -6624,10 +6635,10 @@ Legion and Legiones Astartes (Dark Angels) special rules is referred to as the r
       </modifiers>
       <infoLinks>
         <infoLink id="e447-d568-6dff-8ed9" name="Legiones Astartes (Dark Angels)" hidden="false" targetId="513e-0647-996a-6229" type="rule"/>
-        <infoLink id="ad2d-a959-46be-ef5d" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="ad2d-a959-46be-ef5d" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="3415-f498-6bdd-afbe" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="292a-0aaf-ce91-986e" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
-        <infoLink id="5a70-e2c9-5808-27f0" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="5a70-e2c9-5808-27f0" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="b51a-ff96-11ca-dbf3" name="Adamantium Will (3+)" hidden="false" targetId="4380-44a5-f01a-d964" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Adamantium Will (3+)"/>
@@ -6829,16 +6840,30 @@ Legion and Legiones Astartes (Dark Angels) special rules is referred to as the r
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </selectionEntry>
-              </selectionEntries>
-              <entryLinks>
-                <entryLink id="80b5-5179-6dc8-5246" name="Thunder Hammer" hidden="false" collective="false" import="true" targetId="e6cc-bfce-a4d9-301c" type="selectionEntry">
+                <selectionEntry id="80da-faba-61bc-825c" name="Thunder Hammer (replaces Terranic Greatsword)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="101">
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0eaa-412b-f626-30fe"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d279-3ddc-cb79-cbc8"/>
                   </constraints>
+                  <entryLinks>
+                    <entryLink id="ae5c-8cfc-50f8-1d73" name="Thunder Hammer" hidden="false" collective="false" import="true" targetId="e6cc-bfce-a4d9-301c" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ef00-f175-a17a-a341"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb0d-031e-3093-2dd4"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="5b1e-d1f8-6e69-3730" name="Plasma-Caster" hidden="false" collective="false" import="true" targetId="1951-78d7-bb2c-6219" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fa79-d08e-9b48-66f7"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9d20-b818-e706-c5d7"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                   </costs>
-                </entryLink>
+                </selectionEntry>
+              </selectionEntries>
+              <entryLinks>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -6935,16 +6960,30 @@ Legion and Legiones Astartes (Dark Angels) special rules is referred to as the r
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </selectionEntry>
-              </selectionEntries>
-              <entryLinks>
-                <entryLink id="e658-3c25-9bd3-64b9" name="Thunder Hammer" hidden="false" collective="false" import="true" targetId="e6cc-bfce-a4d9-301c" type="selectionEntry">
+                <selectionEntry id="a152-cd72-2731-9d59" name="Thunder Hammer (replaces Terranic Greatsword)" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="101">
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e36b-3503-e9fe-d885"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3609-3ee0-556f-98fa"/>
                   </constraints>
+                  <entryLinks>
+                    <entryLink id="205e-2fdf-83a0-89fc" name="Thunder Hammer" hidden="false" collective="false" import="true" targetId="e6cc-bfce-a4d9-301c" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0750-b4fb-4437-22be"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5ebb-5674-7737-530c"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="5ebd-e791-4329-0d02" name="Plasma-Caster" hidden="false" collective="false" import="true" targetId="1951-78d7-bb2c-6219" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="461b-c6d7-4d36-2d4e"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="34e8-2361-6af0-6e5d"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                   </costs>
-                </entryLink>
+                </selectionEntry>
+              </selectionEntries>
+              <entryLinks>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="0b5f-9393-a2c4-9eee" name="The Order Preceptor Indomitus may take a:" hidden="false" collective="false" import="true">

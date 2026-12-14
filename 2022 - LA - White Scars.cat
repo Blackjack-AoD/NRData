@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="caa9-c50e-8eed-2259" name="LA -   V: White Scars" revision="61" battleScribeVersion="2.03" authorName="Mr_Dark, UrsinePatriarch" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="caa9-c50e-8eed-2259" name="LA -   V: White Scars" revision="62" battleScribeVersion="2.03" authorName="Mr_Dark, UrsinePatriarch" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="a738-6a11-dfe7-286c" name="V: White Scars" hidden="false" collective="false" import="false" targetId="e01e-5cdd-e512-8353" type="selectionEntry">
       <modifiers>
@@ -3397,7 +3397,7 @@
       </modifiers>
       <categoryLinks>
         <categoryLink id="434f-91ea-ac5c-bc6a" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <categoryLink id="36ba-1cf2-4d7e-b0ed" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="36ba-1cf2-4d7e-b0ed" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="dbbe-5e89-5f26-d321" name="Wind Rider Brethren" hidden="false" collective="false" import="true" targetId="0a4c-2be1-9dde-7f42" type="selectionEntry">
@@ -4668,24 +4668,13 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1984-28ec-4b99-31de"/>
               </constraints>
               <entryLinks>
-                <entryLink id="6564-e7ca-345e-3fcc" name="Two Power Tulwars (replaces Power Glaive" hidden="false" collective="false" import="true" targetId="66c4-196d-e361-9ecf" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Two Power Tulwars (replaces Power Glaive"/>
-                  </modifiers>
+                <entryLink id="1f21-f449-ee07-ff63" name="Two Power Tulwars" hidden="false" collective="false" import="true" targetId="390f-b5ba-b954-c87f" type="selectionEntry">
                   <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6a2a-3d94-c265-3dc2"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8022-feb1-3fe0-e9ab"/>
+                    <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="a6e1-2ee6-9147-5e43"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="9c95-2836-c78a-134b"/>
                   </constraints>
                 </entryLink>
-                <entryLink id="daa3-903f-0592-1f7f" name="Bolt Pistol or Combi-Bolter)" hidden="false" collective="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Bolt Pistol or Combi-Bolter)"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2b5d-4b00-4f96-19a4"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ce18-bace-870d-74fe"/>
-                  </constraints>
-                </entryLink>
+
               </entryLinks>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
@@ -5590,10 +5579,20 @@ May join units that include models with the Cavalry Unit Type despite the usual 
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="e309-2640-725b-dc94" name="Warlord: Stormseer’s Fury" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="125">
+          <description>If chosen as the army's Warlord, Targutai Yesugei automatically has Stormseer’s Fury as his Warlord Trait and may not select any other Warlord Trait. Targutai Yesugei and any unit he has joined gain the Hatred (Traitors) Special Rule. In addition, an army with Targutai Yesugei as the warlord gains an additional reaction in the Opposing Player’s Shooting phase as long as Targutai Yesugei has not been removed as a casualty.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="0e6e-54ff-d564-012a" name="Legiones Astartes (White Scars)" hidden="false" targetId="4b54-8bd0-9fdd-cbc4" type="rule"/>
-        <infoLink id="2504-b4ef-53a6-12fd" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="2504-b4ef-53a6-12fd" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="3d08-78f6-de64-19de" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="8fff-43bf-82ee-1eb8" name="Adamantium Will (3+)" hidden="false" targetId="4380-44a5-f01a-d964" type="rule">
           <modifiers>
@@ -5602,6 +5601,7 @@ May join units that include models with the Cavalry Unit Type despite the usual 
         </infoLink>
         <infoLink id="8acb-94cd-cfd7-48d8" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="1e42-6793-f73a-57df" name="Master of the Zadyin Arga" hidden="false" targetId="1461-35b5-b8b3-8d69" type="rule"/>
+        <infoLink id="8388-88b4-006c-4b54" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="3f15-cd16-1f48-94a7" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5721,7 +5721,7 @@ May join units that include models with the Cavalry Unit Type despite the usual 
       </modifiers>
       <infoLinks>
         <infoLink id="2f8b-8af1-c5df-79ad" name="Legiones Astartes (White Scars)" hidden="false" targetId="4b54-8bd0-9fdd-cbc4" type="rule"/>
-        <infoLink id="7a6c-bb54-2373-1f89" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="7a6c-bb54-2373-1f89" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="8c46-f05c-134f-a448" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="4150-3c74-cd1e-66c3" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="06ea-7a2f-5046-b73e" name="Inexorable" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
@@ -6410,24 +6410,13 @@ May join units that include models with the Cavalry Unit Type despite the usual 
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f3ab-40ab-eac3-75a6"/>
               </constraints>
               <entryLinks>
-                <entryLink id="b8b6-c26a-cc30-bb84" name="Two Power Tulwars (replaces Power Glaive" hidden="false" collective="false" import="true" targetId="66c4-196d-e361-9ecf" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Two Power Tulwars (replaces Power Glaive"/>
-                  </modifiers>
+                <entryLink id="20cf-f056-96b1-c45b" name="Two Power Tulwars" hidden="false" collective="false" import="true" targetId="390f-b5ba-b954-c87f" type="selectionEntry">
                   <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="607f-7fd9-c628-1084"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="42c9-5aa0-546d-8bfb"/>
+                    <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="cbeb-c4cf-a4ff-608d"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="ab77-7b77-eeb9-2d52"/>
                   </constraints>
                 </entryLink>
-                <entryLink id="4bed-eeb4-3200-0e51" name="Bolt Pistol or Combi-Bolter)" hidden="false" collective="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Bolt Pistol or Combi-Bolter)"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e08e-3435-5aeb-423b"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fec9-2915-83a5-c246"/>
-                  </constraints>
-                </entryLink>
+
               </entryLinks>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>

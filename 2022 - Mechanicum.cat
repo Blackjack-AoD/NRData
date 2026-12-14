@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="c247-da79-1654-d39e" name="Mechanicum" revision="63" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue" publicationId="3886-76e5-438f-159f">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="c247-da79-1654-d39e" name="Mechanicum" revision="64" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue" publicationId="3886-76e5-438f-159f">
   <entryLinks>
     <entryLink id="29c6-0ec7-0162-e817" name="Mechanicum" hidden="false" collective="false" import="false" targetId="ddf5-d792-3146-6e9a" type="selectionEntry">
       <modifiers>
@@ -3376,6 +3376,12 @@
               </modifiers>
               <description>A unit with this special rule may include up to two additional Arcuitor Magisterium for 110 points each. When deployed onto the battlefield (either at the start of the battle or when arriving from Reserves), all models with this special rule in a unit must be deployed within unit coherency, but afterwards operate independently and are not treated as a unit.</description>
             </rule>
+            <rule id="b28a-6328-3c23-d230" name="Hunter Killer (Liber Panoptica additions)" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="28">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden"><conditions><condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions></modifier>
+              </modifiers>
+              <description>In addition to the normal options presented in the Hunter Killer Special Rule, an Arcuitor may choose to instead be joined by one of the following for their normal points cost: a Domitar Battle-Automata Maniple (see page 31, Liber Mechanicum); a Sarumiat Battle-Automata Maniple (see page 20, Liber Ingenium); or a Cyber-Carnivora Pack (see page 42, Liber Ingenium). These units are taken as separate selections in the army list.</description>
+            </rule>
           </rules>
           <infoLinks>
             <infoLink id="f23f-5b3c-2874-6306" name="Scout" hidden="true" targetId="aacf-9a7e-982d-b793" type="rule">
@@ -3585,41 +3591,6 @@ This unit may be upgraded freely as described in their profile, though they may 
               </constraints>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
-              </costs>
-            </entryLink>
-          </entryLinks>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </selectionEntryGroup>
-        <selectionEntryGroup id="68e6-ab7c-713d-6d7e" name="Liber Panoptica: the following for their normal points cost:" hidden="false" collective="false" import="true">
-          <entryLinks>
-            <entryLink id="367a-2120-24b7-e3d7" name="A Domitar Battle-Automata Maniple" hidden="false" collective="false" import="true" targetId="99dc-c959-665e-3389" type="selectionEntry">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="052b-80d6-04bb-12ec"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="31"/>
-              </costs>
-            </entryLink>
-            <entryLink id="a96d-2321-3043-7546" name="A Sarumiat Battle-Automata Maniple" hidden="false" collective="false" import="true" targetId="abbc-6e7e-3a99-a33f" type="selectionEntry">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3390-4be7-d652-790a"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-              </costs>
-            </entryLink>
-            <entryLink id="770e-658b-e564-4d2a" name="A Cyber-Carnivora Pack" hidden="false" collective="false" import="true" targetId="f8f3-2618-92a7-d6bc" type="selectionEntry">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3a8e-67bf-1800-e8e8"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="42"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -9135,7 +9106,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         </modifier>
       </modifiers>
       <infoLinks>
-        <infoLink id="779b-c1c0-7ce9-948a" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="779b-c1c0-7ce9-948a" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="561d-c548-2ca1-721c" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="56aa-8abc-275a-1531" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="f209-95bf-c516-b19f" name="Firing Protocols (2)" hidden="false" targetId="32a3-f599-5c92-2945" type="rule">
@@ -9176,6 +9147,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                 <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
                 <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier type="set" value="4" field="57ee-1126-32a9-5672"><conditions><condition type="atLeast" value="1" field="selections" scope="ebd0-065e-2893-176c" childId="b670-2921-1c80-2359" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+                <modifier type="set" value="5" field="cc42-7ed5-7092-5c84"><conditions><condition type="atLeast" value="1" field="selections" scope="ebd0-065e-2893-176c" childId="8116-0d70-b8ea-3114" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+                <modifier type="set" value="3" field="f111-2ce5-dd12-d6b0"><conditions><condition type="atLeast" value="1" field="selections" scope="ebd0-065e-2893-176c" childId="8116-0d70-b8ea-3114" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
             </profile>
           </profiles>
           <entryLinks>
@@ -9270,6 +9246,18 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
+                <entryLink id="875b-b2d7-dd64-7550" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden"><conditions><condition type="lessThan" value="1" field="selections" scope="ebd0-065e-2893-176c" childId="8116-0d70-b8ea-3114" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="43d0-dd8d-e602-b201"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="9ea4-7151-8276-3d6f" name="Exchange Laspistol" hidden="false" collective="false" import="true" defaultSelectionEntryId="ffc7-59bc-7e31-1950">
@@ -9449,6 +9437,9 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="90ff-0f08-d187-78bb" name="The Magos Prime may take one of the following additional weapon optio…" hidden="false" collective="false" import="true">
+  <modifiers>
+    <modifier type="set" value="2" field="0c02-8c9c-d311-576b"><conditions><condition type="atLeast" value="1" field="selections" scope="ebd0-065e-2893-176c" childId="b670-2921-1c80-2359" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+  </modifiers>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0c02-8c9c-d311-576b"/>
               </constraints>
@@ -9518,6 +9509,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                   </costs>
                 </entryLink>
                 <entryLink id="e714-b32c-677b-4282" name="Rad Furnace" hidden="false" collective="false" import="true" targetId="18da-a26c-bdd4-8a5f" type="selectionEntry">
+<modifiers><modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="ebd0-065e-2893-176c" childId="b670-2921-1c80-2359" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier></modifiers>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="98d5-8a0e-bcf9-a103"/>
                   </constraints>
@@ -9552,7 +9544,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="115"/>
       </costs>
       <entryLinks>
-        <entryLink id="78ce-3a0d-5eed-d0b0" name="Orders of Lesser Techno-Arcana" hidden="false" collective="false" import="true" targetId="4f2f-af91-e04b-35aa" type="selectionEntryGroup"/>
+        <entryLink id="78ce-3a0d-5eed-d0b0" name="Orders of Lesser Techno-Arcana" hidden="false" collective="false" import="true" targetId="4f2f-af91-e04b-35aa" type="selectionEntryGroup">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fabc-1444-d691-5bb8"/>
+          </constraints>
+        </entryLink>
       </entryLinks>
     </selectionEntry>
     <selectionEntry id="e642-8815-4915-70a5" name="Magos Prime on Abeyant" hidden="false" collective="false" import="true" type="unit" publicationId="bec5-3f6f-4d35-e82f" page="8">
@@ -9564,7 +9560,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         </modifier>
       </modifiers>
       <infoLinks>
-        <infoLink id="a001-b657-2516-e7be" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="a001-b657-2516-e7be" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="5fd8-d18d-2183-570f" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="22cf-6e55-5f47-8a41" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="f42e-ee3e-f5c7-e9c2" name="Firing Protocols (2)" hidden="false" targetId="32a3-f599-5c92-2945" type="rule">
@@ -9608,6 +9604,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                 <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
                 <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier type="set" value="4" field="57ee-1126-32a9-5672"><conditions><condition type="atLeast" value="1" field="selections" scope="e642-8815-4915-70a5" childId="b670-2921-1c80-2359" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+                <modifier type="set" value="5" field="cc42-7ed5-7092-5c84"><conditions><condition type="atLeast" value="1" field="selections" scope="e642-8815-4915-70a5" childId="8116-0d70-b8ea-3114" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+                <modifier type="set" value="3" field="f111-2ce5-dd12-d6b0"><conditions><condition type="atLeast" value="1" field="selections" scope="e642-8815-4915-70a5" childId="8116-0d70-b8ea-3114" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+              </modifiers>
             </profile>
           </profiles>
           <entryLinks>
@@ -9873,6 +9874,9 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="9053-775c-01c7-5f51" name="The Magos Prime on Abeyant may take one of the following additional w…" hidden="false" collective="false" import="true">
+  <modifiers>
+    <modifier type="set" value="2" field="aa0c-e2ea-0260-08ee"><conditions><condition type="atLeast" value="1" field="selections" scope="e642-8815-4915-70a5" childId="b670-2921-1c80-2359" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
+  </modifiers>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aa0c-e2ea-0260-08ee"/>
               </constraints>
@@ -9942,6 +9946,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                   </costs>
                 </entryLink>
                 <entryLink id="cb6e-544d-c62d-0580" name="Rad Furnace" hidden="false" collective="false" import="true" targetId="18da-a26c-bdd4-8a5f" type="selectionEntry">
+<modifiers><modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="e642-8815-4915-70a5" childId="b670-2921-1c80-2359" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier></modifiers>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="486e-3aa3-745b-1215"/>
                   </constraints>
@@ -9976,7 +9981,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="145"/>
       </costs>
       <entryLinks>
-        <entryLink id="e818-924c-c1f1-dc56" name="Orders of Lesser Techno-Arcana" hidden="false" collective="false" import="true" targetId="4f2f-af91-e04b-35aa" type="selectionEntryGroup"/>
+        <entryLink id="e818-924c-c1f1-dc56" name="Orders of Lesser Techno-Arcana" hidden="false" collective="false" import="true" targetId="4f2f-af91-e04b-35aa" type="selectionEntryGroup">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c95e-fdca-0ec2-d9d0"/>
+          </constraints>
+        </entryLink>
       </entryLinks>
     </selectionEntry>
     <selectionEntry id="1443-b7ef-9cf2-ed4f" name="Skitarii Centurius" hidden="false" collective="false" import="true" type="unit" publicationId="bec5-3f6f-4d35-e82f" page="10">
@@ -9988,7 +9997,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         </modifier>
       </modifiers>
       <infoLinks>
-        <infoLink id="aa2e-aeb8-e282-35c0" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="aa2e-aeb8-e282-35c0" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="1225-77d6-80d5-ce2e" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="32c1-3509-fced-9de9" name="Precision Shots (6+)" hidden="false" targetId="4b71-81ee-31f4-fa09" type="rule">
           <modifiers>
@@ -10276,7 +10285,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         </modifier>
       </modifiers>
       <infoLinks>
-        <infoLink id="0db4-f0c6-dd7a-6b9e" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="0db4-f0c6-dd7a-6b9e" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="7ff7-ee36-44ca-dba0" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="f28f-03c1-c578-65e9" name="Bulky (2)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
           <modifiers>
@@ -10689,18 +10698,29 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="ca72-d2a9-7dcb-f74d" name="Warlord: Ever-Vigilant" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="13">
+          <description>See page 15 of the Liber Mechanicum for this Warlord Trait.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="e073-34ef-679c-21b7" name="Battlesmith (3+)" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Battlesmith (3+)"/>
           </modifiers>
         </infoLink>
-        <infoLink id="7810-9797-77af-9793" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="7810-9797-77af-9793" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="bec5-1860-5870-9ef1" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="8f3f-5e7f-7a9c-6100" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="d258-9bd7-219e-f7a5" name="Master Cybertheurgist: Magister Machinis" hidden="false" targetId="d98c-e169-019d-b751" type="rule"/>
         <infoLink id="3f8e-bd0a-773d-f1b4" name="High Techno-arcana: Technoarchaeologica" hidden="false" targetId="3b14-6928-6e30-8abe" type="rule"/>
+        <infoLink id="dff0-eb00-c039-fdc4" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="8244-d842-ab58-6951" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -10906,14 +10926,24 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="9225-6173-e2c7-43f6" name="Warlord: The Logic of Victory" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="15">
+          <description>See page 16 of the Liber Mechanicum for this Warlord Trait.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="2dc5-4d6e-9138-c46e" name="Battlesmith (3+)" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Battlesmith (3+)"/>
           </modifiers>
         </infoLink>
-        <infoLink id="0e6b-8f72-6a48-c4e9" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="0e6b-8f72-6a48-c4e9" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="b3db-ff62-84c6-eee0" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="d481-4a71-afdd-1038" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="2c18-2f34-76e9-5d7e" name="Feudal Hierarchy" hidden="false" targetId="7d4f-c9a9-f9c0-b49a" type="rule"/>
@@ -10923,6 +10953,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
           </modifiers>
         </infoLink>
         <infoLink id="b279-c4f4-d025-49f3" name="Patris Cybernetica" hidden="false" targetId="0893-4bd0-d5a1-14db" type="rule"/>
+        <infoLink id="9aac-ca28-3286-0ada" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="7190-f23d-b3d8-1a41" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -12404,21 +12435,6 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="94d5-7477-43ac-fe96" name="The unit may purchase:" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="0529-474a-fa17-51c5" name="Incunabulan Jet Packs" hidden="false" collective="false" import="true" targetId="9faf-7242-dc40-c3e5" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Incunabulan Jet Packs"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a62f-2248-01a3-b639"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="45"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
           </selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -12438,6 +12454,21 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             <entryLink id="fcda-263d-0db1-3fd5" name="Porphetian Armoured Carrier" hidden="false" collective="false" import="true" targetId="8341-70d0-a28a-eeb9" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
+        <selectionEntryGroup id="c771-1eab-49ec-2665" name="The unit may purchase:" hidden="false" collective="false" import="true">
+                      <entryLinks>
+                        <entryLink id="c56a-e0c6-c2a3-2735" name="Incunabulan Jet Packs" hidden="false" collective="false" import="true" targetId="9faf-7242-dc40-c3e5" type="selectionEntry">
+                          <modifiers>
+                            <modifier type="set" field="name" value="Incunabulan Jet Packs"/>
+                          </modifiers>
+                          <constraints>
+                            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a9b5-181e-2f62-f5b2"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="45"/>
+                          </costs>
+                        </entryLink>
+                      </entryLinks>
+                    </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="c274-7d92-9796-5e76" name="Triaros Guardian" hidden="false" collective="false" import="true" type="unit" publicationId="bec5-3f6f-4d35-e82f" page="27">
@@ -12456,7 +12487,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
           </modifiers>
         </infoLink>
         <infoLink id="5042-99e7-d84c-83ef" name="Defensor-Grid Projector" hidden="false" targetId="8e87-3e37-9f44-6b86" type="rule"/>
-        <infoLink id="a89a-fdb4-3829-4604" name="Void Shields (1)" hidden="false" targetId="3487-022f-d163-9bf9" type="rule">
+        <infoLink id="a89a-fdb4-3829-4604" name="Void Shields (1)" hidden="false" targetId="c503-f5b8-3da0-16e6" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Void Shields (1)"/>
           </modifiers>
@@ -14117,26 +14148,6 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                 </selectionEntry>
               </selectionEntries>
             </selectionEntryGroup>
-            <selectionEntryGroup id="87d7-9518-26e2-4b04" name="The unit may be equipped with any of the following:" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="f177-24bd-effb-389a" name="Arc Grenades" hidden="false" collective="false" import="true" targetId="15f8-6538-6432-2afc" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="631c-20fc-c972-a57f"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="a51e-96a3-70d4-3945" name="Pteraxii Talons" hidden="false" collective="false" import="true" targetId="ce06-7fdf-c3f5-bec7" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9f40-6f73-c13b-b61b"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
           </selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
@@ -14301,26 +14312,6 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                 </selectionEntry>
               </selectionEntries>
             </selectionEntryGroup>
-            <selectionEntryGroup id="7270-9cc4-6476-4e62" name="The unit may be equipped with any of the following:" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="6e08-09f9-f6c1-33f1" name="Arc Grenades" hidden="false" collective="false" import="true" targetId="15f8-6538-6432-2afc" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3d1e-6c15-a2b4-197b"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="eed4-f4f7-0bbf-3bd1" name="Pteraxii Talons" hidden="false" collective="false" import="true" targetId="ce06-7fdf-c3f5-bec7" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="27cb-20c4-08df-8f8f"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
             <selectionEntryGroup id="cb79-fdbe-aad5-b4b9" name="The Pteraxii Alpha may take one of the following:" hidden="false" collective="false" import="true">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c206-841c-a07a-6540"/>
@@ -14400,6 +14391,26 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
+        <selectionEntryGroup id="a473-2209-a16a-c1c0" name="The unit may be equipped with any of the following:" hidden="false" collective="false" import="true">
+                      <entryLinks>
+                        <entryLink id="2c4d-6de0-5209-c0d9" name="Arc Grenades" hidden="false" collective="false" import="true" targetId="15f8-6538-6432-2afc" type="selectionEntry">
+                          <constraints>
+                            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b58e-d925-9ad8-058c"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+                          </costs>
+                        </entryLink>
+                        <entryLink id="d866-57fa-579c-364f" name="Pteraxii Talons" hidden="false" collective="false" import="true" targetId="ce06-7fdf-c3f5-bec7" type="selectionEntry">
+                          <constraints>
+                            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8261-5251-57e1-69a4"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+                          </costs>
+                        </entryLink>
+                      </entryLinks>
+                    </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="60"/>
@@ -15527,7 +15538,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             <modifier type="set" field="name" value="Hammer of Wrath (2)"/>
           </modifiers>
         </infoLink>
-        <infoLink id="b363-8540-ec3e-c271" name="Thanatar Maniple" hidden="false" targetId="63c3-5cb6-1111-b0d1" type="rule"/>
+        <infoLink id="b363-8540-ec3e-c271" name="Thanatar Maniple" hidden="false" targetId="c149-a9f6-4cbe-aa10" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="7453-d828-bae7-e869" name="Automata Unit Type" hidden="false" targetId="d8ab-8e21-e193-63ba" primary="false"/>
@@ -15684,81 +15695,6 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup id="08dd-f47c-1159-62b5" name="Exchange Two Hydraulic Claws" hidden="false" collective="false" import="true" defaultSelectionEntryId="7e35-e92d-9510-bd4a">
-              <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2f63-9695-de01-9d43"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9f6b-e13b-6041-8c81"/>
-              </constraints>
-              <entryLinks>
-                <entryLink id="7e35-e92d-9510-bd4a" name="Two Hydraulic Claws" hidden="false" collective="false" import="true" targetId="59f8-184a-8592-4b23" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Two Hydraulic Claws"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5ab2-f1bf-cdcd-e70c"/>
-                  </constraints>
-                </entryLink>
-                <entryLink id="0b4b-51b7-03f5-a19e" name="Siege Wrecker" hidden="false" collective="false" import="true" targetId="178d-8a3a-bfda-7443" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="33c8-5464-0258-d295"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
-            <selectionEntryGroup id="64e7-83a0-8ea3-dded" name="Exchange Two Mauler Bolt Cannon Arrays" hidden="false" collective="false" import="true" defaultSelectionEntryId="d916-9d55-e21d-ae06">
-              <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8dde-162c-11fc-99d4"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d195-0011-b2ca-7cf9"/>
-              </constraints>
-              <entryLinks>
-                <entryLink id="d916-9d55-e21d-ae06" name="Two Mauler Bolt Cannon Arrays" hidden="false" collective="false" import="true" targetId="b89d-8aff-910b-d434" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Two Mauler Bolt Cannon Arrays"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="01e4-f670-3de3-fe6a"/>
-                  </constraints>
-                </entryLink>
-                <entryLink id="0808-fa94-0d17-e625" name="Twin-Linked Plasma Culverin" hidden="false" collective="false" import="true" targetId="e36d-037e-455b-237a" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d4b5-67e8-d99e-52dd"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="f192-5d76-fbbd-4bdc" name="Twin-Linked Photon Thruster" hidden="false" collective="false" import="true" targetId="3519-b118-7c6e-2343" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Twin-Linked Photon Thruster"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d86f-ca4f-af16-2416"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="3f9a-457b-a02c-2b48" name="Eradication Beam Cannon" hidden="false" collective="false" import="true" targetId="a787-8886-12f2-c0a4" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="88e3-8e9c-bd5d-4ef3"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="3b90-e36e-e62e-7783" name="Darkfire Annihilator" hidden="false" collective="false" import="true" targetId="74a3-2fee-d8c5-3469" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bce6-7fd6-d278-b7e2"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
             <selectionEntryGroup id="ebbd-a980-bd67-a685" name="Any model in the unit may purchase:" hidden="false" collective="false" import="true">
               <entryLinks>
                 <entryLink id="4d79-742d-6431-ac52" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
@@ -15769,6 +15705,148 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="2632-b5f5-39f8-ff64" name="Exchange Mauler Bolt Cannon Array (first)" hidden="false" collective="false" import="true" defaultSelectionEntryId="d10e-af5b-ebed-59d1">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1fe9-498a-ba3f-0fb2"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="51bd-299f-04c1-f39c"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="d10e-af5b-ebed-59d1" name="Mauler Bolt Cannon Array" hidden="false" collective="false" import="true" targetId="b89d-8aff-910b-d434" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Mauler Bolt Cannon Array"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7bf5-72be-5ca0-a0f1"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="82e7-b48c-6887-aabc" name="Twin-Linked Plasma Culverin" hidden="false" collective="false" import="true" targetId="e36d-037e-455b-237a" type="selectionEntry">
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9522-2489-b917-0d12"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                  </costs>
+                                </entryLink>
+                <entryLink id="1abe-1c53-a867-8997" name="Twin-Linked Photon Thruster" hidden="false" collective="false" import="true" targetId="3519-b118-7c6e-2343" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Twin-Linked Photon Thruster"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="25d6-6c43-3dc2-983f"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                                  </costs>
+                                </entryLink>
+                <entryLink id="d1aa-4c92-88a4-d28a" name="Eradication Beam Cannon (replaces both Mauler Bolt Cannon Arrays)" hidden="false" collective="false" import="true" targetId="a787-8886-12f2-c0a4" type="selectionEntry">
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0045-3742-eadf-4095"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                                  </costs>
+                                </entryLink>
+                <entryLink id="c021-1329-9ae7-1e06" name="Darkfire Annihilator (replaces both Mauler Bolt Cannon Arrays)" hidden="false" collective="false" import="true" targetId="74a3-2fee-d8c5-3469" type="selectionEntry">
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="897a-3ca0-7c13-8df2"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
+                                  </costs>
+                                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="65c8-3226-0e18-3b3b" name="Exchange Mauler Bolt Cannon Array (second)" hidden="false" collective="false" import="true" defaultSelectionEntryId="9f52-74a4-1e92-0af0">
+              <modifiers>
+                <modifier type="set" value="0" field="7c10-57ed-7d17-f898"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="a787-8886-12f2-c0a4" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="74a3-2fee-d8c5-3469" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+                <modifier type="set" value="0" field="8347-0cd2-3a71-14cf"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="a787-8886-12f2-c0a4" shared="true" includeChildSelections="true" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="74a3-2fee-d8c5-3469" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7c10-57ed-7d17-f898"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8347-0cd2-3a71-14cf"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="9f52-74a4-1e92-0af0" name="Mauler Bolt Cannon Array" hidden="false" collective="false" import="true" targetId="b89d-8aff-910b-d434" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Mauler Bolt Cannon Array"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5fa2-00af-0f4a-a004"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="d0b0-584e-996a-074b" name="Twin-Linked Plasma Culverin" hidden="false" collective="false" import="true" targetId="e36d-037e-455b-237a" type="selectionEntry">
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="896a-9d64-a8cd-f1ae"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                                  </costs>
+                                </entryLink>
+                <entryLink id="fae5-6baf-e615-046a" name="Twin-Linked Photon Thruster" hidden="false" collective="false" import="true" targetId="3519-b118-7c6e-2343" type="selectionEntry">
+                                  <modifiers>
+                                    <modifier type="set" field="name" value="Twin-Linked Photon Thruster"/>
+                                  </modifiers>
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2dc8-4e45-f143-60ee"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                                  </costs>
+                                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="9620-fb79-ad67-6ca8" name="Exchange Hydraulic Claw (first)" hidden="false" collective="false" import="true" defaultSelectionEntryId="5955-bc53-84db-bef8">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="51c2-cd5b-46c6-0c23"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="30f9-8f81-1e9a-b8be"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="5955-bc53-84db-bef8" name="Hydraulic Claw" hidden="false" collective="false" import="true" targetId="59f8-184a-8592-4b23" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hydraulic Claw"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1934-8cf7-e0d2-b4d1"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="fb1e-b0d3-a866-07a1" name="Siege Wrecker" hidden="false" collective="false" import="true" targetId="178d-8a3a-bfda-7443" type="selectionEntry">
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9b6f-fded-6110-3eec"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                                  </costs>
+                                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="f3db-5924-e21a-f420" name="Exchange Hydraulic Claw (second)" hidden="false" collective="false" import="true" defaultSelectionEntryId="7554-a007-aa06-6f82">
+              <modifiers>
+                <modifier type="set" value="0" field="3163-c315-86ac-f513"><conditionGroups><conditionGroup type="or"><conditions></conditions></conditionGroup></conditionGroups></modifier>
+                <modifier type="set" value="0" field="cee6-1fcd-954a-099a"><conditionGroups><conditionGroup type="or"><conditions></conditions></conditionGroup></conditionGroups></modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3163-c315-86ac-f513"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cee6-1fcd-954a-099a"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="7554-a007-aa06-6f82" name="Hydraulic Claw" hidden="false" collective="false" import="true" targetId="59f8-184a-8592-4b23" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hydraulic Claw"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="533c-d1d5-9bd3-93d9"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="c40e-6316-15dd-5d37" name="Siege Wrecker" hidden="false" collective="false" import="true" targetId="178d-8a3a-bfda-7443" type="selectionEntry">
+                                  <constraints>
+                                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f9b2-536c-8c8e-59a1"/>
+                                  </constraints>
+                                  <costs>
+                                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                                  </costs>
+                                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -16119,9 +16197,9 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3243-3610-ed3f-7b6b"/>
               </constraints>
             </entryLink>
-            <entryLink id="1163-35c9-2034-542e" name="co-axial Heavy Stubber Centreline Mounted Disruptor Missile Launcher" hidden="false" collective="false" import="true" targetId="b66a-1076-a5b8-d95e" type="selectionEntry">
+            <entryLink id="1163-35c9-2034-542e" name="Centreline Mounted Disruptor Missile Launcher" hidden="false" collective="false" import="true" targetId="b66a-1076-a5b8-d95e" type="selectionEntry">
               <modifiers>
-                <modifier type="set" field="name" value="co-axial Heavy Stubber Centreline Mounted Disruptor Missile Launcher"/>
+                <modifier type="set" field="name" value="Centreline Mounted Disruptor Missile Launcher"/>
               </modifiers>
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="04f0-2bbd-16fb-f51d"/>
@@ -16134,17 +16212,26 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="262e-e6ac-36e6-e9fe"/>
               </constraints>
             </entryLink>
+            <entryLink id="3311-2a41-83c6-5824" name="Co-axial Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" field="name" value="Co-axial Heavy Stubber"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9d8f-fdba-dbd2-1871"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a483-df9e-5e03-3c6e"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup id="7663-1f29-1cad-b193" name="Exchange Turret Mounted Belleros Energy Cannon with" hidden="false" collective="false" import="true" defaultSelectionEntryId="5a6c-68ee-5e95-7e0d">
+            <selectionEntryGroup id="7663-1f29-1cad-b193" name="Exchange Turret Mounted Belleros Energy Cannon" hidden="false" collective="false" import="true" defaultSelectionEntryId="5a6c-68ee-5e95-7e0d">
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="bf96-4289-55c0-da73"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="45dd-606d-7b71-5d9a"/>
               </constraints>
               <entryLinks>
-                <entryLink id="5a6c-68ee-5e95-7e0d" name="Turret Mounted Belleros Energy Cannon with" hidden="false" collective="false" import="true" targetId="025e-d199-f15e-ae4e" type="selectionEntry">
+                <entryLink id="5a6c-68ee-5e95-7e0d" name="Turret Mounted Belleros Energy Cannon (with co-axial Heavy Stubber)" hidden="false" collective="false" import="true" targetId="025e-d199-f15e-ae4e" type="selectionEntry">
                   <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Belleros Energy Cannon with"/>
+                    <modifier type="set" field="name" value="Turret Mounted Belleros Energy Cannon (with co-axial Heavy Stubber)"/>
                   </modifiers>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="85b4-189c-1a5f-fe59"/>
@@ -16244,21 +16331,52 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d1b6-3bf3-dff6-b042"/>
               </constraints>
             </entryLink>
-            <entryLink id="3ee5-d676-b00c-daff" name="Four Module Slots" hidden="false" collective="false" import="true" targetId="b9ab-58b7-d75e-6ad9" type="selectionEntry">
-              <modifiers>
-                <modifier type="set" field="name" value="Four Module Slots"/>
-              </modifiers>
-              <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="89cf-a287-080d-6cf5"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="51e6-4ed2-8ad6-3927"/>
-              </constraints>
-            </entryLink>
           </entryLinks>
-          <selectionEntryGroups>
-            <selectionEntryGroup id="3eb5-7084-31dd-8a72" name="The Ordinatus-Exemplar must select one of the following Motive System…" hidden="false" collective="false" import="true">
+          <selectionEntries>
+            <selectionEntry id="3ee5-d676-b00c-daff" name="Four Module Slots" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
               <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4981-53e5-f8ee-fa60"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="51cc-5ed2-89e9-19ff"/>
+              </constraints>
+              <infoLinks>
+                <infoLink id="5241-8306-843f-9581" name="Modular" hidden="false" targetId="39d2-418d-03d2-4ae8" type="rule"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="3eb5-7084-31dd-8a72" name="The Ordinatus-Exemplar must select one of the following Motive System…" hidden="false" collective="false" import="true" defaultSelectionEntryId="1aa4-6ba0-9004-49c1">
+              <constraints>
+<constraint type="min" value="1" field="selections" scope="parent" shared="true" id="570e-a6b5-e347-5f7c"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c9cc-5d78-5015-5619"/>
               </constraints>
+              <selectionEntries>
+                <selectionEntry id="df19-9306-e183-4560" name="Hover Nacelles (-1 Module Slot)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5676-fbdb-8f47-4adf"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="dc5c-dc34-6655-da7b" name="Hover Nacelles" hidden="false" collective="false" import="true" targetId="9722-0f3a-cbe5-8d44" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Hover Nacelles"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="710e-6c0c-96c2-69f1"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0bfa-4167-04da-94b0"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="6463-0be1-3c58-4986" name="Module Slot" hidden="false" collective="false" import="true" targetId="b9ab-58b7-d75e-6ad9" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d3a5-6308-7b6c-3b9c"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a5ed-93c6-33a5-82db"/>
+                        <constraint type="max" value="4" field="selections" scope="09cf-74ea-0c9a-d1c5" shared="true" includeChildSelections="true" id="0083-f868-6f64-f71e"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
               <entryLinks>
                 <entryLink id="1aa4-6ba0-9004-49c1" name="Track Units" hidden="false" collective="false" import="true" targetId="524b-08aa-6c1c-733a" type="selectionEntry">
                   <constraints>
@@ -16276,20 +16394,41 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
-                <entryLink id="df19-9306-e183-4560" name="Hover Nacelles" hidden="false" collective="false" import="true" targetId="9722-0f3a-cbe5-8d44" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="440a-0186-bbdb-1617"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-1"/>
-                  </costs>
-                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="6c0a-6c6d-c902-f7f3" name="The Ordinatus-Exemplar must select one of the following Primary Weapo…" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="6c0a-6c6d-c902-f7f3" name="The Ordinatus-Exemplar must select one of the following Primary Weapo…" hidden="false" collective="false" import="true" defaultSelectionEntryId="cbd2-02dc-4a39-e85c">
               <constraints>
+<constraint type="min" value="1" field="selections" scope="parent" shared="true" id="20f8-5f07-146e-9c6b"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0f19-493d-bb20-a4aa"/>
               </constraints>
+              <selectionEntries>
+                <selectionEntry id="e13d-c36f-4e32-332f" name="Centreline Mounted Strato-Cannon (-1 Module Slot)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4217-8f63-7e9e-cc02"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="04e4-8517-c14d-aba4" name="Centreline Mounted Strato-Cannon" hidden="false" collective="false" import="true" targetId="c82b-50c1-4631-1a85" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Centreline Mounted Strato-Cannon"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cd36-b543-e06d-dbb0"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ad82-cff1-2708-5bd8"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="b0d9-c63a-5468-b6c0" name="Module Slot" hidden="false" collective="false" import="true" targetId="b9ab-58b7-d75e-6ad9" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f703-b88d-2902-18cc"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7f65-befc-3458-e09b"/>
+                        <constraint type="max" value="4" field="selections" scope="09cf-74ea-0c9a-d1c5" shared="true" includeChildSelections="true" id="0c84-85f0-5014-584e"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
               <entryLinks>
                 <entryLink id="cbd2-02dc-4a39-e85c" name="Turret Mounted Anbaric Vaporizor" hidden="false" collective="false" import="true" targetId="843a-a50b-629c-01a7" type="selectionEntry">
                   <modifiers>
@@ -16313,93 +16452,203 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
                   </costs>
                 </entryLink>
-                <entryLink id="e13d-c36f-4e32-332f" name="Centreline Mounted Strato-Cannon" hidden="false" collective="false" import="true" targetId="c82b-50c1-4631-1a85" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Centreline Mounted Strato-Cannon"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9cbf-0021-f4e3-305d"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-1"/>
-                  </costs>
-                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="fafd-c8b0-7728-f4e2" name="The Ordinatus-Exemplar may select up to two of the following Secondar…" hidden="false" collective="false" import="true">
               <constraints>
                 <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="b396-11a8-f7bc-696a"/>
               </constraints>
+              <selectionEntries>
+                <selectionEntry id="fac0-9463-0e60-11ee" name="Two Sponson Mounted Volkite Culverins (-1 Module Slot)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c4c6-21e3-64a3-3981"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="0f9d-0615-30e7-db92" name="Two Sponson Mounted Volkite Culverins" hidden="false" collective="false" import="true" targetId="170d-44e0-455c-8207" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Two Sponson Mounted Volkite Culverins"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ecc5-52ca-9b78-5023"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e27d-32f2-ad55-8818"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="bdde-f316-a457-0758" name="Module Slot" hidden="false" collective="false" import="true" targetId="b9ab-58b7-d75e-6ad9" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f040-2cd9-9876-18df"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a2c3-bcd6-f66d-916e"/>
+                        <constraint type="max" value="4" field="selections" scope="09cf-74ea-0c9a-d1c5" shared="true" includeChildSelections="true" id="ac6c-52ca-0dd1-30cc"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="f576-84bb-be87-a92a" name="Two Sponson Mounted Mauler Bolt Cannon Arrays (-1 Module Slot)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9df4-f018-8ee9-2253"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="b974-8c86-42da-8d6c" name="Two Sponson Mounted Mauler Bolt Cannon Arrays" hidden="false" collective="false" import="true" targetId="b89d-8aff-910b-d434" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Two Sponson Mounted Mauler Bolt Cannon Arrays"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="411f-0259-3d22-9dfd"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c298-16b3-4e4d-3bfa"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="44a5-3d24-9a08-2066" name="Module Slot" hidden="false" collective="false" import="true" targetId="b9ab-58b7-d75e-6ad9" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6056-81d3-b15c-e828"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8657-72f5-0a0d-6aa9"/>
+                        <constraint type="max" value="4" field="selections" scope="09cf-74ea-0c9a-d1c5" shared="true" includeChildSelections="true" id="613a-234d-ffe7-0276"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="e1df-1a46-6a28-ec1a" name="Two Sponson Mounted Lascannons (-2 Module Slots)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ff32-a280-c6c1-49c4"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="899b-5a89-edd6-54c2" name="Two Sponson Mounted Lascannons" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Two Sponson Mounted Lascannons"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4376-94c9-1b81-4f60"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="45cf-0d02-7e35-ea76"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="d6dd-21f2-2c6a-b1b5" name="Module Slot" hidden="false" collective="false" import="true" targetId="b9ab-58b7-d75e-6ad9" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="870a-4ca8-9df1-3cee"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="2a55-618e-7e47-0dda"/>
+                        <constraint type="max" value="4" field="selections" scope="09cf-74ea-0c9a-d1c5" shared="true" includeChildSelections="true" id="d212-e4b0-3df7-89ea"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
               <entryLinks>
-                <entryLink id="fac0-9463-0e60-11ee" name="Two Sponson Mounted Volkite Culverins" hidden="false" collective="false" import="true" targetId="170d-44e0-455c-8207" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Two Sponson Mounted Volkite Culverins"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ea98-832a-56ef-dbdf"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-1"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="f576-84bb-be87-a92a" name="Two Sponson Mounted Mauler Bolt Cannon Arrays" hidden="false" collective="false" import="true" targetId="b89d-8aff-910b-d434" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Two Sponson Mounted Mauler Bolt Cannon Arrays"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7542-88d4-c820-e42d"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-1"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="e1df-1a46-6a28-ec1a" name="Two Sponson Mounted Lascannons" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Two Sponson Mounted Lascannons"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fb3d-318c-d7bf-e0ea"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-2"/>
-                  </costs>
-                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="6139-2614-f1d1-9586" name="The Ordinatus-Exemplar may select any of the following Auxiliary Syst…" hidden="false" collective="false" import="true">
+              <selectionEntries>
+                <selectionEntry id="1ce8-92e7-9aec-1f50" name="Self-Repair Systems (-1 Module Slot)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2a55-b225-99e1-0051"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="50a0-8733-7f83-70ff" name="Self-Repair Systems" hidden="false" collective="false" import="true" targetId="ffc0-520d-3b6d-fd47" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Self-Repair Systems"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9df7-680e-eca3-a25b"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f297-f132-2c63-e668"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="dfd0-87db-eec4-47f1" name="Module Slot" hidden="false" collective="false" import="true" targetId="b9ab-58b7-d75e-6ad9" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8c05-0f57-111e-5aa8"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3b52-ca4d-2a82-1840"/>
+                        <constraint type="max" value="4" field="selections" scope="09cf-74ea-0c9a-d1c5" shared="true" includeChildSelections="true" id="1ca8-09f0-c303-d4cc"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="8d25-e62b-8cca-a82a" name="Supercharged Reactor (-2 Module Slots)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4c78-e8f8-65b6-09ef"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="f897-d997-b85e-0e03" name="Supercharged Reactor" hidden="false" collective="false" import="true" targetId="ed90-dbf1-8b56-78d9" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Supercharged Reactor"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f24c-ecd6-c486-b92a"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6016-c295-2e4a-fe8d"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="d3f9-19ab-8160-5bc9" name="Module Slot" hidden="false" collective="false" import="true" targetId="b9ab-58b7-d75e-6ad9" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="a840-075e-e9ac-f308"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="c6ee-d24a-0acb-5314"/>
+                        <constraint type="max" value="4" field="selections" scope="09cf-74ea-0c9a-d1c5" shared="true" includeChildSelections="true" id="51f6-8440-4c5c-de2b"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="b074-58db-cd70-cab5" name="Reinforced Superstructure (-2 Module Slots)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f9f6-54ad-68d7-f797"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="bc42-718b-a53d-82e3" name="Reinforced Superstructure" hidden="false" collective="false" import="true" targetId="1781-a3de-64ce-1247" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Reinforced Superstructure"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5700-95a3-93a8-5ea7"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c25a-55c3-ebf4-1913"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="234b-a8c3-fa78-7fb3" name="Module Slot" hidden="false" collective="false" import="true" targetId="b9ab-58b7-d75e-6ad9" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="2c50-8b73-2bfb-35f6"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="c4bf-0ef3-e45d-ba40"/>
+                        <constraint type="max" value="4" field="selections" scope="09cf-74ea-0c9a-d1c5" shared="true" includeChildSelections="true" id="cf91-b7f7-c234-4b00"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="115a-c845-a752-062b" name="Cascade Shield Projector (-2 Module Slots)" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="60">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1e06-ccbc-08bc-bca9"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="1db1-2746-2fd2-a4b1" name="Cascade Shield Projector" hidden="false" collective="false" import="true" targetId="56c6-ac8d-19cb-895e" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Cascade Shield Projector"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8d1d-1547-c4e4-d733"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d972-0171-2841-4382"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="ac53-d330-50b9-c99f" name="Module Slot" hidden="false" collective="false" import="true" targetId="b9ab-58b7-d75e-6ad9" type="selectionEntry">
+                      <constraints>
+                        <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="2570-96eb-94df-6ef1"/>
+                        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="9fff-0415-be23-6855"/>
+                        <constraint type="max" value="4" field="selections" scope="09cf-74ea-0c9a-d1c5" shared="true" includeChildSelections="true" id="3a1e-f2cc-b45c-d77a"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
               <entryLinks>
-                <entryLink id="1ce8-92e7-9aec-1f50" name="Self-Repair Systems" hidden="false" collective="false" import="true" targetId="ffc0-520d-3b6d-fd47" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d397-68ed-8149-6948"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-1"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="8d25-e62b-8cca-a82a" name="Supercharged Reactor" hidden="false" collective="false" import="true" targetId="ed90-dbf1-8b56-78d9" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e576-1007-7c27-f54c"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-2"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="b074-58db-cd70-cab5" name="Reinforced Superstructure" hidden="false" collective="false" import="true" targetId="1781-a3de-64ce-1247" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="358d-3b94-9d45-a1d8"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-2"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="115a-c845-a752-062b" name="Cascade Shield Projector" hidden="false" collective="false" import="true" targetId="56c6-ac8d-19cb-895e" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cfd0-1115-a989-e7b5"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-2"/>
-                  </costs>
-                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -16439,7 +16688,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         <infoLink id="6905-0387-2fc0-7113" name="Move Through Cover" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
         <infoLink id="c77a-46be-2fc9-ce14" name="Night Vision" hidden="false" targetId="683e-b4f2-f032-d31b" type="rule"/>
         <infoLink id="4ed2-b6d2-c12b-7682" name="Split Fire" hidden="false" targetId="dea8-564e-9d1b-c685" type="rule"/>
-        <infoLink id="0893-8386-823c-fa3b" name="Void Shields (2)" hidden="false" targetId="3487-022f-d163-9bf9" type="rule">
+        <infoLink id="0893-8386-823c-fa3b" name="Void Shields (2)" hidden="false" targetId="c503-f5b8-3da0-16e6" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Void Shields (2)"/>
           </modifiers>
@@ -16651,15 +16900,6 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             </profile>
           </profiles>
           <entryLinks>
-            <entryLink id="d17b-3c02-bd29-2f6e" name="Hull (Front) Mounted Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry">
-              <modifiers>
-                <modifier type="set" field="name" value="Hull (Front) Mounted Twin-Linked Heavy Bolter"/>
-              </modifiers>
-              <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2ccf-3735-5cf8-8cea"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="018d-89e2-4cc1-b043"/>
-              </constraints>
-            </entryLink>
             <entryLink id="df65-68b1-1cb4-5772" name="Smoke Launchers" hidden="false" collective="false" import="true" targetId="0873-34dd-e52d-d33c" type="selectionEntry">
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c9ef-7585-7dd8-4569"/>
@@ -16754,9 +16994,9 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
                   </costs>
                 </entryLink>
-                <entryLink id="dd3c-bb89-66d9-878c" name="Hull (Front) Mounted Magma Cannon" hidden="false" collective="false" import="true" targetId="0de5-0cd3-b4e3-5042" type="selectionEntry">
+                <entryLink id="dd3c-bb89-66d9-878c" name="Hull (Front) Mounted Magma Cannon (gains Transport Sub-type, Tank Desant, Transport Capacity 22)" hidden="false" collective="false" import="true" targetId="0de5-0cd3-b4e3-5042" type="selectionEntry">
                   <modifiers>
-                    <modifier type="set" field="name" value="Hull (Front) Mounted Magma Cannon"/>
+                    <modifier type="set" field="name" value="Hull (Front) Mounted Magma Cannon (gains Transport Sub-type, Tank Desant, Transport Capacity 22)"/>
                   </modifiers>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="045c-3fe4-ae51-8f2e"/>
@@ -16765,9 +17005,9 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
                   </costs>
                 </entryLink>
-                <entryLink id="a85f-9b00-b65c-5784" name="Hull (Front) Mounted Tremor Cannon" hidden="false" collective="false" import="true" targetId="31be-efe6-23a8-6cb5" type="selectionEntry">
+                <entryLink id="a85f-9b00-b65c-5784" name="Hull (Front) Mounted Tremor Cannon (gains Transport Sub-type, Tank Desant, Transport Capacity 22)" hidden="false" collective="false" import="true" targetId="31be-efe6-23a8-6cb5" type="selectionEntry">
                   <modifiers>
-                    <modifier type="set" field="name" value="Hull (Front) Mounted Tremor Cannon"/>
+                    <modifier type="set" field="name" value="Hull (Front) Mounted Tremor Cannon (gains Transport Sub-type, Tank Desant, Transport Capacity 22)"/>
                   </modifiers>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ae93-b4a4-4377-ea81"/>
@@ -16776,9 +17016,9 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
                   </costs>
                 </entryLink>
-                <entryLink id="ef4a-c492-eb12-ed80" name="Hull (Front) Mounted Vulcan Mega-Bolter" hidden="false" collective="false" import="true" targetId="b953-83d7-6cc1-5695" type="selectionEntry">
+                <entryLink id="ef4a-c492-eb12-ed80" name="Hull (Front) Mounted Vulcan Mega-Bolter (gains Transport Sub-type, Tank Desant, Transport Capacity 22)" hidden="false" collective="false" import="true" targetId="b953-83d7-6cc1-5695" type="selectionEntry">
                   <modifiers>
-                    <modifier type="set" field="name" value="Hull (Front) Mounted Vulcan Mega-Bolter"/>
+                    <modifier type="set" field="name" value="Hull (Front) Mounted Vulcan Mega-Bolter (gains Transport Sub-type, Tank Desant, Transport Capacity 22)"/>
                   </modifiers>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2678-658f-c6a3-d0c5"/>
@@ -16818,78 +17058,131 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="a9ee-b979-323a-66b6" name="An Oppressor Siege Tank may select up to two of the following options…" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="a9ee-b979-323a-66b6" name="An Oppressor Siege Tank may select up to two of the following options (if two choices are selected, these must be the same):" hidden="false" collective="false" import="true">
               <constraints>
-                <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="7505-976f-fab0-48e8"/>
+                <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="d82a-1797-a0a1-8304"/>
               </constraints>
-              <entryLinks>
-                <entryLink id="f473-9cc0-7ff3-c9d2" name="Two Sponson Mounted Lascannons" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+              <selectionEntries>
+                <selectionEntry id="812e-486d-1d87-e4c9" name="Two Sponson Mounted Twin-Linked Heavy Bolters and Two Sponson Mounted Lascannons" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="66">
                   <modifiers>
-                    <modifier type="set" field="name" value="Two Sponson Mounted Lascannons"/>
+                    <modifier type="set" value="true" field="hidden"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="de85-23b4-9c11-ec42" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="3379-2284-89b6-3c43" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="e7e7-7d84-7f35-653e" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
                   </modifiers>
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f188-3603-3246-b17d"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="6123-a60f-6472-2168"/>
                   </constraints>
+                  <entryLinks>
+                    <entryLink id="4747-4b33-8ee0-60f9" name="Two Sponson Mounted Twin-Linked Heavy Bolters" hidden="false" collective="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Two Sponson Mounted Twin-Linked Heavy Bolters"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c74a-e726-9173-ced5"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9395-4b8d-5d2a-a537"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="4dc9-89b7-97a5-5903" name="Two Sponson Mounted Lascannons" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Two Sponson Mounted Lascannons"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6f16-3edf-b5f3-a015"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1607-8fef-e121-266a"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
                   </costs>
-                </entryLink>
-                <entryLink id="ec23-a845-e216-9ac6" name="Two Sponson Mounted Twin-Linked Heavy Bolters and" hidden="false" collective="false" import="true" targetId="cb38-6639-c965-3272" type="selectionEntry">
+                </selectionEntry>
+            
+                <selectionEntry id="de85-23b4-9c11-ec42" name="Two Sponson Mounted Twin-Linked Heavy Flamers and Two Sponson Mounted Lascannons" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="66">
                   <modifiers>
-                    <modifier type="set" field="name" value="Two Sponson Mounted Twin-Linked Heavy Bolters and"/>
+                    <modifier type="set" value="true" field="hidden"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="812e-486d-1d87-e4c9" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="3379-2284-89b6-3c43" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="e7e7-7d84-7f35-653e" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
                   </modifiers>
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="289e-5a52-8d89-d16e"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="0d6c-fa5e-9a6b-7da8"/>
                   </constraints>
+                  <entryLinks>
+                    <entryLink id="a2a4-464a-3e21-bf04" name="Two Sponson Mounted Twin-Linked Heavy Flamers" hidden="false" collective="false" import="true" targetId="18ea-34ad-326b-281b" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Two Sponson Mounted Twin-Linked Heavy Flamers"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1505-a00e-d118-ad1c"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3b15-f9cc-14e0-7ac7"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="fa45-8eaf-aa55-79bc" name="Two Sponson Mounted Lascannons" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Two Sponson Mounted Lascannons"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c758-9078-bece-d0fb"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1701-8408-2404-8b34"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
                   </costs>
-                </entryLink>
-                <entryLink id="434d-1dc8-4f54-d90c" name="Two Sponson Mounted Twin-Linked Heavy Flamers and" hidden="false" collective="false" import="true" targetId="c3ab-d07e-901c-e834" type="selectionEntry">
+                </selectionEntry>
+            
+                <selectionEntry id="3379-2284-89b6-3c43" name="Two Sponson Mounted Mauler Bolt Cannon Arrays and Two Sponson Mounted Lascannons" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="66">
                   <modifiers>
-                    <modifier type="set" field="name" value="Two Sponson Mounted Twin-Linked Heavy Flamers and"/>
+                    <modifier type="set" value="true" field="hidden"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="812e-486d-1d87-e4c9" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="de85-23b4-9c11-ec42" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="e7e7-7d84-7f35-653e" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
                   </modifiers>
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7714-c814-6b22-4f5c"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="9738-b450-c441-fa0d"/>
                   </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="e9ef-4312-bc68-496a" name="Two Sponson Mounted Mauler Bolt Cannon Arrays and" hidden="false" collective="false" import="true" targetId="a218-cfc1-557e-1a1f" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Two Sponson Mounted Mauler Bolt Cannon Arrays and"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9d54-12a0-429d-8aa1"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </entryLink>
-                <entryLink id="c34d-334c-7747-fb7e" name="Two Sponson Mounted Laser Destroyers" hidden="false" collective="false" import="true" targetId="5534-6388-c8bb-945f" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="name" value="Two Sponson Mounted Laser Destroyers"/>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a02c-8238-5b74-51ae"/>
-                  </constraints>
+                  <entryLinks>
+                    <entryLink id="2995-a7a6-ee82-8f5a" name="Two Sponson Mounted Mauler Bolt Cannon Arrays" hidden="false" collective="false" import="true" targetId="b89d-8aff-910b-d434" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Two Sponson Mounted Mauler Bolt Cannon Arrays"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="887c-d506-f9b2-d992"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="13b9-db8c-8fc9-7b6b"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="d91f-c032-2e49-d729" name="Two Sponson Mounted Lascannons" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Two Sponson Mounted Lascannons"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5522-998d-46d1-3842"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0c46-620f-f1c4-d0fa"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
                   </costs>
-                </entryLink>
-                <entryLink id="2f63-7e16-01b1-b442" name="Two Sponson Mounted Lascannons" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                </selectionEntry>
+            
+                <selectionEntry id="e7e7-7d84-7f35-653e" name="Two Sponson Mounted Laser Destroyers" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="66">
                   <modifiers>
-                    <modifier type="set" field="name" value="Two Sponson Mounted Lascannons"/>
+                    <modifier type="set" value="true" field="hidden"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="parent" childId="812e-486d-1d87-e4c9" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="de85-23b4-9c11-ec42" shared="true" includeChildSelections="false" includeChildForces="false"/><condition type="atLeast" value="1" field="selections" scope="parent" childId="3379-2284-89b6-3c43" shared="true" includeChildSelections="false" includeChildForces="false"/></conditions></conditionGroup></conditionGroups></modifier>
                   </modifiers>
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cac9-ccfe-53ae-6d6d"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="d295-a6c4-14e5-aa68"/>
                   </constraints>
+                  <entryLinks>
+                    <entryLink id="34cc-1d51-deed-9061" name="Two Sponson Mounted Laser Destroyers" hidden="false" collective="false" import="true" targetId="5534-6388-c8bb-945f" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Two Sponson Mounted Laser Destroyers"/>
+                      </modifiers>
+                      <constraints>
+                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cf4f-d084-70e2-c775"/>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="37b2-a844-2348-8bb5"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
                   </costs>
-                </entryLink>
-              </entryLinks>
+                </selectionEntry>
+            
+              </selectionEntries>
             </selectionEntryGroup>
             <selectionEntryGroup id="fe08-f6d1-b88c-a6ba" name="An Oppressor Siege Tank may take up to two of the following:" hidden="false" collective="false" import="true">
               <constraints>
@@ -17002,10 +17295,48 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
               <entryLinks>
                 <entryLink id="fd85-bc54-afc0-58db" name="Void Shield (1)" hidden="false" collective="false" import="true" targetId="946d-08e0-02e9-6bfd" type="selectionEntry">
                   <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="adc5-c89a-2ca8-e170"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="adc5-c89a-2ca8-e170"/>
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="2cd7-04ef-3857-a605" name="Exchange Hull (Front) Mounted Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" defaultSelectionEntryId="24c9-cb7b-6950-239d">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cd9a-3eef-2e6f-d56a"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="72e9-3e43-f711-5ac1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="24c9-cb7b-6950-239d" name="Hull (Front) Mounted Twin-Linked Heavy Bolter" hidden="false" collective="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Front) Mounted Twin-Linked Heavy Bolter"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="931a-d667-146a-2524"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="1cc1-50ba-3e74-f315" name="Hull (Front) Mounted Twin-Linked Heavy Flamer" hidden="false" collective="false" import="true" targetId="18ea-34ad-326b-281b" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Front) Mounted Twin-Linked Heavy Flamer"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="551e-a9f7-aed3-d36b"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="45f1-3784-91d8-21fb" name="Hull (Front) Mounted Twin-Linked Mauler Bolt Cannon" hidden="false" collective="false" import="true" targetId="b89d-8aff-910b-d434" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Front) Mounted Twin-Linked Mauler Bolt Cannon"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="986f-b3da-e0f4-cfc3"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -17836,10 +18167,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         <selectionEntry id="23d1-74fb-d34e-57b7" name="Lachrimallion" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="86">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="29b3-b887-1a34-6bc1"/>
+            <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="c714-ca12-c599-d1d5"/>
           </constraints>
           <rules>
             <rule id="b748-3ff6-7abe-1496" name="Lachrimallion" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="86">
-              <description>The lesser members of the Lacyraemarta ordo were known by many names; thrall-drivers, whip-lords, and ever more unsavoury names. The one they claimed for themselves was that of Lachrimallion – and to those so inclined, there was no greater honour than ‘encouraging’ the workforce of their Forge’s Master to ever greater acts of self-sacrifice in the name of the Machine God. A model with this Special Rule gains the Opus Viscera and Incorruptible Flesh Special Rules (see page 99 of Liber Mechanicum). Machinatus Primus Before deployment, the Controlling Player may select a single vehicle from the same detachment as a model with this Special Rule. If the vehicle is part of a squadron, only a single model gains the bonus – this must be clearly marked somehow. The vehicle may not have the Knight or Titan Sub-types. That vehicle gains +2 to its Movement Characteristic, and +1 to its Hull Points Characteristic. Mech-Assassin A model with this Special Rule gains the Preferred Enemy (Characters), Precision Strikes (6+), and the Monster Hunter Special Rules. In addition, a model with this special rule increases their Weapon Skill Characteristic to 5 and Attacks Characteristic to 3, and is equipped with a Prehensile Dataspike. A model with this Special Rule may exchange a single Power Weapon they are armed with for a Paragon Blade for +20 points.</description>
+              <description>The lesser members of the Lacyraemarta ordo were known by many names; thrall-drivers, whip-lords, and ever more unsavoury names. The one they claimed for themselves was that of Lachrimallion – and to those so inclined, there was no greater honour than ‘encouraging’ the workforce of their Forge’s Master to ever greater acts of self-sacrifice in the name of the Machine God. A model with this Special Rule gains the Opus Viscera and Incorruptible Flesh Special Rules (see page 99 of Liber Mechanicum).</description>
             </rule>
           </rules>
           <costs>
@@ -17856,10 +18188,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         <selectionEntry id="6c93-d876-fddf-fe43" name="Macroteknia" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="86">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f7d-5404-ce21-5b0e"/>
+            <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="08d4-e5a9-bc7c-c762"/>
           </constraints>
           <rules>
             <rule id="5858-edfe-37bc-2287" name="Macroteknia" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="86">
-              <description>Often apprentices themselves to the true Macrotek forge-lords, these underlings would often be sent to assist with – and to a degree, oversee – work which their masters deemed underneath their rank. A model with this Special Rule gains the Rector Aedificii (see page 100 of Liber Mechanicum) and the Machinatus Primus Special Rules.</description>
+              <description>Often apprentices themselves to the true Macrotek forge-lords, these underlings would often be sent to assist with – and to a degree, oversee – work which their masters deemed underneath their rank. A model with this Special Rule gains the Rector Aedificii (see page 100 of Liber Mechanicum) and the Machinatus Primus Special Rules. Machinatus Primus: Before deployment, the Controlling Player may select a single vehicle from the same detachment as a model with this Special Rule. If the vehicle is part of a squadron, only a single model gains the bonus – this must be clearly marked somehow. The vehicle may not have the Knight or Titan Sub-types. That vehicle gains +2 to its Movement Characteristic, and +1 to its Hull Points Characteristic.</description>
             </rule>
           </rules>
           <costs>
@@ -17876,16 +18209,26 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         <selectionEntry id="8116-0d70-b8ea-3114" name="Malaghrae" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="86">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6dd8-4a28-d110-b090"/>
+            <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="53b2-341a-543d-b9db"/>
           </constraints>
           <rules>
             <rule id="3b01-aa17-fe5b-be86" name="Malaghrae" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="86">
-              <description>Scions of the order Malagra who had not yet ascended fully into its storied ranks; assassins of machines and flesh both, but not truly master of either - Malaghrae were known as thus. The hunger these ascendants often displayed to reach a position of command drove many of their number to darkling acts before the heresy had even truly begun… A model with this Special Rule gains Mech-Assassin Special Rule.</description>
+              <description>Scions of the order Malagra who had not yet ascended fully into its storied ranks; assassins of machines and flesh both, but not truly master of either - Malaghrae were known as thus. The hunger these ascendants often displayed to reach a position of command drove many of their number to darkling acts before the heresy had even truly begun… A model with this Special Rule gains Mech-Assassin Special Rule. Mech-Assassin: A model with this Special Rule gains the Preferred Enemy (Characters), Precision Strikes (6+), and the Monster Hunter Special Rules. In addition, a model with this special rule increases their Weapon Skill Characteristic to 5 and Attacks Characteristic to 3, and is equipped with a Prehensile Dataspike. A model with this Special Rule may exchange a single Power Weapon they are armed with for a Paragon Blade for +20 points.</description>
             </rule>
           </rules>
+          <entryLinks>
+            <entryLink id="3286-22af-fbc6-5e49" name="Prehensile Dataspike" hidden="false" collective="false" import="true" targetId="dc95-1744-94e2-2c52" type="selectionEntry">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0626-a5f7-0a09-0892"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9afd-1f7e-ffa9-93a2"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </costs>
           <modifiers>
+            <modifier type="set" value="true" field="hidden"><conditions><condition type="greaterThan" value="0" field="selections" scope="e642-8815-4915-70a5" childId="5b9e-e624-6fab-3ab7" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
             <modifier type="set" value="true" field="hidden">
               <conditions>
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
@@ -17896,6 +18239,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         <selectionEntry id="b670-2921-1c80-2359" name="Myrmidae" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="86">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fc27-f2bc-57bb-5a6d"/>
+            <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="b8ef-6470-8484-1717"/>
           </constraints>
           <rules>
             <rule id="1563-7592-a640-f479" name="Myrmidae" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="86">
@@ -17906,6 +18250,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </costs>
           <modifiers>
+            <modifier type="set" value="true" field="hidden"><conditions><condition type="greaterThan" value="0" field="selections" scope="e642-8815-4915-70a5" childId="5b9e-e624-6fab-3ab7" shared="true" includeChildSelections="true" includeChildForces="false"/></conditions></modifier>
             <modifier type="set" value="true" field="hidden">
               <conditions>
                 <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
@@ -17916,6 +18261,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         <selectionEntry id="19dd-84fc-48e9-e783" name="Ruinor" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="86">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2c27-9284-72d7-1f19"/>
+            <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="ed7b-8408-fd6a-da46"/>
           </constraints>
           <rules>
             <rule id="3843-d9f7-9bc1-e448" name="Ruinor" hidden="false" publicationId="bec5-3f6f-4d35-e82f" page="86">

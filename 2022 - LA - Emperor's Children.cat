@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="72ba-61c2-37ad-c785" name="LA -   III: Emperor&apos;s Children" revision="60" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="72ba-61c2-37ad-c785" name="LA -   III: Emperor&apos;s Children" revision="61" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="a119-3943-4b8b-b651" name="Captain Lucius" hidden="true" collective="false" import="false" targetId="0707-1e4b-27da-9cd4" type="selectionEntry">
       <modifiers>
@@ -6317,12 +6317,23 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="44bf-3205-57f0-4f77" name="Warlord: The Perfect Creations" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="105">
+          <description>If chosen as the army's Warlord, Fabius Bile automatically has The Perfect Creations as his Warlord Trait and may not select any other Warlord Trait. All Terata Enhanced Warrior units in an army with Fabius Bile as the Warlord may select one additional Genetic Enhancement. Additionally, an army with Fabius Bile as its Warlord may make an additional Reaction during the opponent’s Movement phase as long as Fabius Bile has not been removed as a casualty.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="3378-8c9d-b216-2f0e" name="Legiones Astartes (Emperor's Children)" hidden="false" targetId="4a36-8b9d-6b6c-51e1" type="rule"/>
-        <infoLink id="8c9b-ffe4-f82b-fd58" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="8c9b-ffe4-f82b-fd58" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="f135-2327-8e3f-cb6b" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="3cf5-99d5-6d07-b098" name="Lord of Abominations" hidden="false" targetId="2f1f-7532-1b1b-23c8" type="rule"/>
+        <infoLink id="5b49-3e14-5207-550f" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="5082-d37b-e96d-83e7" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -6422,7 +6433,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       </modifiers>
       <infoLinks>
         <infoLink id="93ce-396e-feb3-3dd9" name="Legiones Astartes (Emperor's Children)" hidden="false" targetId="4a36-8b9d-6b6c-51e1" type="rule"/>
-        <infoLink id="dc64-c2e7-8fa6-661d" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="dc64-c2e7-8fa6-661d" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="26f9-e288-65f3-dde7" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="7d60-5dbd-7250-a98c" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="7d81-9d53-4a63-2f34" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
@@ -6522,14 +6533,25 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="b60f-4d23-c9bc-37d7" name="Warlord: Concert of the Damned" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="107">
+          <description>When making an attack with an Assault Weapon, Marius and any unit he has joined may increase the number of attacks made with that weapon by +1 (for example, a Shooting Attack with a Assault 5 weapon would be counted as Assault 6 instead). In addition, any Kakophoni Squad unit Marius is a part of gains the Line Sub-type.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="9350-329d-e34e-7cc3" name="Legiones Astartes (Emperor's Children)" hidden="false" targetId="4a36-8b9d-6b6c-51e1" type="rule"/>
-        <infoLink id="3ff1-2b86-7dae-bd43" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="3ff1-2b86-7dae-bd43" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="c137-e6e0-ad07-07af" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="3fd1-f9a5-a0ca-8881" name="Fearless" hidden="false" targetId="b48c-d7e1-2a83-2f5b" type="rule"/>
         <infoLink id="b23b-6155-3026-f104" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="8897-0d09-b343-ae22" name="Choir of Screams*" hidden="false" targetId="9bf0-ca9d-8f0d-44ba" type="rule"/>
+        <infoLink id="da1a-e210-e887-a733" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="58f5-37e2-a056-2403" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -6783,18 +6805,6 @@ During a Reaction made in any Phase, a player may not choose to activate a model
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="21c1-5e46-0d85-ee5f" name="The unit may select:" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="d2be-954d-42dd-7223" name="A single Surgical Augment (All Terata must have the same Augment)" hidden="false" collective="false" import="true" targetId="520a-169d-2fe4-c406" type="selectionEntry">
-                  <constraints>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="afe7-e694-d63e-5df4"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
             <selectionEntryGroup id="6cf9-035d-031b-1381" name="Any model in the unit with a Bolter may take a:" hidden="false" collective="false" import="true">
               <entryLinks>
                 <entryLink id="9145-e8a3-36d8-fd32" name="Bayonet" hidden="false" collective="false" import="true" targetId="6904-6936-d6ca-a0eb" type="selectionEntry">
@@ -6852,6 +6862,85 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
+        <selectionEntryGroup id="ba01-9923-db6a-d1dc" name="The unit may select a single Surgical Augment (all Terata must have the same Augment):" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e698-1869-bf6a-786e" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="9357-c70d-4605-e841" name="Sonic Shriekers" hidden="false" collective="false" import="true" targetId="3f61-86fe-eecf-aed7" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                      </costs>
+                      <modifiers>
+                        <modifier type="set" value="true" field="hidden">
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="268b-74a8-395f-6f27" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="c1f8-18d9-12de-f707" name="Sub-sonic Pulser" hidden="false" collective="false" import="true" targetId="ddd0-22b3-ea96-680d" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                      </costs>
+                      <modifiers>
+                        <modifier type="set" value="true" field="hidden">
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="268b-74a8-395f-6f27" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="d235-0c40-afa1-0dc0" name="Sonic Lance" hidden="false" collective="false" import="true" targetId="5007-1732-6ad5-ce36" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                      </costs>
+                      <modifiers>
+                        <modifier type="set" value="true" field="hidden">
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="268b-74a8-395f-6f27" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink import="true" name="Abhorrent Sensoria" hidden="false" type="selectionEntry" id="804d-4fd6-8fe8-cec2" targetId="fd60-b3e7-979e-87b6">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                      </costs>
+                      <modifiers>
+                        <modifier type="set" value="true" field="hidden">
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="3edc-a1b9-6dc6-b1ea" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink import="true" name="Warp Scream" hidden="false" type="selectionEntry" id="bf52-59f4-6a1b-d96e" targetId="c03-837a-edbe-cb99">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                      </costs>
+                      <modifiers>
+                        <modifier type="set" value="true" field="hidden">
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="3edc-a1b9-6dc6-b1ea" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink import="true" name="Sublingual Glands" hidden="false" type="selectionEntry" id="769c-5110-5f82-9c1b" targetId="95cf-2089-8146-7853">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                      </costs>
+                      <modifiers>
+                        <modifier type="set" value="true" field="hidden">
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="3edc-a1b9-6dc6-b1ea" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>

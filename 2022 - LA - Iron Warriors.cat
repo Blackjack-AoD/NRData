@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="2ee4-57ed-db44-8a63" name="LA -   IV: Iron Warriors" revision="61" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="2ee4-57ed-db44-8a63" name="LA -   IV: Iron Warriors" revision="62" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="fe10-3104-0252-96de" name="Nârik Dreygur" hidden="true" collective="false" import="false" targetId="ac97-c8ce-16ba-9c49" type="selectionEntry">
       <modifiers>
@@ -3206,7 +3206,7 @@
       </constraints>
       <categoryLinks>
         <categoryLink id="d771-2ccb-007d-a340" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <categoryLink id="2059-8294-71fd-8c4c" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+        <categoryLink id="2059-8294-71fd-8c4c" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="7be7-2477-9556-f20e" name="Veteran Assault Squad" hidden="false" collective="false" import="true" targetId="9610-7f5e-00aa-54d2" type="selectionEntry">
@@ -4747,6 +4747,9 @@
           </modifiers>
         </infoLink>
       </infoLinks>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="roster" childId="c210-9c27-8c04-8c28" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions></modifier>
+      </modifiers>
       <categoryLinks>
         <categoryLink id="0be3-3ef2-06d5-513f" name="Legiones Astartes" hidden="false" targetId="11f2-472f-c1d1-9ae9" primary="false"/>
         <categoryLink id="7d54-110a-f4d0-fbac" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5145,12 +5148,22 @@
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="8a58-bdab-33dd-4849" name="Warlord: The Iron Litany" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="113">
+          <description>If chosen as the army's Warlord, Barabas Dantioch automatically has The Iron Litany as his Warlord Trait and may not select any other Warlord Trait. Barabas Dantioch and any unit he joins gain the Fearless and Counter-Attack Special Rules. For the purposes of Rites of War and mandatory unit selections only, Barabas Dantioch counts as a Warsmith and a Siege Breaker.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="510b-0fc7-ab51-c266" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
         <infoLink id="e122-19ed-5a04-7f65" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="9706-bb09-23db-848d" name="Master of Automata" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
-        <infoLink id="0e3b-dea5-af1c-1e19" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="0e3b-dea5-af1c-1e19" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="f7d5-8d1e-add8-206c" name="Hatred (Traitors)" hidden="false" targetId="dc0b-fe69-6b71-e0a4" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Hatred (Traitors)"/>
@@ -5168,6 +5181,7 @@
         </infoLink>
         <infoLink id="6dfc-aa45-7c7c-c5f9" name="Lord of the Schadenhold" hidden="false" targetId="a73d-5c7c-7418-7948" type="rule"/>
         <infoLink id="c0d0-49f0-0b07-7073" name="Tetrach's Chosen" hidden="false" targetId="d7f1-301c-6c0b-64fd" type="rule"/>
+        <infoLink id="0159-3619-8e8c-c359" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="e0b9-5b95-749b-472d" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5332,11 +5346,21 @@
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
+      <rules>
+        <rule id="5293-9bb6-4c19-0117" name="Warlord: The Warsmith" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="115">
+          <description>If chosen as the army's Warlord, Barban Falk automatically has The Warsmith as his Warlord Trait and may not select any other Warlord Trait. Whenever a friendly unit from the same Detachment as Barban Falk with the Legiones Astartes (Iron Warriors) Special Rule within 12” of Barban Falk fails a Morale or Pinning test, they may choose to re-roll it, but must accept the second result, even if it is worse. In addition, an army with Barban Falk as the warlord gains an additional reaction in the Opposing Player’s Movement phase as long as Barban Falk has not been removed as a casualty.</description>
+        </rule>
+      </rules>
       <infoLinks>
         <infoLink id="562f-d490-ad8c-9153" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
         <infoLink id="7610-5850-077a-2bcc" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
-        <infoLink id="abe6-17df-44e1-1aa6" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="abe6-17df-44e1-1aa6" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="c8d7-9a1a-d6ad-ada6" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
         <infoLink id="e949-74a7-84cb-edc2" name="Inexorable" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
         <infoLink id="cbf0-831d-f7c5-7d1a" name="Master of Automata" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
@@ -5350,6 +5374,7 @@
             <modifier type="set" field="name" value="Bulky (2)"/>
           </modifiers>
         </infoLink>
+        <infoLink id="93ef-a025-0e40-202b" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="5c72-997c-14ea-7349" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5436,7 +5461,7 @@
       <infoLinks>
         <infoLink id="adcd-78f1-0bd0-52ea" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
         <infoLink id="4299-2297-83ac-441a" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
-        <infoLink id="d178-d3c2-8f54-72a5" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="d178-d3c2-8f54-72a5" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="ad04-d5b7-2456-5a8a" name="Master of Automata" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
         <infoLink id="73ec-38e6-49a4-645b" name="Battlesmith (3+)" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
           <modifiers>
@@ -5538,6 +5563,11 @@
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="1" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="990e-9b60-c379-561d" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
@@ -5548,6 +5578,7 @@
         </infoLink>
         <infoLink id="c6ff-419b-c598-1a04" name="Ferromantic Deflector" hidden="false" targetId="b219-b7b7-4cfd-ef7f" type="rule"/>
         <infoLink id="5b19-25ad-3ecb-c10c" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
+        <infoLink id="923e-4b2a-a56d-892d" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="817d-02fd-fcb5-bdf8" name="Dreadnought Unit Type" hidden="false" targetId="4280-4963-02b5-e31d" primary="false"/>
@@ -5622,7 +5653,7 @@
       <infoLinks>
         <infoLink id="1872-367a-d1e4-a5e8" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
         <infoLink id="1147-01c4-4ce6-bffe" name="Master of the Legion" hidden="false" targetId="c772-87ea-d49c-c7ba" type="rule"/>
-        <infoLink id="f371-4e5d-65f0-2a15" name="Independent Character" hidden="false" targetId="e20f-3dc6-2ef1-8c9f" type="rule"/>
+        <infoLink id="f371-4e5d-65f0-2a15" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
         <infoLink id="b4fb-8198-0312-f8e2" name="Master of Automata" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
         <infoLink id="c88c-b311-5437-2dc5" name="Battlesmith (3+)" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
           <modifiers>
@@ -5740,6 +5771,7 @@
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="roster" childId="1bfa-2413-beb9-5f32" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions></modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="7d67-8f67-a401-8845" name="Legiones Astartes (Iron Warriors)" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
@@ -5750,7 +5782,7 @@
             <modifier type="set" field="name" value="Hatred (Automata)"/>
           </modifiers>
         </infoLink>
-        <infoLink id="92ea-90f7-7b06-8d52" name="Those Once Honoured" hidden="false" targetId="9eaa-1d99-8473-51aa" type="rule"/>
+        <infoLink id="92ea-90f7-7b06-8d52" name="Those Once Honoured" hidden="false" targetId="afcd-6812-de56-183a" type="rule"/>
         <infoLink id="9b41-8218-7494-b3a7" name="Bulky (2)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Bulky (2)"/>
