@@ -418,7 +418,7 @@ Until now the Panoptica Rites of War, Cohort Doctrines and Provenances of War we
 
 ### Rites of War
 
-- **Breacher Spearhead**: Tactical Support Squads and Veteran Squads can buy Boarding Shields for the whole squad (+5 per model, gives Heavy). Veteran Squads can be Troops and must then take the shields. The Warlord must be an Independent Character with a Boarding Shield. No jump packs, jet packs, bikes, jetbikes or Spatha. More Heavy Infantry units than not. No Fortifications.
+- **Breacher Spearhead**: Tactical Support Squads and Veteran Squads can buy Boarding Shields for the whole squad (+5 per model, gives Heavy). The Warlord must be an Independent Character with a Boarding Shield. No jump packs, jet packs, bikes, jetbikes or Spatha. More Heavy Infantry units than not. No Fortifications.
 - **Tactica Obliqua**: two Tactical Squads of 20 models as Compulsory Troops, at least one Assault or Despoiler Squad, at least one Heavy Support Squad.
 - **Storm-Lance Tumen**: Outriders and Spatha Attack Bikes as Troops. The Warlord must have a Spatha Combat Bike. No Dreadnoughts, Automata or Fortifications. Vehicles get the Non-Flying category so the Fast/Skimmer bans work.
 - **The Iron Without**: Heavy Support Squads as non-compulsory Troops; the Warlord must be a Warsmith, Siege Breaker or Dantioch; Fast Attack max 1.
