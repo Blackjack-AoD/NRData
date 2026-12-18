@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="3129-da35-55e0-642d" name="Mech Library" revision="71" battleScribeVersion="2.03" library="true" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="3129-da35-55e0-642d" name="Mech Library" revision="72" battleScribeVersion="2.03" library="true" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <categoryEntries>
     <categoryEntry id="4086-0589-f010-e688" name="Titan Legion Min Troop/LoW" hidden="false"/>
     <categoryEntry id="57a1-ae47-ff1b-36e4" name="Cybertheurgist" publicationId="bde1-6db1-163b-3b76" page="92-96" hidden="false"/>
@@ -315,9 +315,14 @@ Crawler: Not affected by DIfficult or Dangerous terrain. Cannot Run.</descriptio
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="set" field="hidden" value="true">
           <conditionGroups>
@@ -891,9 +896,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
     <selectionEntry id="2dbc-7655-bb05-ab89" name="Reaver Battle Titan" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="a335-d5b0-79b6-8117">
           <conditions>
@@ -1123,9 +1133,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
       </modifiers>
       <categoryLinks>
@@ -1340,9 +1355,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
       </modifiers>
       <categoryLinks>
@@ -1513,9 +1533,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
       </modifiers>
       <categoryLinks>
@@ -1801,9 +1826,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="a335-d5b0-79b6-8117">
           <conditions>
@@ -2640,9 +2670,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
@@ -2927,9 +2962,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
@@ -3226,9 +3266,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
@@ -3512,9 +3557,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
@@ -3873,9 +3923,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
@@ -4125,9 +4180,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
@@ -4453,9 +4513,14 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
@@ -7264,6 +7329,7 @@ During any Reaction that allows a unit to Move, a unit composed entirely of mode
       </infoLinks>
       <categoryLinks>
         <categoryLink id="6fcf-8cdd-fd59-3363" name="Jet Infantry:" hidden="false" targetId="0b85-37e7-40ef-7388" primary="false"/>
+        <categoryLink id="56b4-b4dd-e9c7-57f2" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
       </categoryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -9338,9 +9404,14 @@ The Cybertheurgist’s controlling player may choose to make a Cybertheurgy chec
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
-          <conditions>
-            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
-          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
@@ -10580,6 +10651,165 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d2cc-258d-c8f7-ec4a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="81a4-6b92-cb7e-7bb6" name="Solar Auxilia (Liber Panoptica)" hidden="true" collective="false" import="true" publicationId="5fa0-2616-c308-4727" page="120">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditions>
+                <condition type="greaterThan" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                <condition type="instanceOf" value="1" field="selections" scope="force" childId="6af7-3fee-5bc1-7533" shared="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="16cc-5907-246e-a5ef"/>
+            <constraint type="max" value="1" field="selections" scope="force" shared="true" id="cf58-ed1b-31ce-7adf"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="5c1c-14c3-313a-a328" name="Void Master" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="120">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4b6d-8e45-d9f6-f67d"/>
+                <constraint type="max" value="1" field="selections" scope="force" shared="true" id="e292-1370-91e9-5dee"/>
+              </constraints>
+              <profiles>
+                <profile id="4353-e8b1-2ea8-0c77" name="Void Master" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait" publicationId="5fa0-2616-c308-4727" page="120">
+                  <characteristics>
+                    <characteristic name="Text" typeId="c68e-2cda-b67b-baca">A Warlord with this Warlord Trait gains the Stubborn and Move Through Cover Special Rules, and in addition may ignore the Movement Penalty imposed by Debris Terrain. They may also choose to re-roll any failed Dangerous Terrain or Hazardous Debris tests. If this Warlord is a model with the Independent Character Special Rule and has joined a unit with the Tercio Special Rule then these bonuses apply to all models in that unit, as well as to all models which are part of that Tercio and are 'In Formation' with the unit containing the Warlord. In addition, an army whose Warlord has this Trait may make an additional Reaction during the Opposing Player's Movement phase as long as the Warlord has not been removed as a casualty.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="7285-f5b7-5af0-bb27" name="Co-ordinated Devastation" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="120">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="88d0-b8f6-4160-3729"/>
+                <constraint type="max" value="1" field="selections" scope="force" shared="true" id="0672-9f5a-1841-e702"/>
+              </constraints>
+              <profiles>
+                <profile id="0b15-45ac-0a59-0f35" name="Co-ordinated Devastation" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait" publicationId="5fa0-2616-c308-4727" page="120">
+                  <characteristics>
+                    <characteristic name="Text" typeId="c68e-2cda-b67b-baca">A Warlord with this Warlord Trait increases the range of all Ranged Weapons they are equipped with by +6". At the start of the Controlling Player's Shooting Phase, a Warlord with this Warlord Trait may nominate a single enemy unit within 30" and Line of Sight. A Warlord with this Warlord Trait, and any unit they have joined with the Tercio Special Rule and any other squads 'In Formation' with that unit, add +1 to their To-Hit rolls when making Shooting Attacks against that unit until the end of the Phase. In addition, an army whose Warlord has this Trait may make an additional Reaction during the Opposing Player's Shooting phase as long as the Warlord has not been removed as a casualty.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="5562-c5fe-9bf5-eaf2" name="Bitter Blood" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="120">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a1bd-d525-8843-84f6"/>
+                <constraint type="max" value="1" field="selections" scope="force" shared="true" id="9229-a980-c12d-bee5"/>
+              </constraints>
+              <profiles>
+                <profile id="4abc-3c65-4876-a376" name="Bitter Blood" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait" publicationId="5fa0-2616-c308-4727" page="120">
+                  <characteristics>
+                    <characteristic name="Text" typeId="c68e-2cda-b67b-baca">A Warlord with this Warlord Trait increases their Weapon Skill by +1 and gains the Hatred (Everything!) and Fleet (1) Special Rules. A Warlord with this Warlord Trait and the Independent Character Special Rule may elect to purchase a single unit of Solar Auxilia Companion Sections or Solar Auxilia Tactical Command Sections as a retinue - if selected in this manner, the unit loses the Tercio Special Rule. This unit is designated the 'Household Retinue', and all models in that unit increase their Weapon Skill Characteristic by +1, gain the Hatred (Everything!) and Fleet (1) Special Rules, and in addition gain the Line Unit Sub-Type for as long as the Warlord is part of that unit. The Warlord with this Trait must be deployed as part of the 'Household Retinue' unit and may not voluntarily leave that unit during play. In addition, an army whose Warlord has this Trait may make an additional Reaction during the Opposing Player's Assault phase as long as the Warlord has not been removed as a casualty.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="46bd-52fa-9fa4-b291" name="Super-Heavy Armoured Legate (Steel Fury)" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="124">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a017-8204-f485-e947"/>
+                <constraint type="max" value="1" field="selections" scope="force" shared="true" id="8b0d-5a42-7734-f1a9"/>
+              </constraints>
+              <profiles>
+                <profile id="e4df-c2cb-c8fd-ae87" name="Super-Heavy Armoured Legate" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait" publicationId="5fa0-2616-c308-4727" page="124">
+                  <characteristics>
+                    <characteristic name="Text" typeId="c68e-2cda-b67b-baca">A Warlord with this Warlord Trait gains the Dictatii Armoured Marshal upgrade at no additional points cost, and also increases its Ballistic Skill Characteristic by +1 in addition to any other bonuses. (Steel Fury Pattern Cohorts: the Lord of War taken in place of a Primarch must be the Warlord and must use this Trait.)</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="b2d9-28b6-bd58-0369" name="Legiones Skitarii (Liber Panoptica)" hidden="true" collective="false" import="true" publicationId="bec5-3f6f-4d35-e82f" page="110">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditions>
+                <condition type="greaterThan" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="1443-b7ef-9cf2-ed4f" shared="true"/>
+                    <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="3cf7-01d2-003a-88d7" shared="true"/>
+                    <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="d771-f4c4-9724-4c6d" shared="true"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5279-5951-e605-7942"/>
+            <constraint type="max" value="1" field="selections" scope="force" shared="true" id="b1c4-6aa2-97fe-c818"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="faf6-802c-7b4d-1dde" name="Full Frame Rebuild" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="110">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0fc2-63b5-06a8-ccaa"/>
+                <constraint type="max" value="1" field="selections" scope="force" shared="true" id="e2a9-c0e3-64aa-9bdf"/>
+              </constraints>
+              <profiles>
+                <profile id="bd09-5fd5-b2c2-efbe" name="Full Frame Rebuild" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait" publicationId="bec5-3f6f-4d35-e82f" page="110">
+                  <characteristics>
+                    <characteristic name="Text" typeId="c68e-2cda-b67b-baca">A Warlord with this Trait has the Eternal Warrior and It Will Not Die (6+) Special Rules. In addition, a unit containing a Warlord with this Trait may not make Reactions during the Movement or Assault Phases, but may make an additional Reaction in the Opposing Player's Shooting Phase. If the Warlord is removed as a casualty then this additional Reaction is lost, but the unit may make Reactions as normal in any appropriate Phases after the Warlord has been removed as a casualty.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="3edb-ee21-bbc6-dbd8" name="Uplink Override" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="110">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7847-273f-b8a8-9f10"/>
+                <constraint type="max" value="1" field="selections" scope="force" shared="true" id="622a-9d66-bc01-1be4"/>
+              </constraints>
+              <profiles>
+                <profile id="c8f4-f983-bd63-f63c" name="Uplink Override" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait" publicationId="bec5-3f6f-4d35-e82f" page="110">
+                  <characteristics>
+                    <characteristic name="Text" typeId="c68e-2cda-b67b-baca">All units in a Detachment containing a Warlord with this Warlord Trait, and which have the Datasphere Uplink Special Rule, gain the Stubborn Special Rule (if they did not already have it) whilst your Warlord is alive. In addition, an army whose Warlord has this Trait may make an additional Reaction during either one of the Opposing Player's Movement or Shooting phases (but not both), as long as the Warlord has not been removed as a casualty.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="2de2-8922-2698-b18e" name="Encoded Hate" hidden="false" collective="false" import="true" type="upgrade" publicationId="bec5-3f6f-4d35-e82f" page="110">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7a52-81a8-342e-330f"/>
+                <constraint type="max" value="1" field="selections" scope="force" shared="true" id="50fa-15e8-f686-ef66"/>
+              </constraints>
+              <profiles>
+                <profile id="9f75-3b7f-dc7a-3a84" name="Encoded Hate" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait" publicationId="bec5-3f6f-4d35-e82f" page="110">
+                  <characteristics>
+                    <characteristic name="Text" typeId="c68e-2cda-b67b-baca">A Warlord with this Trait, and any unit it has joined, gain the Preferred Enemy and Counter-Attack (1) Special Rules. In addition, an army whose Warlord has this Trait may make an additional Reaction during their opponent's Assault phase as long as the Warlord has not been removed as a casualty.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>

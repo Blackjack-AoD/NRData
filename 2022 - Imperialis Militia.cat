@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="f84d-94cf-5ce6-b393" name="Imperialis Militia" revision="51" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="f84d-94cf-5ce6-b393" name="Imperialis Militia" revision="52" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <categoryEntries>
     <categoryEntry id="58b3-196a-9732-2165" name="Rogue Psyker Daemons Restriction" publicationId="48c2-d023-0069-001a" page="15" hidden="false">
       <modifiers>
@@ -770,6 +770,11 @@
     </entryLink>
     <entryLink id="0d5a-c983-8c53-b35a" name="Mutated Spawn" hidden="false" collective="false" import="true" targetId="fb5a-3715-2187-e937" type="selectionEntry">
       <modifiers>
+        <modifier type="set" value="-1" field="34ba-016f-f604-0b9b">
+          <conditions>
+            <condition type="greaterThan" value="0" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
         <modifier type="set" value="true" field="hidden">
           <conditions>
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
@@ -1176,6 +1181,52 @@
         <categoryLink id="0bb7-598d-3c9e-495d" name="Compulsory Fast Attack:" hidden="false" targetId="3c75-d5f8-1ad4-24e5" primary="false"/>
       </categoryLinks>
     </entryLink>
+    <entryLink id="5c97-6a44-83fa-d574" name="Imperialis Militia Ratling Squad" hidden="false" collective="false" import="false" targetId="76cd-a588-1b4c-6470" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="9c37-9f42-34af-91d1" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="56da-8a92-575b-757e" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="1df8-1fd3-733e-425b" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="604c-bfb9-28d1-7870" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="2af5-254d-ed5e-dfb0" name="IM - Reconnaissance Squad" hidden="false" collective="false" import="false" targetId="6a90-6dc5-1e0b-9eaf" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="9de1-540a-c79c-cd70" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="8410-f388-5bce-6869" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="f350-9eb2-c865-0cb3" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="e05c-469d-b6b6-3c71" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="8c7a-857c-25e4-d679" name="Imperialis Militia Ogryn Beastmasters (Ogryn Conscripts)" hidden="false" collective="false" import="false" targetId="a183-c6a5-d0ef-949e" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="07d0-18a3-ce4d-c1b4" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="c1b3-447e-c891-2c52" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="f00d-c425-57a3-5fc9" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry id="aa19-eda7-e81e-9868" name="IM - Force Commander" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
@@ -1485,6 +1536,102 @@ Unless noted, the effects of any rules featured in the Provenance’s descriptio
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink id="cbf7-3ee9-75f7-c95f" name="Tainted Blade (Debased Rabble / Tainted Flesh)" hidden="false" collective="false" import="true" targetId="ad2a-849e-1922-2993" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                          <conditionGroups>
+                            <conditionGroup type="and">
+                              <conditions>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                              </conditions>
+                            </conditionGroup>
+                          </conditionGroups>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions><condition type="greaterThan" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions><conditionGroups><conditionGroup type="or">
+                          <conditions>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                          </conditions>
+                        </conditionGroup></conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="fa35-a2ae-c783-3f96" name="Tainted Axe (Debased Rabble / Tainted Flesh)" hidden="false" collective="false" import="true" targetId="605e-8ad1-3b0f-7795" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                          <conditionGroups>
+                            <conditionGroup type="and">
+                              <conditions>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                              </conditions>
+                            </conditionGroup>
+                          </conditionGroups>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions><condition type="greaterThan" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions><conditionGroups><conditionGroup type="or">
+                          <conditions>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                          </conditions>
+                        </conditionGroup></conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="1039-6738-8cbe-b80e" name="Tainted Maul (Debased Rabble / Tainted Flesh)" hidden="false" collective="false" import="true" targetId="ff74-10ee-0476-bf2f" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                          <conditionGroups>
+                            <conditionGroup type="and">
+                              <conditions>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                              </conditions>
+                            </conditionGroup>
+                          </conditionGroups>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions><condition type="greaterThan" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions><conditionGroups><conditionGroup type="or">
+                          <conditions>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                          </conditions>
+                        </conditionGroup></conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="5c44-477d-7399-661d" name="1.2) Weapon (Exchange Close Combat Weapon)" hidden="false" collective="false" import="true" defaultSelectionEntryId="c7be-9a09-61ef-ed0b">
@@ -1612,6 +1759,102 @@ Unless noted, the effects of any rules featured in the Provenance’s descriptio
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink id="83e6-9cff-0c19-b57c" name="Tainted Blade (Debased Rabble / Tainted Flesh)" hidden="false" collective="false" import="true" targetId="ad2a-849e-1922-2993" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                          <conditionGroups>
+                            <conditionGroup type="and">
+                              <conditions>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                              </conditions>
+                            </conditionGroup>
+                          </conditionGroups>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions><condition type="greaterThan" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions><conditionGroups><conditionGroup type="or">
+                          <conditions>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                          </conditions>
+                        </conditionGroup></conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="7fc2-e211-2eed-a246" name="Tainted Axe (Debased Rabble / Tainted Flesh)" hidden="false" collective="false" import="true" targetId="605e-8ad1-3b0f-7795" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                          <conditionGroups>
+                            <conditionGroup type="and">
+                              <conditions>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                              </conditions>
+                            </conditionGroup>
+                          </conditionGroups>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions><condition type="greaterThan" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions><conditionGroups><conditionGroup type="or">
+                          <conditions>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                          </conditions>
+                        </conditionGroup></conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="697c-1a6c-84f0-f8bb" name="Tainted Maul (Debased Rabble / Tainted Flesh)" hidden="false" collective="false" import="true" targetId="ff74-10ee-0476-bf2f" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                          <conditionGroups>
+                            <conditionGroup type="and">
+                              <conditions>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                                <condition type="lessThan" value="1" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                              </conditions>
+                            </conditionGroup>
+                          </conditionGroups>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions><condition type="greaterThan" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/></conditions><conditionGroups><conditionGroup type="or">
+                          <conditions>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="8d80-c401-0303-d0f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="greaterThan" value="0" field="selections" scope="force" childId="d5e5-b44b-5db6-ab16" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                          </conditions>
+                        </conditionGroup></conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="6efd-cdb9-c762-5e06" name="2) Armour" hidden="false" collective="false" import="true" defaultSelectionEntryId="af02-257c-6ec0-ec29">
@@ -1735,6 +1978,7 @@ Unless noted, the effects of any rules featured in the Provenance’s descriptio
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f2b2-3212-b58c-2920" type="max"/>
               </constraints>
             </entryLink>
+            <entryLink id="9087-8720-9f28-f837" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
           </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -1897,6 +2141,7 @@ Unless noted, the effects of any rules featured in the Provenance’s descriptio
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5d7b-2bbe-ea0b-20f0" type="max"/>
                   </constraints>
                 </entryLink>
+                <entryLink id="e83b-be88-32a4-484b" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
@@ -2022,6 +2267,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4f86-0aa3-b7e1-1697" type="max"/>
                   </constraints>
                 </entryLink>
+                <entryLink id="f354-1ae1-cb96-16ea" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
@@ -2094,6 +2340,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="25e8-3876-72c4-7499" type="max"/>
                   </constraints>
                 </entryLink>
+                <entryLink id="1455-0ea2-32b5-a0e0" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
@@ -2159,6 +2406,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2082-25df-06bf-4b0e" type="max"/>
                   </constraints>
                 </entryLink>
+                <entryLink id="93c3-8a32-5e0f-f54a" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
@@ -2204,6 +2452,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
       <categoryLinks>
         <categoryLink id="ba2e-8166-a724-49db" name="Militia Unit Sub-type" hidden="false" targetId="66b2-c457-4d5e-8041" primary="false"/>
         <categoryLink name="SA or IM Unit" hidden="false" id="719d-165d-868e-acef" targetId="4aca-2849-7f41-0200" primary="false"/>
+        <categoryLink id="03eb-e055-8a28-2c7b" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false" targetId="e85e-3d96-7a04-a626" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="d621-f543-cdc5-cdc3" name="Discipline Master" hidden="false" collective="false" import="true" type="model">
@@ -2571,6 +2820,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="23f6-d2f8-f98f-2e8c" type="max"/>
               </constraints>
             </entryLink>
+            <entryLink id="9a4b-205c-3a5c-e1ae" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
           </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
@@ -2974,6 +3224,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
           <entryLinks>
             <entryLink id="67e2-f67e-2c33-2770" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry"/>
             <entryLink id="2a21-9b69-f3e8-80fc" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="088d-527f-114b-afd4" type="selectionEntryGroup"/>
+            <entryLink id="db85-a593-be56-38f3" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
           </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -3714,6 +3965,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1ea2-0091-cb20-f418" type="min"/>
                       </constraints>
                     </entryLink>
+                    <entryLink id="a3dc-9ed9-3982-6b4a" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
                   </entryLinks>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -4743,6 +4995,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="98f7-2ee0-6d96-f3f1" type="max"/>
                       </constraints>
                     </entryLink>
+                    <entryLink id="d325-dd33-8df4-204e" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
                   </entryLinks>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -5792,6 +6045,9 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="2e7f-f850-ed37-22a7" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
+          </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </costs>
@@ -6708,6 +6964,9 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             <categoryLink targetId="66b2-c457-4d5e-8041" id="9f81-b7f4-4619-ade9" name="Militia Unit Sub-type" primary="false"/>
             <categoryLink targetId="bff2-ae16-74a8-8712" id="d5b1-ff57-4159-8820" name="Light Sub-type" primary="false"/>
           </categoryLinks>
+          <entryLinks>
+            <entryLink id="c6aa-2020-d49c-cba2" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
+          </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </costs>
@@ -11214,6 +11473,9 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="ce58-d8a5-78bd-f206" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
+          </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="45"/>
           </costs>
@@ -11952,6 +12214,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="0fa3-94e2-9a71-a1c7" type="max"/>
               </constraints>
             </entryLink>
+            <entryLink id="9c6e-0b62-7f25-fb80" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
           </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
@@ -13326,6 +13589,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c4e3-2f4d-b589-c3cb"/>
               </constraints>
             </entryLink>
+            <entryLink id="30a3-cd51-3041-c40c" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup id="9163-d27b-362e-58a0" name="The Astropath may select the following option:" hidden="false" collective="false" import="true">
@@ -13346,6 +13610,13 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="2bc0-9af4-7862-d7ff" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="075c-cf5f-f253-36f0"/>
+          </constraints>
+        </entryLink><entryLink id="c7d5-c516-ca0d-9ed3" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="088d-527f-114b-afd4" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="55"/>
       </costs>
@@ -13507,6 +13778,9 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="902b-b242-7d3f-bc2f" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
+          </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </costs>
@@ -13678,6 +13952,13 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="0af8-8157-5414-4f5f" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0e79-4b81-6bd7-d3eb"/>
+          </constraints>
+        </entryLink><entryLink id="fe9c-305f-782e-8364" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="088d-527f-114b-afd4" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="80"/>
       </costs>
@@ -14355,6 +14636,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="882e-9190-39cc-75de"/>
               </constraints>
             </entryLink>
+            <entryLink id="85ba-c783-cb61-9fa3" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup id="32dc-8c16-dfc1-79f5" name="Any Demagogue may be upgraded to a:" hidden="false" collective="false" import="true">
@@ -14668,6 +14950,14 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="d449-4314-16f3-06ba" name="Enginseer Adept" hidden="false" collective="false" import="true" type="model">
+          <modifiers>
+            <modifier type="add" value="6399-5c65-7833-1025" field="category">
+              <conditions>
+                <condition type="greaterThan" value="0" field="selections" scope="force" childId="ec5e-00ea-dd9c-3313" shared="true" includeChildSelections="true" includeChildForces="false"/>
+<condition type="greaterThan" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="efe6-cf55-5fd7-df49"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="cab1-74cc-f9f5-61c3"/>
@@ -14721,6 +15011,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f3fa-64fc-c1e9-8379"/>
               </constraints>
             </entryLink>
+            <entryLink id="bc9b-e598-057a-78cb" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup id="30e1-ca2e-56e6-5510" name="Any Engineer Adept may take any of the following options:" hidden="false" collective="false" import="true">
@@ -15632,6 +15923,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="436c-b85a-f7a2-799a"/>
               </constraints>
             </entryLink>
+            <entryLink id="2175-9674-94cf-085c" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" targetId="beff-64a0-5f65-e6c4" type="selectionEntryGroup"/>
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup id="6aa6-a79f-f1e6-2ab3" name="Exchange Shotgun" hidden="false" collective="false" import="true" defaultSelectionEntryId="daee-2150-9016-925d">
@@ -16050,6 +16342,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
+                <entryLink id="39f6-529a-ccb3-07ae" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9c9b-2bf3-fcfe-6bac"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="225f-4916-9520-4a43" name="A Militia Chimera Transport may select up to two of the following opt…" hidden="false" collective="false" import="true">
@@ -16184,6 +16497,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
+                <entryLink id="a1c3-e0ca-5ea1-ce05" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="906a-df99-4c84-d28d"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="397c-eb9e-4875-18df" name="A Militia Aurox Transport may select the following option:" hidden="false" collective="false" import="true">
@@ -16305,6 +16639,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
+                <entryLink id="0ffa-8ea5-dbab-ba64" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="97df-b1f9-6ec7-4506"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="17bf-c4ed-624d-efea" name="A Militia Rhino Transport may select one of the following options:" hidden="false" collective="false" import="true">
@@ -16398,6 +16753,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="1c2d-d9db-916b-957f" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e1c7-db58-dc43-ef82"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -16546,6 +16922,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
+                <entryLink id="e675-1a9c-2e3a-9a68" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5068-211e-998e-ea1e"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="2dc9-0364-e605-dcaf" name="A Militia Rhino Advancer may select one of the following options:" hidden="false" collective="false" import="true">
@@ -16639,6 +17036,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="6d3c-9829-4443-6389" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="072a-9ffc-065f-e608"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -16995,6 +17413,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
                   </costs>
                 </entryLink>
+                <entryLink id="a8fc-547f-39cb-bb26" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1d72-a264-7bde-3140"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="e1df-cc40-ce0d-6e45" name="A Militia Land Raider Proteus Carrier may select any of the following…" hidden="false" collective="false" import="true">
@@ -17193,6 +17632,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                                   </costs>
                                 </entryLink>
 
+                <entryLink id="1733-987e-4617-b424" name="Turret Mounted Chem Cannon" hidden="false" collective="false" import="true" targetId="f39a-15b1-2508-4eee" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Turret Mounted Chem Cannon"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="4bcd-7022-cefc-04da" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0d22-bd3e-c809-781a"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="ada6-98aa-7e1e-bd41" name="Exchange Hull (Front) Mounted Heavy Flamer" hidden="false" collective="false" import="true" defaultSelectionEntryId="7121-eef6-0d44-29ff">
@@ -17283,6 +17743,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="78b4-ff94-e48d-11d2" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ad9c-5ced-5682-47cb"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -17441,6 +17922,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="c94f-6c6e-d4df-7d93" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5812-ea0e-bec2-456b"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -17651,6 +18153,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="e890-44de-7983-a1b8" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9a3e-3623-d828-d8d2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -19286,6 +19809,24 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
                   </costs>
                 </entryLink>
+                <entryLink id="afb8-5fd3-675b-009d" name="Turret Mounted Volkite Culverin" hidden="false" collective="false" import="true" targetId="170d-44e0-455c-8207" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Turret Mounted Volkite Culverin"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="4bcd-7022-cefc-04da" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b54a-7434-4d60-d7db"/>
+                  </constraints>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="66dc-fb30-a390-d146" name="Exchange Two Sponson Mounted Heavy Flamers" hidden="false" collective="false" import="true" defaultSelectionEntryId="f7ff-d153-a4bd-ef69">
@@ -19346,6 +19887,24 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
+                <entryLink id="c135-ff5c-a701-c8dd" name="Two Sponson Mounted Volkite Calivers" hidden="false" collective="false" import="true" targetId="9250-490f-abeb-b901" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Two Sponson Mounted Volkite Calivers"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="4bcd-7022-cefc-04da" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b948-a93e-58f0-d098"/>
+                  </constraints>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="fd72-d7f4-83d6-60cd" name="Any Militia Carnodon may select one of the following options:" hidden="false" collective="false" import="true">
@@ -19384,6 +19943,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="c224-9f8b-8713-cd51" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="181e-b22c-cabc-5c4a"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -19894,6 +20474,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
+                <entryLink id="abad-9cc4-96ed-fedf" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6994-7a71-235e-efc6"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="a87f-3f7b-2ce7-77cf" name="Any model may select any of the following options:" hidden="false" collective="false" import="true">
@@ -20217,6 +20818,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="382d-5dca-b06f-4e2e" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f3f-dc50-a38e-2251"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -20582,6 +21204,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
+                <entryLink id="51ef-4831-50f2-71e6" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="32bc-28c1-e648-7e7d"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -20685,6 +21328,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="408d-7453-1f14-336c" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f3f8-54da-ae23-45a6"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -20953,6 +21617,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ab99-a88f-85bb-13d4" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="92ac-217b-0140-1f07"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -21447,6 +22132,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
+                <entryLink id="9832-8a2b-b481-116b" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9831-8211-6828-ffb5"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="736a-8097-b356-1c66" name="Any Militia Helios Ordnance Carrier may select any of the following o…" hidden="false" collective="false" import="true">
@@ -21664,6 +22370,27 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="6a2b-0335-8831-7cd2" name="Pintle Mounted Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="e31a-fd70-35c7-8bed" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Twin-linked Bolter"/>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="08f1-5fe7-1d3a-7b35" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="984f-94f1-2fb8-a7ec"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>

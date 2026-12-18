@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6af7-3fee-5bc1-7533" name="LI - Solar Auxilia" revision="52" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="6af7-3fee-5bc1-7533" name="LI - Solar Auxilia" revision="53" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <categoryEntries>
     <categoryEntry id="19f3-8727-02db-3ce5" name="Static Artillery" hidden="false">
       <rules>
@@ -1242,6 +1242,127 @@
         <categoryLink id="fbf5-9244-fc9f-de2b" name="Compulsory Elite:" hidden="false" targetId="bb1f-ae32-b587-c3e1" primary="false"/>
       </categoryLinks>
     </entryLink>
+    <entryLink id="8c9c-5429-a09a-6d19" name="Possessed Auxilia" hidden="false" collective="false" import="false" targetId="38f3-aa4e-7ccb-0ba6" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="b294-f91a-a1f9-c53a" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="c0fd-2b56-8312-22ad" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="0670-59c0-e0d9-5fa2" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="79ad-c67d-7511-cff7" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="a95e-12f5-a5b7-bb86" name="Mutated Spawn" hidden="false" collective="false" import="false" targetId="c4d4-1873-03db-d456" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="b294-f91a-a1f9-c53a" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="bd3a-bb17-ff09-58d0" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="0b44-e26c-34d2-6f3e" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="95ae-645f-c524-c438" name="Solar Auxilia Furibundus Dreadnought Talon" hidden="false" collective="false" import="false" targetId="9578-dbb7-75d8-d9f3" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="cb45-6b5c-1ceb-68bd" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="48d5-4ade-995f-c9e4" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="a472-5f23-e911-2c2a" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="7d16-b32c-16a6-b225" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="f618-4378-c9e9-1240" name="Solar Auxilia Extremis Boarding Rig Section" hidden="false" collective="false" import="false" targetId="1695-a8fa-1274-2915" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="cb45-6b5c-1ceb-68bd" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="8e41-d411-2f46-8c51" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="f25e-5450-2cea-8209" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="c06b-652c-917a-dbc3" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="c869-75c0-e60d-b80c" name="Auxilia Infantry Support Tercio" hidden="false" collective="false" import="false" targetId="4684-6b60-f4dc-05ad" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="428b-a4ea-6846-fcea" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="09e1-6acc-cd4e-6af3" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="ffcc-6804-952f-29a4" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="ce89-7192-977e-f104" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="b66b-0c82-08c0-f2f1" name="Aethon Heavy Sentinel Squadron" hidden="false" collective="false" import="false" targetId="a67f-63df-43c3-8e3c" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="428b-a4ea-6846-fcea" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="6a67-1157-f4d6-bd49" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="c338-6b58-5e7c-89dd" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="64a1-8fc0-e42d-01a7" name="Solar Auxilia Hellhound Flame Tank Squadron" hidden="false" collective="false" import="false" targetId="1b24-2391-a98b-1f3f" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="34ae-cd14-cb63-025f" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="e25f-6260-7459-365b" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="3cef-37d4-472c-9e99" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="a1d3-9231-5fcb-1043" name="Macharius Heavy Tank Squadron" hidden="false" collective="false" import="false" targetId="e59c-1b65-8de1-4490" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="9b80-83bb-8d2e-3e35" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="a18b-cd16-d349-5f79" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="d477-6f44-e8a0-5b08" name="Solar Auxilia Aello Gunship Squadron" hidden="false" collective="false" import="false" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="b0da-e589-2a8f-2b38" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="f03b-0c01-2a1c-039d" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry id="9dd4-325a-c1cb-fac2" name="Legate Marshal" hidden="false" collective="false" import="true" type="unit">
@@ -1950,6 +2071,51 @@
               <entryLinks>
                 <entryLink import="true" name="Aurox Transport" hidden="false" id="b6f3-8b4c-3bb9-6e92" collective="false" targetId="071b-79e5-7b5b-c9cd" type="selectionEntry"/>
                 <entryLink import="true" name="Dracosan Armoured Transport" hidden="false" id="e17c-ada3-2e33-b4c1" collective="false" targetId="496b-a01b-3726-0a44" type="selectionEntry"/>
+                <entryLink id="224e-bfb8-2797-c630" name="Termite Assault Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="b4b5-9c0a-9e86-3d38" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="b274-e2dc-7167-4144" name="Solar Auxilia Hades Breaching Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="8d59-d320-c08a-c434" name="Arvus Transport (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="5041-9403-02b7-af14" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="db91-a882-faf4-6bf6"/>
+                  </constraints>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -2615,6 +2781,84 @@
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink id="5678-d837-b07b-f9a6" name="Termite Assault Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="b4b5-9c0a-9e86-3d38" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="6568-47a2-6d4b-9f1f" name="Solar Auxilia Hades Breaching Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="5cb1-fc10-8437-2bde" name="Arvus Transport (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="5041-9403-02b7-af14" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="67dd-376f-ac58-11b5"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="a078-4440-feef-ed69" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1489-d0cb-5386-0a0d"/>
+                  </constraints>
+                </entryLink><entryLink id="65bc-9694-5dfe-f41e" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b6e8-d7ca-f749-bcf0"/>
+                  </constraints>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="2117-2813-1879-809d" name="One Auxilia Companion in the unit may be upgraded to have a:" hidden="false" collective="false" import="true">
@@ -3155,6 +3399,84 @@
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink id="fa27-0f26-a5e9-1292" name="Termite Assault Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="b4b5-9c0a-9e86-3d38" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="3f68-91be-f250-dd39" name="Solar Auxilia Hades Breaching Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="af9b-5819-dd68-42b0" name="Arvus Transport (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="5041-9403-02b7-af14" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8f94-7cdc-1ee7-b7fb"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="1a93-ac25-9bc7-af42" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1fac-4140-34e5-7fb9"/>
+                  </constraints>
+                </entryLink><entryLink id="ee2f-58a8-0a25-f565" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3013-e0b3-1d26-bdb9"/>
+                  </constraints>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="2161-77d2-5365-5423" name="One Auxilia Companion in the unit may be upgraded to have a:" hidden="false" collective="false" import="true">
@@ -3645,6 +3967,67 @@
                       </conditions>
                     </modifier>
                   </modifiers>
+                </entryLink>
+                <entryLink id="1738-ab98-9b0a-4a18" name="Termite Assault Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="b4b5-9c0a-9e86-3d38" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="bf22-57ac-fe79-977b" name="Solar Auxilia Hades Breaching Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="24c9-654d-5311-9a61" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6f00-533f-93d7-e1b0"/>
+                  </constraints>
+                </entryLink><entryLink id="cba3-1a39-75c0-f8fd" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="96fa-b43f-5195-986f"/>
+                  </constraints>
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
@@ -4738,6 +5121,67 @@
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink id="fe40-2e1e-1490-5579" name="Termite Assault Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="b4b5-9c0a-9e86-3d38" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="aa3a-5287-9a3c-31be" name="Solar Auxilia Hades Breaching Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="f7c6-9267-49c4-dcba" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e512-5833-5efe-3069"/>
+                  </constraints>
+                </entryLink><entryLink id="0d48-0582-d7e9-ead9" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6b9a-33e6-abc1-d6e0"/>
+                  </constraints>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="edd0-33d9-2b02-e42a" name="Liber Panoptica: Any Veletarii in the unit may exchange their Volkite…" hidden="false" collective="false" import="true">
@@ -5252,6 +5696,67 @@
                       </conditions>
                     </modifier>
                   </modifiers>
+                </entryLink>
+                <entryLink id="4daf-b4dd-bdf7-097d" name="Termite Assault Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="b4b5-9c0a-9e86-3d38" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="a109-9e6d-9a53-27ca" name="Solar Auxilia Hades Breaching Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="c56d-d428-ab3d-ed51" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bdbf-1a26-6aa2-b90a"/>
+                  </constraints>
+                </entryLink><entryLink id="4c14-3863-fc17-99e7" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c0dc-3b2d-3815-770f"/>
+                  </constraints>
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
@@ -6554,6 +7059,84 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink id="63e9-2a4b-7815-ec23" name="Termite Assault Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="b4b5-9c0a-9e86-3d38" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="6be3-5c7a-a188-bbd3" name="Solar Auxilia Hades Breaching Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="c983-b2a3-b076-3898" name="Arvus Transport (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="5041-9403-02b7-af14" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="498b-0e4b-3b15-5672"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="a580-4527-336d-aa46" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b4e0-3fc6-4fb8-97d8"/>
+                  </constraints>
+                </entryLink><entryLink id="07e2-460e-da0e-c797" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c84e-25ee-ba6e-a75d"/>
+                  </constraints>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="9eed-3e6d-fa6e-17ef" name="One Auxilia Companion in the unit may be upgraded to have a:" hidden="false" collective="false" import="true">
@@ -7164,6 +7747,84 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                       </conditions>
                     </modifier>
                   </modifiers>
+                </entryLink>
+                <entryLink id="4568-62dd-88b5-6c30" name="Termite Assault Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="b4b5-9c0a-9e86-3d38" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="657a-fbdf-7826-7930" name="Solar Auxilia Hades Breaching Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="38fb-063e-8660-840b" name="Arvus Transport (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="5041-9403-02b7-af14" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2570-c82e-a98b-43cd"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="ddd8-c1c4-ba19-864e" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3161-9b44-f104-7fcd"/>
+                  </constraints>
+                </entryLink><entryLink id="9fcc-a525-7d22-b94b" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="73ad-4e65-3615-fcc7"/>
+                  </constraints>
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
@@ -7802,6 +8463,8 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
       </constraints>
       <categoryLinks>
         <categoryLink id="bb07-76ab-e1c0-a840" name="Vehicle:" hidden="false" targetId="e2b6-b770-784c-9e95" primary="false"/>
+        <categoryLink id="9836-6e29-e0cc-4705" name="Apostle Pattern Cohorts: no more than one Auxilia Armoured Tercio" hidden="false" targetId="cc25-2331-335d-7942" primary="false"/>
+        <categoryLink id="90d2-cfc7-698c-6734" name="Linebreaker Pattern Cohorts: Armoured Tercios, Praetorian and Macharius tanks" hidden="false" targetId="8c31-468f-569f-439f" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="d10d-00fa-2cd1-05f0" name="Armoured Command Section" hidden="false" collective="false" import="true" type="unit">
@@ -7943,6 +8606,13 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
               </costs>
             </selectionEntry>
           </selectionEntries>
+          <entryLinks>
+            <entryLink id="8498-a1b7-2430-b313" name="Armoured Marshal: Armoured Fist Marshal" hidden="false" collective="false" import="true" targetId="93b4-4471-7b24-842c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="200"/>
           </costs>
@@ -8527,6 +9197,9 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
       <constraints>
         <constraint field="selections" scope="force" value="-1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="6ce1-5f74-d914-f276" type="max"/>
       </constraints>
+      <categoryLinks>
+        <categoryLink id="c567-be80-c913-22d3" name="Apostle Pattern Cohorts: no more than one Auxilia Artillery Tercio" hidden="false" targetId="c492-058e-fa73-6cfc" primary="false"/>
+      </categoryLinks>
       <selectionEntries>
         <selectionEntry id="d37b-b569-c471-ef76" name="Artillery Command Section" hidden="false" collective="false" import="true" type="unit">
           <constraints>
@@ -9107,6 +9780,84 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                       </conditions>
                     </modifier>
                   </modifiers>
+                </entryLink>
+                <entryLink id="c887-c217-3cdd-8030" name="Termite Assault Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="b4b5-9c0a-9e86-3d38" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="66b1-9017-75ab-f862" name="Solar Auxilia Hades Breaching Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="4e2c-7b21-9685-5ee7" name="Arvus Transport (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="5041-9403-02b7-af14" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0d0c-f3a3-1763-7d1e"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="bb19-1553-6389-8ce3" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aa17-e1ab-4f40-78c8"/>
+                  </constraints>
+                </entryLink><entryLink id="6659-dc84-9419-1da7" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="789a-d616-2aba-2aa0"/>
+                  </constraints>
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
@@ -9763,6 +10514,13 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
           </categoryLinks>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="dcf2-944c-4292-9917" name="Armoured Marshal: Armoured Fist Marshal" hidden="false" collective="false" import="true" targetId="93b4-4471-7b24-842c" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
@@ -9951,6 +10709,13 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="4f90-e664-c4ec-bedf" name="Armoured Marshal: Ordnance Corps Marshal" hidden="false" collective="false" import="true" targetId="917b-231e-4deb-b7de" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
@@ -10539,6 +11304,67 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                 </modifier>
               </modifiers>
             </entryLink>
+            <entryLink id="8796-57a8-0716-e4db" name="Termite Assault Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="b4b5-9c0a-9e86-3d38" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink id="fc67-3334-87f3-f251" name="Solar Auxilia Hades Breaching Drill (Siege Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="d9a0-4875-fb75-f9a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink id="6a05-e224-9de0-085c" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8070-ae5a-c56f-dbaa"/>
+              </constraints>
+            </entryLink><entryLink id="68d1-9cb2-8f01-a65f" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bc56-9aa8-6de0-08c3"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -10734,6 +11560,20 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
           </categoryLinks>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="a78c-059d-bcea-b5f8" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="de11-d0f8-d406-8639"/>
+          </constraints>
+        </entryLink><entryLink id="e674-7470-b9b9-7458" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="300"/>
       </costs>
@@ -10895,6 +11735,23 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="c362-30a2-e541-e806" type="min"/>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="ba5d-97c5-1fb1-cfcc" type="max"/>
           </constraints>
+        </entryLink>
+        <entryLink id="913b-5bff-01dd-0f5a" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ac46-95b4-7298-35e7"/>
+          </constraints>
+        </entryLink><entryLink id="8977-0804-3ece-1376" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+        <entryLink id="1cc3-712a-4f7b-411a" name="Armoured Marshal: Dictatii Marshal" hidden="false" collective="false" import="true" targetId="67f4-06de-c3f5-2fc3" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
+          </costs>
         </entryLink>
       </entryLinks>
       <costs>
@@ -11820,6 +12677,13 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="43d5-1448-6591-a143" name="Armoured Marshal: Ordnance Corps Marshal" hidden="false" collective="false" import="true" targetId="917b-231e-4deb-b7de" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
       </costs>
@@ -11829,6 +12693,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
         <categoryLink id="3cf6-cfb2-9cec-19aa" name="Vehicle Unit:" hidden="false" targetId="23eb-0b9e-0857-e965" primary="false"/>
         <categoryLink id="0894-5a2a-e649-9e11" name="Super-heavy Sub-type" hidden="false" targetId="7381-1130-ca6e-1806" primary="false"/>
         <categoryLink id="ef5d-7e4a-3f44-2c74" name="LoW &amp; Primarchs (25% Limit)" hidden="false" targetId="2eaf-32d6-9d1d-d906" primary="false"/>
+        <categoryLink id="e7f1-7a65-76ad-31d7" name="Linebreaker Pattern Cohorts: Armoured Tercios, Praetorian and Macharius tanks" hidden="false" targetId="8c31-468f-569f-439f" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="83fd-3959-0a1c-1815" name="Macharius Heavy Tank" hidden="false" collective="false" import="true" type="model">
@@ -11953,6 +12818,25 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="866e-0d40-71ee-009a" name="Armoured Marshal: Dictatii Marshal" hidden="false" collective="false" import="true" targetId="67f4-06de-c3f5-2fc3" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="75"/>
+          </costs>
+        </entryLink>
+        <entryLink id="2ed5-86e9-513a-69a8" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="666b-1712-458b-0677"/>
+          </constraints>
+        </entryLink><entryLink id="8f73-50a5-eab7-856e" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
       </costs>
@@ -12295,6 +13179,23 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7c81-4dc6-673b-4e5a" type="max"/>
           </constraints>
         </entryLink>
+        <entryLink id="53a4-b396-a761-dfe6" name="Armoured Marshal: Dictatii Marshal" hidden="false" collective="false" import="true" targetId="67f4-06de-c3f5-2fc3" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
+          </costs>
+        </entryLink>
+        <entryLink id="0055-2e0a-8950-4a18" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="20b8-030c-c073-b3e7"/>
+          </constraints>
+        </entryLink><entryLink id="ba0e-a827-6fa6-500c" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="650"/>
@@ -12431,6 +13332,23 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="2518-98dc-f6f1-7a22" type="max"/>
           </constraints>
         </entryLink>
+        <entryLink id="d955-9b7a-8420-d92f" name="Armoured Marshal: Dictatii Marshal" hidden="false" collective="false" import="true" targetId="67f4-06de-c3f5-2fc3" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
+          </costs>
+        </entryLink>
+        <entryLink id="bf4b-4649-2580-a942" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7748-0016-b1bd-07c0"/>
+          </constraints>
+        </entryLink><entryLink id="902b-bad7-a445-7138" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="650"/>
@@ -12549,6 +13467,23 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="3cef-02fb-8998-f7c9" type="max"/>
           </constraints>
         </entryLink>
+        <entryLink id="5da7-d143-6cce-dce2" name="Armoured Marshal: Dictatii Marshal" hidden="false" collective="false" import="true" targetId="67f4-06de-c3f5-2fc3" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
+          </costs>
+        </entryLink>
+        <entryLink id="421b-01e6-f867-648b" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4832-1a16-6d8c-5cec"/>
+          </constraints>
+        </entryLink><entryLink id="fecc-3679-1f9c-8bc7" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="650"/>
@@ -12664,6 +13599,23 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <modifier type="set" value="Centreline (Front) Mounted Vulcan mega-bolter" field="name"/>
           </modifiers>
         </entryLink>
+        <entryLink id="5fb4-edb4-03f3-e8e4" name="Armoured Marshal: Dictatii Marshal" hidden="false" collective="false" import="true" targetId="67f4-06de-c3f5-2fc3" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
+          </costs>
+        </entryLink>
+        <entryLink id="88e0-ae4c-e98e-7a08" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d1c7-abf6-0df4-3829"/>
+          </constraints>
+        </entryLink><entryLink id="df82-0ebf-f273-223e" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="650"/>
@@ -12781,6 +13733,23 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="b1a7-9e50-043d-7d2b" type="min"/>
           </constraints>
         </entryLink>
+        <entryLink id="d33e-c199-2dbd-be61" name="Armoured Marshal: Dictatii Marshal" hidden="false" collective="false" import="true" targetId="67f4-06de-c3f5-2fc3" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
+          </costs>
+        </entryLink>
+        <entryLink id="ed1a-956f-5a05-cf3b" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="17e4-fe94-506e-8e77"/>
+          </constraints>
+        </entryLink><entryLink id="2624-bbd4-b6ad-aa7d" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="650"/>
@@ -12910,6 +13879,23 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="f5a6-9a96-f2a0-69ed" type="max"/>
           </constraints>
         </entryLink>
+        <entryLink id="7a06-4ef9-2815-b908" name="Armoured Marshal: Dictatii Marshal" hidden="false" collective="false" import="true" targetId="67f4-06de-c3f5-2fc3" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
+          </costs>
+        </entryLink>
+        <entryLink id="1341-a10b-1da3-ab68" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4e43-e04d-e592-0a3d"/>
+          </constraints>
+        </entryLink><entryLink id="a17d-5d2b-eacd-f11c" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="650"/>
@@ -13027,6 +14013,25 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="98db-58a3-ac05-c95a" name="Armoured Marshal: Ordnance Corps Marshal" hidden="false" collective="false" import="true" targetId="917b-231e-4deb-b7de" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="75"/>
+          </costs>
+        </entryLink>
+        <entryLink id="ff07-6809-f67a-290d" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7a4d-7bbd-d011-9627"/>
+          </constraints>
+        </entryLink><entryLink id="5d05-d114-ad61-dccc" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="500"/>
       </costs>
@@ -13130,6 +14135,20 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </categoryLinks>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="fbe7-311e-349d-aac6" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a5af-7c9f-d69a-b3eb"/>
+          </constraints>
+        </entryLink><entryLink id="d0c6-774c-9d3b-0060" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
@@ -13885,6 +14904,13 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="c352-7731-fa35-af06" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0dff-d995-03d8-4dd8"/>
+          </constraints>
+        </entryLink><entryLink id="8bc1-eb8f-07f7-7b4c" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="135"/>
       </costs>
@@ -14074,6 +15100,13 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="269f-ca0a-7bcf-a3e2" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bced-aeca-46be-ae37"/>
+          </constraints>
+        </entryLink><entryLink id="19b7-861f-6e40-f1cd" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="75"/>
       </costs>
@@ -14951,6 +15984,14 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="f788-f258-aaec-f7f6" name="Enginseer Adept" hidden="false" collective="false" import="true" type="model">
+          <modifiers>
+            <modifier type="add" value="6399-5c65-7833-1025" field="category">
+              <conditions>
+                <condition type="greaterThan" value="0" field="selections" scope="force" childId="e0e8-1223-7794-2e95" shared="true" includeChildSelections="true" includeChildForces="false"/>
+<condition type="greaterThan" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fcdd-d07e-49ec-624f"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="c2d0-ecb3-6bdb-dfb0"/>
@@ -15281,6 +16322,53 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </constraints>
           <entryLinks>
             <entryLink id="534e-2af0-8333-e368" name="Solar Auxilia Chimera Transport" hidden="false" collective="false" import="true" targetId="5d72-9071-dfb4-8f55" type="selectionEntry"/>
+            <entryLink id="e3d3-b1e8-d447-e4b9" name="Triaros Armoured Conveyor (Iron Pattern Cohort)" hidden="false" collective="false" import="true" targetId="2484-a122-76a2-b142" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="e0e8-1223-7794-2e95" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink id="4554-2bad-47ef-e6b7" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5b8f-b5c0-6b98-25a9"/>
+              </constraints>
+            </entryLink><entryLink id="a01c-1faa-557d-504b" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="336a-02ec-a966-38b5"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -15663,6 +16751,39 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           <entryLinks>
             <entryLink id="f84d-a734-5213-c414" name="Solar Auxilia Chimera Transport" hidden="false" collective="false" import="true" targetId="5d72-9071-dfb4-8f55" type="selectionEntry"/>
             <entryLink id="50e4-8adc-685d-be4e" name="Solar Auxilia Hades Breaching Drill" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry"/>
+            <entryLink id="4597-30cc-215d-d4b1" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a998-d67c-ca58-dc05"/>
+              </constraints>
+            </entryLink><entryLink id="53cc-929b-602e-2fd0" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="760f-da58-34eb-c78e"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -16037,6 +17158,39 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           <entryLinks>
             <entryLink id="73b2-c7fe-9c90-93fb" name="Solar Auxilia Chimera Transport" hidden="false" collective="false" import="true" targetId="5d72-9071-dfb4-8f55" type="selectionEntry"/>
             <entryLink id="975f-7950-a85d-b1dc" name="Solar Auxilia Hades Breaching Drill" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry"/>
+            <entryLink id="b3c1-3fbc-562e-631e" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="50f8-7707-455f-0398"/>
+              </constraints>
+            </entryLink><entryLink id="e28c-02b6-d0f3-4b0f" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d61f-fa24-fade-86c8"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -16385,6 +17539,39 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           <entryLinks>
             <entryLink id="2a19-fa0d-986d-6bb4" name="Solar Auxilia Chimera Transport" hidden="false" collective="false" import="true" targetId="5d72-9071-dfb4-8f55" type="selectionEntry"/>
             <entryLink id="13f6-d573-9977-4e82" name="Solar Auxilia Hades Breaching Drill" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry"/>
+            <entryLink id="77b9-6150-9fa3-ba02" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e743-192f-3e5a-db02"/>
+              </constraints>
+            </entryLink><entryLink id="e129-4cff-4a84-b3cc" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4480-6169-27d5-ce84"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -16929,6 +18116,39 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           <entryLinks>
             <entryLink id="0bb3-4f91-e3af-fbfa" name="Solar Auxilia Chimera Transport" hidden="false" collective="false" import="true" targetId="5d72-9071-dfb4-8f55" type="selectionEntry"/>
             <entryLink id="286f-3e6d-197b-6ce0" name="Solar Auxilia Hades Breaching Drill" hidden="false" collective="false" import="true" targetId="95f6-b633-209b-991e" type="selectionEntry"/>
+            <entryLink id="c5d2-fe20-6462-9fb3" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3731-17fa-7c94-5d16"/>
+              </constraints>
+            </entryLink><entryLink id="b1ca-a504-cbc1-8fdd" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="761f-793e-c148-990b"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup id="a7b4-c94c-c2c5-57e5" name="The entire unit may select any of the following options:" hidden="false" collective="false" import="true">
@@ -17323,6 +18543,39 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </constraints>
           <entryLinks>
             <entryLink id="9626-6550-b177-c6f1" name="Solar Auxilia Chimera Transport" hidden="false" collective="false" import="true" targetId="5d72-9071-dfb4-8f55" type="selectionEntry"/>
+            <entryLink id="b3c8-26f1-7ece-e728" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7377-c3e7-8fa3-b34b"/>
+              </constraints>
+            </entryLink><entryLink id="1369-9397-2d21-8264" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ead1-a892-8fb6-d86c"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -17531,6 +18784,39 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </constraints>
           <entryLinks>
             <entryLink id="14a9-b558-c755-a7b6" name="Solar Auxilia Chimera Transport" hidden="false" collective="false" import="true" targetId="5d72-9071-dfb4-8f55" type="selectionEntry"/>
+            <entryLink id="72a1-be22-283a-8009" name="Auxilia Kelaino (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="2915-d585-7306-0bb4" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d689-9b4b-8b97-ce71"/>
+              </constraints>
+            </entryLink><entryLink id="ef20-d778-dff2-b227" name="Auxilia Aello (Valkyria Pattern Cohorts)" hidden="false" collective="false" import="true" targetId="6bcc-73b5-c91d-87fe" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="lessThan" value="1" field="selections" scope="force" childId="8b00-d15a-9b72-206e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                        <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="811a-a058-575a-c21a"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -19717,6 +21003,13 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="40ae-2491-9a28-9893" name="Armoured Marshal: Armoured Fist Marshal" hidden="false" collective="false" import="true" targetId="93b4-4471-7b24-842c" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
       </costs>
@@ -20901,6 +22194,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
         <categoryLink id="d778-f491-34b9-ce98" name="Vehicle:" hidden="false" targetId="e2b6-b770-784c-9e95" primary="false"/>
         <categoryLink id="7b11-18cc-fda5-35ad" name="Reinforced Sub-type" hidden="false" targetId="9b0d-738c-10e4-4ec1" primary="false"/>
         <categoryLink id="451a-7239-de32-2820" name="Bombard Sub-type" hidden="false" targetId="d5df-57ac-8f3c-097b" primary="false"/>
+        <categoryLink id="3d8a-0b4e-33c8-1e37" name="Linebreaker Pattern Cohorts: Armoured Tercios, Praetorian and Macharius tanks" hidden="false" targetId="8c31-468f-569f-439f" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="1205-bdd6-a442-eea3" name="Auxilia Macharius Omega" hidden="false" collective="false" import="true" type="model">
@@ -21094,6 +22388,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
       <categoryLinks>
         <categoryLink id="b834-7729-41f7-4123" name="Vehicle:" hidden="false" targetId="e2b6-b770-784c-9e95" primary="false"/>
         <categoryLink id="2579-1ecd-4710-c934" name="Reinforced Sub-type" hidden="false" targetId="9b0d-738c-10e4-4ec1" primary="false"/>
+        <categoryLink id="1cd4-e8da-4d1d-8826" name="Linebreaker Pattern Cohorts: Armoured Tercios, Praetorian and Macharius tanks" hidden="false" targetId="8c31-468f-569f-439f" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="c088-9b07-ecf7-5f8e" name="Auxilia Praetorian Heavy Tank" hidden="false" collective="false" import="true" type="model">
@@ -21362,6 +22657,13 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="56b1-fb02-b903-f3aa" name="Armoured Marshal: Dictatii Marshal" hidden="false" collective="false" import="true" targetId="67f4-06de-c3f5-2fc3" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="75"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
       </costs>
@@ -21814,6 +23116,13 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="41f2-c044-09c9-d5d4" name="Armoured Marshal: Ordnance Corps Marshal" hidden="false" collective="false" import="true" targetId="917b-231e-4deb-b7de" type="selectionEntry">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
@@ -22047,6 +23356,20 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="ba9b-edc3-a6de-afb2" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c3e6-0c84-b844-872d"/>
+          </constraints>
+        </entryLink><entryLink id="c211-46e8-993e-b423" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="400"/>
       </costs>
@@ -22172,6 +23495,20 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="1da1-94cb-9b4e-2204" name="Warlord (Steel Fury)" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1e6c-4276-44ad-e53f"/>
+          </constraints>
+        </entryLink><entryLink id="c511-7546-5fd2-dcdf" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="400"/>
       </costs>
@@ -23152,6 +24489,205 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
       </costs>
     </selectionEntry>
+    <selectionEntry id="c4d4-1873-03db-d456" name="Mutated Spawn" hidden="false" collective="false" import="true" type="unit" publicationId="5fa0-2616-c308-4727" page="229">
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <infoLinks>
+            <infoLink id="331e-37f9-1c02-ae68" name="Bulky (4)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Bulky (4)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="ac10-f4c3-cc53-247e" name="Fearless" hidden="false" targetId="b48c-d7e1-2a83-2f5b" type="rule"/>
+            <infoLink id="1355-204c-004f-7e3b" name="Hammer of Wrath (2)" hidden="false" targetId="aec0-c3aa-1e4e-1779" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Hammer of Wrath (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="4cfc-8758-bcb8-37b4" name="It Will Not Die (5+)" hidden="false" targetId="2784-d0be-a4e2-890f" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="It Will Not Die (5+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="d7ab-ed0e-346b-de9f" name="Mindless Aggression" hidden="false" targetId="22a1-cc9e-c146-8bad" type="rule"/>
+            <infoLink id="e04c-c158-6bd2-22d9" name="Rage (2)" hidden="false" targetId="564d-3550-ae44-2f99" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Rage (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="0a12-e9ce-48a1-5556" name="Fleet (2)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Fleet (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="6852-24ac-6f95-fb13" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
+            <categoryLink id="263c-3f87-4f55-2691" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="862a-cc2a-8ca7-0e6a" name="Monstrous Sub-type" hidden="false" targetId="7d95-f9d1-440a-67bd" primary="false"/>
+            <categoryLink id="e656-ca9a-eb30-e749" name="Corrupted Sub-type" hidden="false" targetId="9055-7410-8ffd-b8e7" primary="false"/>
+          </categoryLinks>
+          <selectionEntries>
+            <selectionEntry id="75d9-84e5-4dd7-b88d" name="Mutated Spawn" hidden="false" collective="false" import="true" type="model">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="40fb-6a0b-2699-3015"/>
+                <constraint type="max" value="6" field="selections" scope="parent" shared="true" id="f710-c92c-3a75-6ba5"/>
+              </constraints>
+              <profiles>
+                <profile id="2d75-1099-bb08-05b5" name="Mutated Spawn" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit" publicationId="5fa0-2616-c308-4727" page="229">
+                  <characteristics>
+                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Monstrous, Corrupted)</characteristic>
+                    <characteristic name="Move" typeId="893e-2d76-8f04-44e5">12</characteristic>
+                    <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                    <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+                    <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                    <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                    <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                    <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+                    <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">D6</characteristic>
+                    <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+                    <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <entryLinks>
+                <entryLink id="abab-bf72-ab13-fd53" name="Two Mutated Appendages" hidden="false" collective="false" import="true" targetId="1675-6b2d-896a-86bb" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Two Mutated Appendages"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f526-02f3-efdd-e701"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4bd5-b45c-1798-ef99"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+    <selectionEntry id="917b-231e-4deb-b7de" name="Armoured Marshal: Ordnance Corps Marshal" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="126">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6d82-e876-bad2-2848"/>
+      </constraints>
+      <rules>
+        <rule id="3a53-7149-0848-3f16" name="Blitz Barrage" hidden="false" publicationId="5fa0-2616-c308-4727" page="126">
+          <description>Once per game, before any Shooting Attacks are resolved during any of the Controlling Player's Shooting Phases, the Controlling Player may declare a unit that contains a model with an Ordnance Corps Marshal will fire a Blitz Barrage. For that Shooting Phase only, a unit declared as firing a Blitz Barrage may fire any weapons they are equipped with that have the Ordnance type twice. This second Shooting Attack may be made at a different target to the first, but otherwise follows all the normal rules and conventions around making a Shooting Attack.</description>
+        </rule>
+        <rule id="6b62-d350-53db-4f93" name="Armoured Marshal" hidden="false" publicationId="5fa0-2616-c308-4727" page="125">
+          <description>An Armoured Marshal upgrade does not use up a slot of any kind on the Force Organisation chart. No single model may select more than one Armoured Marshal upgrade. Armoured Marshal upgrades must be visually represented on the upgraded model by a suitable model placed in an otherwise empty cupola or hatch.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink id="8a26-8181-cd92-9aea" name="Nuncio-Vox" hidden="false" collective="false" import="true" targetId="005e-aae6-ddac-bb45" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f784-ea1a-6ea6-3cf4"/>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9146-d706-8e4a-c93f"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry id="93b4-4471-7b24-842c" name="Armoured Marshal: Armoured Fist Marshal" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="126">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="74f5-db07-6e6f-a125"/>
+      </constraints>
+      <rules>
+        <rule id="eef2-b987-91d4-bb8e" name="Advanced Reaction: Concentrated Fire" hidden="false" publicationId="5fa0-2616-c308-4727" page="126">
+          <description>Concentrated Fire - This Advanced Reaction may be made whenever any enemy unit makes a Shooting Attack targeting a unit eligible to make this reaction. Once the Active player has resolved all To-Hit rolls, Armour Penetration rolls, Invulnerable Saves and any Damage Mitigation rolls are made, but before effects of any lost Hull Points or Vehicle Damage Chart rolls as a result of the Shooting Attacks made by all weapons in the Active player's unit that made the Shooting Attack are applied, the Reactive player may make a Shooting Attack, targeting the unit that triggered this Reaction and following all the usual rules for Shooting Attacks. Models which are part of a unit which includes a model with this Special Rule attacking as part of this Reaction may attack with all of their Defensive Weapons, and up to one Battle Weapon each. Template weapons may only be used as part of a Concentrated Fire Advanced Reaction if the target unit is within 8" and must use the Wall of Death Special Rule instead of firing normally.</description>
+        </rule>
+        <rule id="6b17-897a-2c8b-327b" name="Armoured Marshal" hidden="false" publicationId="5fa0-2616-c308-4727" page="125">
+          <description>An Armoured Marshal upgrade does not use up a slot of any kind on the Force Organisation chart. No single model may select more than one Armoured Marshal upgrade. Armoured Marshal upgrades must be visually represented on the upgraded model by a suitable model placed in an otherwise empty cupola or hatch.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink id="9125-14ae-5c06-1190" name="Nuncio-Vox" hidden="false" collective="false" import="true" targetId="005e-aae6-ddac-bb45" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8ef4-7170-8157-ef8e"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </entryLink>
+        <entryLink id="a816-6c0e-6266-e8e1" name="Cognis-Signum" hidden="false" collective="false" import="true" targetId="93b3-2d66-f7a3-be42" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3268-b3b0-2458-bc2f"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry id="67f4-06de-c3f5-2fc3" name="Armoured Marshal: Dictatii Marshal" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="126">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c317-f391-fe6c-66e3"/>
+        <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="9b4c-2307-96a7-0c57" includeChildSelections="true" includeChildForces="true"/>
+      </constraints>
+      <rules>
+        <rule id="0294-824a-debb-5960" name="Dictatii Marshal" hidden="false" publicationId="5fa0-2616-c308-4727" page="127">
+          <description>A model with this upgrade gains the Void Shields (2) Special Rule, +1 to its Ballistic Skill Characteristic, and +2 to its Hull Points Characteristic. In addition, all friendly models with the Solar Auxilia Sub-faction within 12" of a model with this upgrade automatically pass any Morale or Pinning Tests they are called upon to make. A model with this upgrade is equipped with a Flare Shield at no additional points cost, though may not purchase a Flare Shield from any other source. Macharius and Praetorian Heavy Tank Squadrons may only take this upgrade if the unit is composed of a single model.</description>
+        </rule>
+        <rule id="6b65-03da-e92a-a8da" name="Armoured Marshal" hidden="false" publicationId="5fa0-2616-c308-4727" page="125">
+          <description>An Armoured Marshal upgrade does not use up a slot of any kind on the Force Organisation chart. No single model may select more than one Armoured Marshal upgrade. Armoured Marshal upgrades must be visually represented on the upgraded model by a suitable model placed in an otherwise empty cupola or hatch.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="1dfa-cee4-80e2-2cd7" name="Void Shields (2)" hidden="false" targetId="c503-f5b8-3da0-16e6" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Void Shields (2)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <entryLinks>
+        <entryLink id="c7d4-baeb-f79d-86db" name="Flare Shield" hidden="false" collective="false" import="true" targetId="0e77-6285-22bb-1534" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a559-ebf5-b9e9-e697"/>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f4a8-9029-12f1-b031"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup id="9da6-635b-fa1d-2c2b" name="Cohort Doctrines" hidden="false" collective="false" import="true">
@@ -23257,6 +24793,16 @@ Limitations
 Limitations
 • All units in a Detachment using this Cohort Doctrine with the option to select a Dedicated Transport must select that option at the normal cost in points – but do not have to start the battle Embarked on that Dedicated Transport.</description>
             </rule>
+            <rule id="2375-9c01-46e2-8341" name="Liber Panoptica additions" hidden="false" publicationId="5fa0-2616-c308-4727" page="125">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>Any unit which is eligible to purchase an Aurox Transport may instead purchase a Solar Auxilia Termite Assault Drill, and any unit which is eligible to purchase a Dracosan Armoured Transport may instead purchase an Auxilia Hades Breaching Drill.</description>
+            </rule>
           </rules>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -23274,6 +24820,16 @@ Limitations
 Limitations
 • A Detachment using this Cohort Doctrine may not include more than a single Auxilia Armoured Tercio.
 • A Detachment using this Cohort Doctrine may not include more than a single Auxilia Artillery Tercio.</description>
+            </rule>
+            <rule id="7c3c-1a99-1441-4891" name="Liber Panoptica additions" hidden="false" publicationId="5fa0-2616-c308-4727" page="125">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>Enginseer Auxilia Sections gain the Line Unit Sub-type, and may optionally select a Triaros Armoured Conveyor as a Dedicated Transport.</description>
             </rule>
           </rules>
           <costs>

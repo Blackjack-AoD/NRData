@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" name="BlackJack AoD" revision="22" battleScribeVersion="2.03" type="gameSystem">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" name="BlackJack AoD" revision="23" battleScribeVersion="2.03" type="gameSystem">
   <publications>
     <publication name="Github" hidden="false" id="4ccbb79d-4a99-4828-af69-e600b4c38743" publisherUrl="https://github.com/Blackjack-AoD/NRData" shortName="Blackjack-AoD/NRData"/>
     <publication id="e77a-823a-da94-16b9" name="Warhammer: The Horus Heresy - Age of Darkness Rulebook" shortName="Main Rules" publicationDate="June 2022"/>
@@ -515,6 +515,16 @@ During Reactions made in any Phase, a unit equipped with Jump Packs may not acti
       <infoLinks>
         <infoLink id="453b-86e9-01b1-0a96" name="Fearless" hidden="false" targetId="b48c-d7e1-2a83-2f5b" type="rule"/>
       </infoLinks>
+      <modifiers>
+        <modifier type="set" value="0" field="32dd-c5b4-4147-31c9">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="32dd-c5b4-4147-31c9" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
     </categoryEntry>
     <categoryEntry id="4171-e276-e90d-b8e5" name="Legion Consularis:" hidden="false"/>
     <categoryEntry id="59a4-7b61-600a-c457" name="Skirmish Sub-type" hidden="false">
@@ -608,8 +618,22 @@ During Reactions made in any Phase, a unit equipped with Jump Packs may not acti
       </infoLinks>
     </categoryEntry>
     <categoryEntry id="4280-4963-02b5-e31d" name="Dreadnought Unit Type" hidden="false">
+      <modifiers>
+        <modifier type="set" value="0" field="3af3-2d7a-1579-1e9e">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="1" field="5258-c48d-0581-31a6">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="d851-4cde-4ab8-a62a" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="-1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="a524-3855-be3c-a633" type="max"/>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="3af3-2d7a-1579-1e9e" includeChildSelections="true" includeChildForces="false"/>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="5258-c48d-0581-31a6" includeChildSelections="true" includeChildForces="false"/>
       </constraints>
       <rules>
         <rule id="ab7d-c74d-a976-2540" name="Dreadnought Unit-type" publicationId="e77a-823a-da94-16b9" page="195" hidden="false">
@@ -733,9 +757,21 @@ During any Reaction that allows a unit equipped entirely with Jet Packs to move,
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="2" field="3a25-dd50-d34c-6bb8">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6235-2cab-d911-e1e9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="0" field="a8c3-3ec4-182b-9885">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="e235-4219-6c5d-8459" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="-1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="0ae6-51c0-d028-a03a" type="max"/>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="3a25-dd50-d34c-6bb8" includeChildSelections="true" includeChildForces="false"/>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="a8c3-3ec4-182b-9885" includeChildSelections="true" includeChildForces="false"/>
       </constraints>
       <rules>
         <rule id="a9ea-e2db-2aa3-8a5b" name="Artillery Sub-type" publicationId="e77a-823a-da94-16b9" page="197" hidden="false">
@@ -956,6 +992,7 @@ In addition, when a Fast Vehicle moves, it may choose to move at Flat-out:</desc
               <conditions>
                 <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
                 <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="20d9-ae98-5324-6bb3" type="equalTo"/>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -1086,7 +1123,18 @@ In addition, when a Fast Vehicle moves, it may choose to move at Flat-out:</desc
     </categoryEntry>
     <categoryEntry id="7f9b-c5ed-7edb-02dc" name="Lumbering Sub-type" hidden="false"/>
     <categoryEntry id="4e84-2d57-4986-2b23" name="Flyer Sub-type" hidden="false"/>
-    <categoryEntry id="7b0a-a743-a8da-3a39" name="Transport Sub-type" hidden="false"/>
+    <categoryEntry id="7b0a-a743-a8da-3a39" name="Transport Sub-type" hidden="false">
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="7269-7d12-f750-1089" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <modifiers>
+        <modifier type="set" value="1" field="7269-7d12-f750-1089">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6365-562a-3175-30fa" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </categoryEntry>
     <categoryEntry id="7381-1130-ca6e-1806" name="Super-heavy Sub-type" hidden="false">
       <modifiers>
         <modifier type="set" field="b17b-8b75-59f6-6442" value="0">
@@ -1099,9 +1147,15 @@ In addition, when a Fast Vehicle moves, it may choose to move at Flat-out:</desc
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" value="0" field="0a65-acc7-6822-285b">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="dd6b-98db-2289-64a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="-1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b17b-8b75-59f6-6442" type="max"/>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="0a65-acc7-6822-285b" includeChildSelections="true" includeChildForces="false"/>
       </constraints>
     </categoryEntry>
     <categoryEntry id="c4a5-4def-dc2c-7ce2" name="Slow Sub-type" hidden="false">
@@ -1479,6 +1533,469 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
       </rules>
     </categoryEntry>
     <categoryEntry name="Shattered Legion Primary Detachment" id="c248-15b0-d8ed-8990" hidden="false"/>
+    <categoryEntry id="5cd9-bcc2-9272-198f" name="Breacher Spearhead: the Warlord must be an Independent Character with a Boarding Shield" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="88f1-5aee-1920-b58f">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="eeff-a19b-bdd9-ce01" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="88f1-5aee-1920-b58f" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="6a4f-3e44-2cf1-77f1" name="Jump Pack, Jet Pack, Bike or Jetbike (not allowed in an army whose Primary Detachment uses Breacher Spearhead)" hidden="false">
+      <modifiers>
+        <modifier type="set" value="0" field="44f4-c80c-b70e-f401">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="roster" childId="eeff-a19b-bdd9-ce01" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="44f4-c80c-b70e-f401" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="323b-87b3-4132-aeee" name="Infantry unit with the Heavy Sub-type" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="718c-5993-bc4c-4bd7">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="eeff-a19b-bdd9-ce01" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="increment" value="1" field="718c-5993-bc4c-4bd7">
+          <repeats>
+            <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="07b0-62a1-a86f-3724" repeats="1" roundUp="false"/>
+          </repeats>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="eeff-a19b-bdd9-ce01" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="718c-5993-bc4c-4bd7" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="07b0-62a1-a86f-3724" name="Infantry unit without the Heavy Sub-type" hidden="false"/>
+    <categoryEntry id="ebd0-c691-79a7-fd40" name="Unit with the Heavy Sub-type" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="6fe7-1e41-2347-c94e">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="ba36-c445-73b0-1e88" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="increment" value="1" field="6fe7-1e41-2347-c94e">
+          <repeats>
+            <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="e4a3-349f-025a-a63b" repeats="1" roundUp="false"/>
+          </repeats>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="ba36-c445-73b0-1e88" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="6fe7-1e41-2347-c94e" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="e4a3-349f-025a-a63b" name="Unit without the Heavy Sub-type" hidden="false"/>
+    <categoryEntry id="d801-1168-8c65-4153" name="Tactica Obliqua: at least two Legion Tactical Squads at maximum size (20 models), as Compulsory Troops" hidden="false">
+      <modifiers>
+        <modifier type="set" value="2" field="5653-3d95-c4df-6554">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="cd2a-7eca-476d-823b" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="5653-3d95-c4df-6554" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="e76e-4b84-8f55-a3df" name="Tactica Obliqua: at least one Legion Assault Squad or Legion Despoiler Squad" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="e2bf-b09b-4fb3-a319">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="cd2a-7eca-476d-823b" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="e2bf-b09b-4fb3-a319" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="16cc-2dbf-2df9-bdf8" name="Tactica Obliqua: at least one Legion Heavy Support Squad" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="71de-82f0-eadb-7a10">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="cd2a-7eca-476d-823b" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="71de-82f0-eadb-7a10" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="8b44-d04d-30ed-e997" name="Storm-Lance Tumen: the Warlord must be equipped with a Legion Spatha Combat Bike" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="908e-4aee-d5c9-0e28">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="908e-4aee-d5c9-0e28" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="1b63-e8bb-2f1f-1dcb" name="The Iron Without: the Warlord must be a Warsmith, a Siege Breaker or Barabas Dantioch" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="5622-dafd-6c65-a204">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="cd58-7d7b-2551-9524" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="5622-dafd-6c65-a204" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="c03c-5a91-a7a3-99a7" name="Bolt From Blue Skies: Compulsory Troops must be Legion Outrider or Sky-Hunter Squadrons" hidden="false">
+      <modifiers>
+        <modifier type="set" value="2" field="d9ba-911f-dc5c-c708">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="d13b-cefb-2404-89d6" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="d9ba-911f-dc5c-c708" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="588b-1cdf-49f3-3dab" name="Bolt From Blue Skies: Independent Character without a Scimitar Jetbike, Shamshir Jetbike, Sojutsu Pattern Voidbike or Spatha Combat Bike" hidden="false">
+      <modifiers>
+        <modifier type="set" value="0" field="ab6a-c137-affc-5e80">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="d13b-cefb-2404-89d6" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="ab6a-c137-affc-5e80" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="2ee8-a2e9-10f6-2e76" name="Bolt From Blue Skies: Heavy Support or Lord of War choice with a Movement below 16" hidden="false">
+      <modifiers>
+        <modifier type="set" value="0" field="4496-c528-d516-947a">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="d13b-cefb-2404-89d6" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="4496-c528-d516-947a" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="4fdf-d5b6-15fd-04b2" name="The Gates of Hel: Compulsory Troops must be Iron Revenants" hidden="false">
+      <modifiers>
+        <modifier type="set" value="2" field="cacb-055e-1668-ef7a">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="47bf-f299-96e5-2673" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="cacb-055e-1668-ef7a" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="6e5e-fa26-d0f6-573f" name="The Gates of Hel: the Warlord must have the Keys of Hel upgrade or be Lord Crius" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="2142-efda-92c2-638f">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="47bf-f299-96e5-2673" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="2142-efda-92c2-638f" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="07d2-d129-ca31-7e2c" name="The Gates of Hel: Ferrus Manus" hidden="false">
+      <modifiers>
+        <modifier type="set" value="0" field="de8c-0371-e0b8-10c1">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="47bf-f299-96e5-2673" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="de8c-0371-e0b8-10c1" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="c6ff-ec2b-a126-87fd" name="The Red Marked: Aeonid Thiel must be the Warlord" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="787d-7d4c-6c30-f944">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="faf4-5567-034c-c79e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="787d-7d4c-6c30-f944" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="856d-6ef0-47f8-34e1" name="The Red Marked: Roboute Guilliman" hidden="false">
+      <modifiers>
+        <modifier type="set" value="0" field="efe0-2ccc-e58b-c73d">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="faf4-5567-034c-c79e" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="efe0-2ccc-e58b-c73d" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="38ff-da7e-9faf-ea5f" name="Rukal Breacher Battalion: a Legion Centurion with the Dark Emissary upgrade" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="8ba3-5553-6def-012e">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="ba36-c445-73b0-1e88" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="8ba3-5553-6def-012e" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="9a0c-8840-2aa2-1441" name="Atramentar Hunt: at least two Compulsory Troops must be Terminator Squads or Atramentar Squads" hidden="false">
+      <modifiers>
+        <modifier type="set" value="2" field="2e6e-d782-8392-38da">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="f233-07d5-08b5-25b7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="2e6e-d782-8392-38da" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="2132-6801-ce50-316b" name="Atramentar Hunt: a Command Squad in Cataphractii or Tartaros Terminator Armour" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="22d6-0ea7-e310-42c3">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="f233-07d5-08b5-25b7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="22d6-0ea7-e310-42c3" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="6f0f-4476-f60c-480e" name="Medusan Vanguard: the Warlord must be Ferrus Manus or have the Iron-Father upgrade" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="7281-f2a1-9584-a6f8">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="d851-4cde-4ab8-a62a" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="7281-f2a1-9584-a6f8" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="c246-9593-7396-b4a0" name="Medusan Vanguard: a model with the Praevian upgrade" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="6b48-ccbc-e980-6413">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="d851-4cde-4ab8-a62a" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="6b48-ccbc-e980-6413" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="2f97-51a9-ddcf-0d26" name="Spearhead Phalanx: a Land Raider Proteus Carrier or Land Raider Spartan" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="044e-d7dc-02bc-b227">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="aada-1d5a-4f20-7b80" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="044e-d7dc-02bc-b227" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="78e7-ae8f-0028-bf18" name="Spearhead Phalanx: a Heavy Support choice with the Vehicle Unit Type" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="e886-478b-6163-1357">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="aada-1d5a-4f20-7b80" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="e886-478b-6163-1357" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="6b66-490b-65d7-166a" name="Spearhead Phalanx: an Elites choice in Terminator Armour" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="46d5-e96a-c9e5-fb54">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="aada-1d5a-4f20-7b80" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="46d5-e96a-c9e5-fb54" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="39ed-f1de-a123-848d" name="Sons of Bodt: at least two Apothecaries" hidden="false">
+      <modifiers>
+        <modifier type="set" value="2" field="6eaa-5740-fee6-4760">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="e235-4219-6c5d-8459" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="6eaa-5740-fee6-4760" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="ba02-053f-4aa5-ea06" name="Sons of Bodt: Heavy Support choice with the Artillery Sub-type" hidden="false">
+      <modifiers>
+        <modifier type="set" value="0" field="8d5f-0ff1-e241-777a">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="e235-4219-6c5d-8459" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="8d5f-0ff1-e241-777a" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="096b-2a01-6a75-3d0e" name="Immolation Covenant: at least two Heavy Support choices that are Predator or Vindicator Squadrons" hidden="false">
+      <modifiers>
+        <modifier type="set" value="2" field="9288-1295-b059-d77c">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6235-2cab-d911-e1e9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="9288-1295-b059-d77c" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="8ce3-1ebe-2a45-15ff" name="Immolation Covenant: Fast Attack choice with the Flyer Sub-type" hidden="false">
+      <modifiers>
+        <modifier type="set" value="0" field="ef09-c694-7174-475c">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6235-2cab-d911-e1e9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="ef09-c694-7174-475c" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="ac6c-f6dc-1fd3-f3a6" name="Supremacy Cadre: an Elites choice in Terminator Armour" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="68cd-ebe8-b33a-c46f">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="ccba-4f2d-2fc2-8163" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="68cd-ebe8-b33a-c46f" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="cc25-2331-335d-7942" name="Apostle Pattern Cohorts: no more than one Auxilia Armoured Tercio" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="fe2f-6d8d-3fe1-6549">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="b294-f91a-a1f9-c53a" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="428b-a4ea-6846-fcea" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="fe2f-6d8d-3fe1-6549" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="c492-058e-fa73-6cfc" name="Apostle Pattern Cohorts: no more than one Auxilia Artillery Tercio" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="39d4-7262-f0da-6379">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="b294-f91a-a1f9-c53a" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="39d4-7262-f0da-6379" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="8c31-468f-569f-439f" name="Linebreaker Pattern Cohorts: Armoured Tercios, Praetorian and Macharius tanks" hidden="false">
+      <modifiers>
+        <modifier type="set" value="0" field="4021-c1bb-d40c-6dc6">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="cb45-6b5c-1ceb-68bd" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="4021-c1bb-d40c-6dc6" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="7269-9ffc-9206-9917" name="Steel Fury Pattern Cohorts: the Warlord must be a Lord of War" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="7894-845e-b293-2826">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="7894-845e-b293-2826" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="ddf8-df60-4715-c313" name="Echoes of Lost Glory: the Warlord must have the Cohort Doctrines special rule" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="dd31-de76-e133-227d">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="1984-e02d-0167-9460" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="dd31-de76-e133-227d" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="e85e-3d96-7a04-a626" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false">
+      <modifiers>
+        <modifier type="set" value="0" field="cb19-ecb2-722e-b26e">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="0a77-7a73-46ba-75ac" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="cb19-ecb2-722e-b26e" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
   </categoryEntries>
   <forceEntries>
     <forceEntry id="d926-652f-8436-30ce" name="1. Crusade Force Organisation Chart" hidden="false">
@@ -1600,6 +2117,21 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                 <condition type="equalTo" value="1" field="selections" scope="force" childId="e936-95f1-63a6-a606" shared="true" includeChildSelections="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="2" field="3698-db71-d0-4788">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="dd6b-98db-2289-64a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="1" field="3698-db71-d0-4788">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6365-562a-3175-30fa" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="2" field="3698-db71-d0-4788">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="ccba-4f2d-2fc2-8163" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
           </modifiers>
         </categoryLink>
         <categoryLink id="80e3-2dd4-0a42-972e" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="false">
@@ -1618,6 +2150,11 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="e936-95f1-63a6-a606" shared="true" includeChildSelections="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="3" field="6c7b-35f2-8f62-8296">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="e235-4219-6c5d-8459" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
           </modifiers>
         </categoryLink>
         <categoryLink id="75a1-25b0-df4d-9930" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="false">
@@ -1628,6 +2165,7 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                   <conditions>
                     <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4ca1-b02c-e2c7-5f09" type="equalTo"/>
                     <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="296a-89a3-2269-2093" type="equalTo"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="cd58-7d7b-2551-9524" shared="true" includeChildSelections="true" includeChildForces="false"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -1673,6 +2211,21 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
             <modifier type="increment" field="5474-d2f8-4d1d-66be" value="4">
               <conditions>
                 <condition field="selections" scope="force" value="4" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d3bb-bdf9-4478-9553" type="atLeast"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="0" field="5474-d2f8-4d1d-66be">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="f233-07d5-08b5-25b7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="1" field="d0ef-d654-f619-11a3">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="9cd6-016f-7287-8652" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="1" field="d0ef-d654-f619-11a3">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6365-562a-3175-30fa" shared="true" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -1722,9 +2275,15 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                 <condition field="selections" scope="force" value="3" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="dfbc-8edd-e14f-fd80" type="equalTo"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="1" field="6fa5-a298-ba99-4f5a">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="9cd6-016f-7287-8652" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="3" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="5c70-e3f3-a942-3e71" type="max"/>
+            <constraint type="min" value="0" field="selections" scope="force" shared="true" id="6fa5-a298-ba99-4f5a" includeChildSelections="true" includeChildForces="false"/>
           </constraints>
         </categoryLink>
         <categoryLink id="9271-24df-a8f3-4a99" name="Fortification:" hidden="false" targetId="a24f-12d8-36c1-f477" primary="false">
@@ -1746,6 +2305,12 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                     <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
                     <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c030-15b8-323b-f17b" type="equalTo"/>
                     <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e5ae-fd1c-729d-d855" type="equalTo"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="eeff-a19b-bdd9-ce01" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="47bf-f299-96e5-2673" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="cb45-6b5c-1ceb-68bd" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="428b-a4ea-6846-fcea" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="34ae-cd14-cb63-025f" shared="true" includeChildSelections="true" includeChildForces="false"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -1767,6 +2332,12 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                     </condition>
                     <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
                     <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e5ae-fd1c-729d-d855" type="equalTo"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="eeff-a19b-bdd9-ce01" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="47bf-f299-96e5-2673" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="cb45-6b5c-1ceb-68bd" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="428b-a4ea-6846-fcea" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="34ae-cd14-cb63-025f" shared="true" includeChildSelections="true" includeChildForces="false"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -1864,6 +2435,48 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
           </constraints>
         </categoryLink>
         <categoryLink name="Lords of War Have Moved to &quot;Lords of War Detachment&quot;" hidden="false" id="1c43-e3d1-a119-885c" targetId="ed41-7006-3494-4c24"/>
+        <categoryLink id="7ed0-7dee-1f8c-9e25" name="Breacher Spearhead: the Warlord must be an Independent Character with a Boarding Shield" hidden="false" targetId="5cd9-bcc2-9272-198f" primary="false"/>
+        <categoryLink id="98a9-cda1-d8ae-a92a" name="Jump Pack, Jet Pack, Bike or Jetbike (not allowed in an army whose Primary Detachment uses Breacher Spearhead)" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+        <categoryLink id="6015-c256-dabd-4fe9" name="Breacher Spearhead: more Infantry units with the Heavy Sub-type than without" hidden="false" targetId="323b-87b3-4132-aeee" primary="false"/>
+        <categoryLink id="6130-82b7-0744-5259" name="Rukal Breacher Battalion: more units with the Heavy Sub-type than without" hidden="false" targetId="ebd0-c691-79a7-fd40" primary="false"/>
+        <categoryLink id="f8bb-c1bb-e896-bfc4" name="Tactica Obliqua: at least two Legion Tactical Squads at maximum size (20 models), as Compulsory Troops" hidden="false" targetId="d801-1168-8c65-4153" primary="false"/>
+        <categoryLink id="57ad-96ef-ba7f-5e9a" name="Tactica Obliqua: at least one Legion Assault Squad or Legion Despoiler Squad" hidden="false" targetId="e76e-4b84-8f55-a3df" primary="false"/>
+        <categoryLink id="6b28-fd90-d8d9-b5fb" name="Tactica Obliqua: at least one Legion Heavy Support Squad" hidden="false" targetId="16cc-2dbf-2df9-bdf8" primary="false"/>
+        <categoryLink id="ed64-fd38-fc84-011e" name="Storm-Lance Tumen: the Warlord must be equipped with a Legion Spatha Combat Bike" hidden="false" targetId="8b44-d04d-30ed-e997" primary="false"/>
+        <categoryLink id="a105-0825-3624-f812" name="Vehicle without the Flyer, Fast or Skimmer Sub-type" hidden="false" targetId="6d0b-fe0e-911e-486f" primary="false"/>
+        <categoryLink id="8f63-8b2b-54fb-3818" name="Dreadnought Unit Type" hidden="false" targetId="4280-4963-02b5-e31d" primary="false"/>
+        <categoryLink id="24c2-8d22-138a-e5d9" name="Automata Unit Type" hidden="false" targetId="d8ab-8e21-e193-63ba" primary="false"/>
+        <categoryLink id="13c3-1541-198d-b3c8" name="The Iron Without: the Warlord must be a Warsmith, a Siege Breaker or Barabas Dantioch" hidden="false" targetId="1b63-e8bb-2f1f-1dcb" primary="false"/>
+        <categoryLink id="da85-a196-4eeb-9284" name="Bolt From Blue Skies: Compulsory Troops must be Legion Outrider or Sky-Hunter Squadrons" hidden="false" targetId="c03c-5a91-a7a3-99a7" primary="false"/>
+        <categoryLink id="9876-1577-238f-7303" name="Bolt From Blue Skies: Independent Character without a Scimitar Jetbike, Shamshir Jetbike, Sojutsu Pattern Voidbike or Spatha Combat Bike" hidden="false" targetId="588b-1cdf-49f3-3dab" primary="false"/>
+        <categoryLink id="127c-edb9-1750-3200" name="Bolt From Blue Skies: Heavy Support or Lord of War choice with a Movement below 16" hidden="false" targetId="2ee8-a2e9-10f6-2e76" primary="false"/>
+        <categoryLink id="67f9-5976-cd26-628f" name="The Gates of Hel: Compulsory Troops must be Iron Revenants" hidden="false" targetId="4fdf-d5b6-15fd-04b2" primary="false"/>
+        <categoryLink id="347e-3a4f-8598-191e" name="The Gates of Hel: the Warlord must have the Keys of Hel upgrade or be Lord Crius" hidden="false" targetId="6e5e-fa26-d0f6-573f" primary="false"/>
+        <categoryLink id="a033-7c2d-e6d9-389a" name="The Gates of Hel: Ferrus Manus" hidden="false" targetId="07d2-d129-ca31-7e2c" primary="false"/>
+        <categoryLink id="325c-eced-2e92-27b5" name="The Red Marked: Aeonid Thiel must be the Warlord" hidden="false" targetId="c6ff-ec2b-a126-87fd" primary="false"/>
+        <categoryLink id="caba-05ba-ce2c-b932" name="The Red Marked: Roboute Guilliman" hidden="false" targetId="856d-6ef0-47f8-34e1" primary="false"/>
+        <categoryLink id="7a14-138a-f4f8-e7a3" name="Rukal Breacher Battalion: a Legion Centurion with the Dark Emissary upgrade" hidden="false" targetId="38ff-da7e-9faf-ea5f" primary="false"/>
+        <categoryLink id="dd96-0a45-41bc-f3ba" name="Atramentar Hunt: at least two Compulsory Troops must be Terminator Squads or Atramentar Squads" hidden="false" targetId="9a0c-8840-2aa2-1441" primary="false"/>
+        <categoryLink id="8d97-1ae4-36b3-d3aa" name="Atramentar Hunt: a Command Squad in Cataphractii or Tartaros Terminator Armour" hidden="false" targetId="2132-6801-ce50-316b" primary="false"/>
+        <categoryLink id="c9ce-1cc3-783b-cbe8" name="Super-heavy Sub-type" hidden="false" targetId="7381-1130-ca6e-1806" primary="false"/>
+        <categoryLink id="1d93-b72d-b8a7-6de5" name="Medusan Vanguard: the Warlord must be Ferrus Manus or have the Iron-Father upgrade" hidden="false" targetId="6f0f-4476-f60c-480e" primary="false"/>
+        <categoryLink id="7030-96f0-b789-b463" name="Medusan Vanguard: a model with the Praevian upgrade" hidden="false" targetId="c246-9593-7396-b4a0" primary="false"/>
+        <categoryLink id="e056-f25a-899a-8c1a" name="Spearhead Phalanx: a Land Raider Proteus Carrier or Land Raider Spartan" hidden="false" targetId="2f97-51a9-ddcf-0d26" primary="false"/>
+        <categoryLink id="ce92-8e23-9aac-bbd1" name="Spearhead Phalanx: a Heavy Support choice with the Vehicle Unit Type" hidden="false" targetId="78e7-ae8f-0028-bf18" primary="false"/>
+        <categoryLink id="af68-b0f5-e2a9-eb50" name="Spearhead Phalanx: an Elites choice in Terminator Armour" hidden="false" targetId="6b66-490b-65d7-166a" primary="false"/>
+        <categoryLink id="a0f5-f775-4c61-6b06" name="Sons of Bodt: at least two Apothecaries" hidden="false" targetId="39ed-f1de-a123-848d" primary="false"/>
+        <categoryLink id="fa6f-9c15-6a54-0ad3" name="Sons of Bodt: Heavy Support choice with the Artillery Sub-type" hidden="false" targetId="ba02-053f-4aa5-ea06" primary="false"/>
+        <categoryLink id="e056-e5a4-2b32-488e" name="Immolation Covenant: at least two Heavy Support choices that are Predator or Vindicator Squadrons" hidden="false" targetId="096b-2a01-6a75-3d0e" primary="false"/>
+        <categoryLink id="9e21-2990-1169-dbe1" name="Artillery Sub-type" hidden="false" targetId="6f99-c178-6f9d-fb63" primary="false"/>
+        <categoryLink id="b458-3a55-ef7e-4d54" name="Immolation Covenant: Fast Attack choice with the Flyer Sub-type" hidden="false" targetId="8ce3-1ebe-2a45-15ff" primary="false"/>
+        <categoryLink id="3512-3c8d-9d31-e616" name="Transport Sub-type" hidden="false" targetId="7b0a-a743-a8da-3a39" primary="false"/>
+        <categoryLink id="a6d2-3d67-417b-7428" name="Supremacy Cadre: an Elites choice in Terminator Armour" hidden="false" targetId="ac6c-f6dc-1fd3-f3a6" primary="false"/>
+        <categoryLink id="626c-34e5-959f-9b5b" name="Apostle Pattern Cohorts: no more than one Auxilia Armoured Tercio" hidden="false" targetId="cc25-2331-335d-7942" primary="false"/>
+        <categoryLink id="b3b4-2b6e-e96c-da22" name="Apostle Pattern Cohorts: no more than one Auxilia Artillery Tercio" hidden="false" targetId="c492-058e-fa73-6cfc" primary="false"/>
+        <categoryLink id="a472-7335-5fd3-1f5a" name="Linebreaker Pattern Cohorts: Armoured Tercios, Praetorian and Macharius tanks" hidden="false" targetId="8c31-468f-569f-439f" primary="false"/>
+        <categoryLink id="bc5c-ec06-83dd-b5e6" name="Steel Fury Pattern Cohorts: the Warlord must be a Lord of War" hidden="false" targetId="7269-9ffc-9206-9917" primary="false"/>
+        <categoryLink id="a2df-605f-a44d-8c23" name="Echoes of Lost Glory: the Warlord must have the Cohort Doctrines special rule" hidden="false" targetId="ddf8-df60-4715-c313" primary="false"/>
+        <categoryLink id="002d-3b40-7ce9-4c93" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false" targetId="e85e-3d96-7a04-a626" primary="false"/>
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="forces" scope="roster" shared="true" id="f3d1-165c-4e16-e5fc"/>
@@ -2099,6 +2712,9 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                   <conditions>
                     <condition field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4ca1-b02c-e2c7-5f09" type="equalTo"/>
                     <condition field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5430-5be1-1613-be44" type="atLeast"/>
+                    <condition type="equalTo" value="1" field="selections" scope="roster" childId="47bf-f299-96e5-2673" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <condition type="equalTo" value="1" field="selections" scope="roster" childId="faf4-5567-034c-c79e" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                    <condition type="equalTo" value="1" field="selections" scope="roster" childId="34ae-cd14-cb63-025f" shared="true" includeChildSelections="true" includeChildForces="true"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -2163,6 +2779,48 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
             <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="2433-a1e3-9cc3-c1cb" type="max"/>
           </constraints>
         </categoryLink>
+        <categoryLink id="a5eb-62fc-f520-b8f4" name="Breacher Spearhead: the Warlord must be an Independent Character with a Boarding Shield" hidden="false" targetId="5cd9-bcc2-9272-198f" primary="false"/>
+        <categoryLink id="74cf-77c2-4000-78a4" name="Jump Pack, Jet Pack, Bike or Jetbike (not allowed in an army whose Primary Detachment uses Breacher Spearhead)" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+        <categoryLink id="845b-7f85-50c4-7b6b" name="Breacher Spearhead: more Infantry units with the Heavy Sub-type than without" hidden="false" targetId="323b-87b3-4132-aeee" primary="false"/>
+        <categoryLink id="b6c6-1943-dfab-ba13" name="Rukal Breacher Battalion: more units with the Heavy Sub-type than without" hidden="false" targetId="ebd0-c691-79a7-fd40" primary="false"/>
+        <categoryLink id="9fd8-fc9e-2a1b-0d6a" name="Tactica Obliqua: at least two Legion Tactical Squads at maximum size (20 models), as Compulsory Troops" hidden="false" targetId="d801-1168-8c65-4153" primary="false"/>
+        <categoryLink id="7539-902c-a3de-2a52" name="Tactica Obliqua: at least one Legion Assault Squad or Legion Despoiler Squad" hidden="false" targetId="e76e-4b84-8f55-a3df" primary="false"/>
+        <categoryLink id="b03a-00e0-1fc2-ea24" name="Tactica Obliqua: at least one Legion Heavy Support Squad" hidden="false" targetId="16cc-2dbf-2df9-bdf8" primary="false"/>
+        <categoryLink id="0614-58c6-c237-ae9a" name="Storm-Lance Tumen: the Warlord must be equipped with a Legion Spatha Combat Bike" hidden="false" targetId="8b44-d04d-30ed-e997" primary="false"/>
+        <categoryLink id="e3d7-09bd-fa7b-3fd6" name="Vehicle without the Flyer, Fast or Skimmer Sub-type" hidden="false" targetId="6d0b-fe0e-911e-486f" primary="false"/>
+        <categoryLink id="9c7c-b7ca-c684-e700" name="Dreadnought Unit Type" hidden="false" targetId="4280-4963-02b5-e31d" primary="false"/>
+        <categoryLink id="0342-bdb2-10e3-e1f8" name="Automata Unit Type" hidden="false" targetId="d8ab-8e21-e193-63ba" primary="false"/>
+        <categoryLink id="17e2-30e4-8064-c20f" name="The Iron Without: the Warlord must be a Warsmith, a Siege Breaker or Barabas Dantioch" hidden="false" targetId="1b63-e8bb-2f1f-1dcb" primary="false"/>
+        <categoryLink id="a91a-a82d-30d3-f8cb" name="Bolt From Blue Skies: Compulsory Troops must be Legion Outrider or Sky-Hunter Squadrons" hidden="false" targetId="c03c-5a91-a7a3-99a7" primary="false"/>
+        <categoryLink id="e06a-bd19-0630-5834" name="Bolt From Blue Skies: Independent Character without a Scimitar Jetbike, Shamshir Jetbike, Sojutsu Pattern Voidbike or Spatha Combat Bike" hidden="false" targetId="588b-1cdf-49f3-3dab" primary="false"/>
+        <categoryLink id="38f6-77a4-366d-265f" name="Bolt From Blue Skies: Heavy Support or Lord of War choice with a Movement below 16" hidden="false" targetId="2ee8-a2e9-10f6-2e76" primary="false"/>
+        <categoryLink id="3649-a030-52e5-2df7" name="The Gates of Hel: Compulsory Troops must be Iron Revenants" hidden="false" targetId="4fdf-d5b6-15fd-04b2" primary="false"/>
+        <categoryLink id="5096-d7ed-b38b-717c" name="The Gates of Hel: the Warlord must have the Keys of Hel upgrade or be Lord Crius" hidden="false" targetId="6e5e-fa26-d0f6-573f" primary="false"/>
+        <categoryLink id="bb34-88a2-680d-ba9b" name="The Gates of Hel: Ferrus Manus" hidden="false" targetId="07d2-d129-ca31-7e2c" primary="false"/>
+        <categoryLink id="be24-a526-7ecc-1a29" name="The Red Marked: Aeonid Thiel must be the Warlord" hidden="false" targetId="c6ff-ec2b-a126-87fd" primary="false"/>
+        <categoryLink id="bc32-82c2-038e-6d6d" name="The Red Marked: Roboute Guilliman" hidden="false" targetId="856d-6ef0-47f8-34e1" primary="false"/>
+        <categoryLink id="c60e-33b5-1717-9a88" name="Rukal Breacher Battalion: a Legion Centurion with the Dark Emissary upgrade" hidden="false" targetId="38ff-da7e-9faf-ea5f" primary="false"/>
+        <categoryLink id="beae-4e7f-c90a-362f" name="Atramentar Hunt: at least two Compulsory Troops must be Terminator Squads or Atramentar Squads" hidden="false" targetId="9a0c-8840-2aa2-1441" primary="false"/>
+        <categoryLink id="2def-f4d7-f694-e1f8" name="Atramentar Hunt: a Command Squad in Cataphractii or Tartaros Terminator Armour" hidden="false" targetId="2132-6801-ce50-316b" primary="false"/>
+        <categoryLink id="948b-af79-1305-ace2" name="Super-heavy Sub-type" hidden="false" targetId="7381-1130-ca6e-1806" primary="false"/>
+        <categoryLink id="7bba-7959-6629-8423" name="Medusan Vanguard: the Warlord must be Ferrus Manus or have the Iron-Father upgrade" hidden="false" targetId="6f0f-4476-f60c-480e" primary="false"/>
+        <categoryLink id="35ab-2546-4731-015e" name="Medusan Vanguard: a model with the Praevian upgrade" hidden="false" targetId="c246-9593-7396-b4a0" primary="false"/>
+        <categoryLink id="63fb-f52c-b99e-b8fe" name="Spearhead Phalanx: a Land Raider Proteus Carrier or Land Raider Spartan" hidden="false" targetId="2f97-51a9-ddcf-0d26" primary="false"/>
+        <categoryLink id="eb14-d047-8ede-272f" name="Spearhead Phalanx: a Heavy Support choice with the Vehicle Unit Type" hidden="false" targetId="78e7-ae8f-0028-bf18" primary="false"/>
+        <categoryLink id="d2eb-56ef-bcc5-ab75" name="Spearhead Phalanx: an Elites choice in Terminator Armour" hidden="false" targetId="6b66-490b-65d7-166a" primary="false"/>
+        <categoryLink id="8f71-aca8-8912-7af9" name="Sons of Bodt: at least two Apothecaries" hidden="false" targetId="39ed-f1de-a123-848d" primary="false"/>
+        <categoryLink id="dbcc-833d-ae17-4828" name="Sons of Bodt: Heavy Support choice with the Artillery Sub-type" hidden="false" targetId="ba02-053f-4aa5-ea06" primary="false"/>
+        <categoryLink id="1dce-2a92-221a-4eeb" name="Immolation Covenant: at least two Heavy Support choices that are Predator or Vindicator Squadrons" hidden="false" targetId="096b-2a01-6a75-3d0e" primary="false"/>
+        <categoryLink id="c6c1-fda3-daa4-8369" name="Artillery Sub-type" hidden="false" targetId="6f99-c178-6f9d-fb63" primary="false"/>
+        <categoryLink id="241d-32b4-f59f-e13d" name="Immolation Covenant: Fast Attack choice with the Flyer Sub-type" hidden="false" targetId="8ce3-1ebe-2a45-15ff" primary="false"/>
+        <categoryLink id="5921-ca5b-8ffa-d83e" name="Transport Sub-type" hidden="false" targetId="7b0a-a743-a8da-3a39" primary="false"/>
+        <categoryLink id="635a-fdf2-5eee-5f87" name="Supremacy Cadre: an Elites choice in Terminator Armour" hidden="false" targetId="ac6c-f6dc-1fd3-f3a6" primary="false"/>
+        <categoryLink id="dbbe-80e5-321c-7e26" name="Apostle Pattern Cohorts: no more than one Auxilia Armoured Tercio" hidden="false" targetId="cc25-2331-335d-7942" primary="false"/>
+        <categoryLink id="e311-0364-cadd-5844" name="Apostle Pattern Cohorts: no more than one Auxilia Artillery Tercio" hidden="false" targetId="c492-058e-fa73-6cfc" primary="false"/>
+        <categoryLink id="b48f-747b-5192-a91b" name="Linebreaker Pattern Cohorts: Armoured Tercios, Praetorian and Macharius tanks" hidden="false" targetId="8c31-468f-569f-439f" primary="false"/>
+        <categoryLink id="00b4-589a-0a8e-e1d6" name="Steel Fury Pattern Cohorts: the Warlord must be a Lord of War" hidden="false" targetId="7269-9ffc-9206-9917" primary="false"/>
+        <categoryLink id="0f9f-4d0e-0769-64b4" name="Echoes of Lost Glory: the Warlord must have the Cohort Doctrines special rule" hidden="false" targetId="ddf8-df60-4715-c313" primary="false"/>
+        <categoryLink id="be00-39c3-6b54-abe0" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false" targetId="e85e-3d96-7a04-a626" primary="false"/>
       </categoryLinks>
     </forceEntry>
     <forceEntry id="5430-5be1-1613-be44" name="ZM 1. Mortalis Assault Force Organisation Chart" hidden="false">
@@ -2272,6 +2930,7 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
           <constraints>
             <constraint field="selections" scope="force" value="4" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="ced2-b32d-8ebf-c863" type="max"/>
             <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="b005-74c0-bea4-d9bb"/>
+            <constraint type="min" value="0" field="selections" scope="force" shared="true" id="08c6-86ca-6b40-3992" includeChildSelections="true" includeChildForces="false"/>
           </constraints>
           <modifiers>
             <modifier type="set" value="6" field="ced2-b32d-8ebf-c863">
@@ -2282,6 +2941,21 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
             <modifier type="set" value="1" field="b005-74c0-bea4-d9bb">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="e936-95f1-63a6-a606" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="2" field="08c6-86ca-6b40-3992">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="dd6b-98db-2289-64a9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="1" field="08c6-86ca-6b40-3992">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6365-562a-3175-30fa" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="2" field="08c6-86ca-6b40-3992">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="ccba-4f2d-2fc2-8163" shared="true" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -2303,6 +2977,11 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="e936-95f1-63a6-a606" shared="true" includeChildSelections="true"/>
               </conditions>
               <comment>Pride is Our Armour</comment>
+            </modifier>
+            <modifier type="set" value="3" field="59b1-dec2-1330-6a5a">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="e235-4219-6c5d-8459" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
             </modifier>
           </modifiers>
         </categoryLink>
@@ -2361,10 +3040,26 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                 <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d3bb-bdf9-4478-9553" type="equalTo"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="0" field="cb3f-e02c-4b94-4ee1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="f233-07d5-08b5-25b7" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="1" field="e6fd-a2f8-d088-0958">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="9cd6-016f-7287-8652" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="1" field="e6fd-a2f8-d088-0958">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6365-562a-3175-30fa" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="cb3f-e02c-4b94-4ee1" type="max"/>
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e7c1-fd6d-b994-d48f" type="min"/>
+            <constraint type="min" value="0" field="selections" scope="force" shared="true" id="e6fd-a2f8-d088-0958" includeChildSelections="true" includeChildForces="false"/>
           </constraints>
         </categoryLink>
         <categoryLink id="a755-e9cf-0e04-5ef4" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="false">
@@ -2383,9 +3078,15 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                 </conditionGroup>
               </conditionGroups>
             </modifier>
+            <modifier type="set" value="1" field="df3d-5391-1e2a-694d">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="9cd6-016f-7287-8652" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="e0f5-6aa4-8e07-5b51" type="max"/>
+            <constraint type="min" value="0" field="selections" scope="force" shared="true" id="df3d-5391-1e2a-694d" includeChildSelections="true" includeChildForces="false"/>
           </constraints>
         </categoryLink>
         <categoryLink id="7526-8c64-9373-5110" name="Primarch:" hidden="false" targetId="e031-3c2-e3f8-d40a" primary="false">
@@ -2458,6 +3159,48 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
             <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="a833-7db9-402c-e12f" type="max"/>
           </constraints>
         </categoryLink>
+        <categoryLink id="5fa8-d9b7-6864-b278" name="Breacher Spearhead: the Warlord must be an Independent Character with a Boarding Shield" hidden="false" targetId="5cd9-bcc2-9272-198f" primary="false"/>
+        <categoryLink id="abee-7ade-2ec7-81d3" name="Jump Pack, Jet Pack, Bike or Jetbike (not allowed in an army whose Primary Detachment uses Breacher Spearhead)" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+        <categoryLink id="0156-9b72-c883-1df9" name="Breacher Spearhead: more Infantry units with the Heavy Sub-type than without" hidden="false" targetId="323b-87b3-4132-aeee" primary="false"/>
+        <categoryLink id="8665-02b4-3c93-20fa" name="Rukal Breacher Battalion: more units with the Heavy Sub-type than without" hidden="false" targetId="ebd0-c691-79a7-fd40" primary="false"/>
+        <categoryLink id="20ce-4b72-eb1e-6e70" name="Tactica Obliqua: at least two Legion Tactical Squads at maximum size (20 models), as Compulsory Troops" hidden="false" targetId="d801-1168-8c65-4153" primary="false"/>
+        <categoryLink id="fc5d-32d5-d286-d483" name="Tactica Obliqua: at least one Legion Assault Squad or Legion Despoiler Squad" hidden="false" targetId="e76e-4b84-8f55-a3df" primary="false"/>
+        <categoryLink id="a34e-7714-f522-b914" name="Tactica Obliqua: at least one Legion Heavy Support Squad" hidden="false" targetId="16cc-2dbf-2df9-bdf8" primary="false"/>
+        <categoryLink id="5274-831b-6d0e-d349" name="Storm-Lance Tumen: the Warlord must be equipped with a Legion Spatha Combat Bike" hidden="false" targetId="8b44-d04d-30ed-e997" primary="false"/>
+        <categoryLink id="dc5e-fb82-904a-9e6c" name="Vehicle without the Flyer, Fast or Skimmer Sub-type" hidden="false" targetId="6d0b-fe0e-911e-486f" primary="false"/>
+        <categoryLink id="4646-ba78-16ab-afb1" name="Dreadnought Unit Type" hidden="false" targetId="4280-4963-02b5-e31d" primary="false"/>
+        <categoryLink id="efc4-2692-9b3b-0926" name="Automata Unit Type" hidden="false" targetId="d8ab-8e21-e193-63ba" primary="false"/>
+        <categoryLink id="1d14-3805-f2a4-0129" name="The Iron Without: the Warlord must be a Warsmith, a Siege Breaker or Barabas Dantioch" hidden="false" targetId="1b63-e8bb-2f1f-1dcb" primary="false"/>
+        <categoryLink id="5d1d-2a60-f216-b213" name="Bolt From Blue Skies: Compulsory Troops must be Legion Outrider or Sky-Hunter Squadrons" hidden="false" targetId="c03c-5a91-a7a3-99a7" primary="false"/>
+        <categoryLink id="5fb5-343d-f530-4ea1" name="Bolt From Blue Skies: Independent Character without a Scimitar Jetbike, Shamshir Jetbike, Sojutsu Pattern Voidbike or Spatha Combat Bike" hidden="false" targetId="588b-1cdf-49f3-3dab" primary="false"/>
+        <categoryLink id="c4f3-72b7-b6fd-2350" name="Bolt From Blue Skies: Heavy Support or Lord of War choice with a Movement below 16" hidden="false" targetId="2ee8-a2e9-10f6-2e76" primary="false"/>
+        <categoryLink id="b95d-c986-1b23-295a" name="The Gates of Hel: Compulsory Troops must be Iron Revenants" hidden="false" targetId="4fdf-d5b6-15fd-04b2" primary="false"/>
+        <categoryLink id="06c1-9a85-05ea-4c15" name="The Gates of Hel: the Warlord must have the Keys of Hel upgrade or be Lord Crius" hidden="false" targetId="6e5e-fa26-d0f6-573f" primary="false"/>
+        <categoryLink id="95c1-c522-52a4-a2d1" name="The Gates of Hel: Ferrus Manus" hidden="false" targetId="07d2-d129-ca31-7e2c" primary="false"/>
+        <categoryLink id="b87d-87d3-292b-9009" name="The Red Marked: Aeonid Thiel must be the Warlord" hidden="false" targetId="c6ff-ec2b-a126-87fd" primary="false"/>
+        <categoryLink id="bc64-7d7d-ad9e-fb2a" name="The Red Marked: Roboute Guilliman" hidden="false" targetId="856d-6ef0-47f8-34e1" primary="false"/>
+        <categoryLink id="8360-e6f0-6161-9449" name="Rukal Breacher Battalion: a Legion Centurion with the Dark Emissary upgrade" hidden="false" targetId="38ff-da7e-9faf-ea5f" primary="false"/>
+        <categoryLink id="298c-a049-8247-ce99" name="Atramentar Hunt: at least two Compulsory Troops must be Terminator Squads or Atramentar Squads" hidden="false" targetId="9a0c-8840-2aa2-1441" primary="false"/>
+        <categoryLink id="77fc-0bc7-a285-13d9" name="Atramentar Hunt: a Command Squad in Cataphractii or Tartaros Terminator Armour" hidden="false" targetId="2132-6801-ce50-316b" primary="false"/>
+        <categoryLink id="2bb5-003c-475f-0e8a" name="Super-heavy Sub-type" hidden="false" targetId="7381-1130-ca6e-1806" primary="false"/>
+        <categoryLink id="8cf8-88ec-0ff8-7283" name="Medusan Vanguard: the Warlord must be Ferrus Manus or have the Iron-Father upgrade" hidden="false" targetId="6f0f-4476-f60c-480e" primary="false"/>
+        <categoryLink id="5674-b54a-d657-7ff2" name="Medusan Vanguard: a model with the Praevian upgrade" hidden="false" targetId="c246-9593-7396-b4a0" primary="false"/>
+        <categoryLink id="7265-403c-1d8c-bd24" name="Spearhead Phalanx: a Land Raider Proteus Carrier or Land Raider Spartan" hidden="false" targetId="2f97-51a9-ddcf-0d26" primary="false"/>
+        <categoryLink id="4843-20e7-d3c2-7bdf" name="Spearhead Phalanx: a Heavy Support choice with the Vehicle Unit Type" hidden="false" targetId="78e7-ae8f-0028-bf18" primary="false"/>
+        <categoryLink id="ed7c-abc6-4967-66c4" name="Spearhead Phalanx: an Elites choice in Terminator Armour" hidden="false" targetId="6b66-490b-65d7-166a" primary="false"/>
+        <categoryLink id="3182-c753-c585-0232" name="Sons of Bodt: at least two Apothecaries" hidden="false" targetId="39ed-f1de-a123-848d" primary="false"/>
+        <categoryLink id="1557-4662-eb80-bf6b" name="Sons of Bodt: Heavy Support choice with the Artillery Sub-type" hidden="false" targetId="ba02-053f-4aa5-ea06" primary="false"/>
+        <categoryLink id="18ec-9554-c20a-9a75" name="Immolation Covenant: at least two Heavy Support choices that are Predator or Vindicator Squadrons" hidden="false" targetId="096b-2a01-6a75-3d0e" primary="false"/>
+        <categoryLink id="b203-53b0-774b-5425" name="Artillery Sub-type" hidden="false" targetId="6f99-c178-6f9d-fb63" primary="false"/>
+        <categoryLink id="1ff3-cd9f-8cb8-697b" name="Immolation Covenant: Fast Attack choice with the Flyer Sub-type" hidden="false" targetId="8ce3-1ebe-2a45-15ff" primary="false"/>
+        <categoryLink id="554a-c052-055f-d713" name="Transport Sub-type" hidden="false" targetId="7b0a-a743-a8da-3a39" primary="false"/>
+        <categoryLink id="9efc-837a-10cf-2825" name="Supremacy Cadre: an Elites choice in Terminator Armour" hidden="false" targetId="ac6c-f6dc-1fd3-f3a6" primary="false"/>
+        <categoryLink id="4a5f-ab54-3e2a-73af" name="Apostle Pattern Cohorts: no more than one Auxilia Armoured Tercio" hidden="false" targetId="cc25-2331-335d-7942" primary="false"/>
+        <categoryLink id="1e45-280d-4b9c-6309" name="Apostle Pattern Cohorts: no more than one Auxilia Artillery Tercio" hidden="false" targetId="c492-058e-fa73-6cfc" primary="false"/>
+        <categoryLink id="53ce-b4ce-f18b-25f8" name="Linebreaker Pattern Cohorts: Armoured Tercios, Praetorian and Macharius tanks" hidden="false" targetId="8c31-468f-569f-439f" primary="false"/>
+        <categoryLink id="572d-5274-4416-3b46" name="Steel Fury Pattern Cohorts: the Warlord must be a Lord of War" hidden="false" targetId="7269-9ffc-9206-9917" primary="false"/>
+        <categoryLink id="0145-8b2a-3018-edb8" name="Echoes of Lost Glory: the Warlord must have the Cohort Doctrines special rule" hidden="false" targetId="ddf8-df60-4715-c313" primary="false"/>
+        <categoryLink id="9040-2430-2558-b37b" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false" targetId="e85e-3d96-7a04-a626" primary="false"/>
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="forces" scope="roster" shared="true" id="ce4d-7e2a-4698-b234"/>
@@ -6105,6 +6848,9 @@ During any Reaction that allows a unit equipped entirely with Jet Packs to move,
           </characteristics>
         </profile>
       </profiles>
+      <categoryLinks>
+        <categoryLink id="bd52-9b22-fb77-191a" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
@@ -6121,6 +6867,9 @@ During Reactions made in any Phase, a unit equipped with Jump Packs may not acti
           </characteristics>
         </profile>
       </profiles>
+      <categoryLinks>
+        <categoryLink id="2da5-7c36-87bc-e379" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
@@ -7553,6 +8302,97 @@ Thaumaturge’s Cleansing (Psychic Weapon)</description>
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="roster" childId="3410-6cb0-2f2b-a28a" shared="true" includeChildSelections="true" includeChildForces="true"/>
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="ced-ce18-5d5b-e54" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="5cd9-bcc2-9272-198f" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="4f07-3d45-4f28-a0c6" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="4f07-3d45-4f28-a0c6" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="0c0f-f751-cc4e-4951" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="f670-7544-e4f3-f5fa" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="bd9c-928f-16d6-6ecd" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="de24-f317-3b22-4a32" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="8b44-d04d-30ed-e997" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="e8a8-b526-beab-bb82" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="1b63-e8bb-2f1f-1dcb" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="cb35-21a5-c296-ddd9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="9335-7da8-087e-30de" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="5e0f-7228-4474-5709" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="7e2c-faa5-261a-4f34" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="6e5e-fa26-d0f6-573f" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="a385-1407-b72f-135d" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="a68e-0af0-d30c-6fc3" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="3490-a2f6-c0b5-7ee1" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="c6ff-ec2b-a126-87fd" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="0fee-8070-0975-f420" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="942e-6b36-a5b2-c28b" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="6f0f-4476-f60c-480e" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="554b-1024-a345-0d14" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="6b2c-960f-6914-2c01" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="4655-4447-299c-8fe2" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="a385-1407-b72f-135d" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="7269-9ffc-9206-9917" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="c658-dc6b-727b-c488" shared="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="ddf8-df60-4715-c313" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7cf0-df4d-bbf3-f944" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="7cf0-df4d-bbf3-f944" shared="true" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -11910,6 +12750,9 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
           </characteristics>
         </profile>
       </profiles>
+      <categoryLinks>
+        <categoryLink id="b70e-8963-da94-85a1" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
     </selectionEntry>
     <selectionEntry id="1675-6b2d-896a-86bb" name="Mutated Appendage" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="36">
       <profiles>
@@ -12509,6 +13352,9 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
           </characteristics>
         </profile>
       </profiles>
+      <categoryLinks>
+        <categoryLink id="3766-f00b-7800-c25b" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
     </selectionEntry>
     <selectionEntry id="ed52-00d7-ac0a-1180" name="Encarmine Sword or Encarmine Axe" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="147">
       <profiles>
@@ -12687,6 +13533,9 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         <infoLink id="e666-730e-3d07-3178" name="Legion Warhawk Jump Packs" hidden="false" targetId="3a39-4e88-05fb-48ec" type="rule"/>
     
       </infoLinks>
+      <categoryLinks>
+        <categoryLink id="02fa-158b-77c2-dd16" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
     </selectionEntry>
 
     <selectionEntry id="1bef-9055-e33d-ec7c" name="Aether-Fire Pistol" hidden="false" collective="false" import="true" type="upgrade" publicationId="af7e-f582-e97c-b5e5" page="180">
@@ -13140,6 +13989,9 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
                 </profile>
     
       </profiles>
+      <categoryLinks>
+        <categoryLink id="88cb-10d2-78f4-d08f" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
     </selectionEntry>
 
     <selectionEntry id="b991-b365-dd0d-26c1" name="Interceptor Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="62">
@@ -13162,6 +14014,9 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
           </characteristics>
         </profile>
       </profiles>
+      <categoryLinks>
+        <categoryLink id="0a08-ce9b-8b7c-9a6f" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
     </selectionEntry>
     <selectionEntry id="74de-12f3-ed44-dafc" name="Salvo Launcher" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="62">
       <profiles>
@@ -13517,6 +14372,9 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
           </characteristics>
         </profile>
       </profiles>
+      <categoryLinks>
+        <categoryLink id="897c-a518-dc40-01ed" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
     </selectionEntry>
     <selectionEntry id="f41b-b669-923b-8506" name="Impetus Lance" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="109">
       <profiles>
@@ -13628,6 +14486,9 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
           </characteristics>
         </profile>
       </profiles>
+      <categoryLinks>
+        <categoryLink id="f492-f6f8-0f1d-0f55" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
     </selectionEntry>
     <selectionEntry id="347f-2839-47eb-b2d0" name="Corvae Las-Pulser" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="112">
       <profiles>
@@ -14948,6 +15809,9 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
                     </profile>
     
       </profiles>
+      <categoryLinks>
+        <categoryLink id="5f3b-1af6-c980-ad7c" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
     </selectionEntry>
 
     <selectionEntry id="1a74-967b-328d-9c44" name="Militia Jet Pack (and the Light Sub-type)" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="218">
@@ -14961,6 +15825,9 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
                     </profile>
     
       </profiles>
+      <categoryLinks>
+        <categoryLink id="b2c3-14e4-7edc-0360" name="Jump Pack, Jet Pack, Bike or Jetbike" hidden="false" targetId="6a4f-3e44-2cf1-77f1" primary="false"/>
+      </categoryLinks>
     </selectionEntry>
 
     <selectionEntry id="1e3d-5d7c-7b21-c2f7" name="Towing Cable" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="231">
@@ -20110,6 +20977,16 @@ Limitations
 
 ^Manually check restrictions and limitations</description>
             </rule>
+            <rule id="6cb0-818f-6cd0-62d1" name="Liber Panoptica additions" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="66">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>Any unit in a Detachment using this Rite of War eligible to take a Legion Land Raider Proteus Carrier as a Dedicated Transport may instead take a Legion Caestus Assault Ram as a Dedicated Transport.</description>
+            </rule>
           </rules>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -20146,6 +21023,16 @@ Limitations
 • A Detachment using this Rite of War may not include any models with the Dreadnought Unit Type.
 • An Allied Detachment may not use this Rite of War.
 • A Detachment using this Rite of War may not select any Fortification choices.</description>
+            </rule>
+            <rule id="6e8f-8a57-4eb8-29e0" name="Liber Panoptica additions" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="66">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>Any Legion Sky-Seeker Squadrons in a Detachment using this Rite of War do not have the Support Squad Special Rule.</description>
             </rule>
           </rules>
           <costs>
@@ -20213,6 +21100,16 @@ Limitations
 • An Allied Detachment may not use this Rite of War.
 • An army using this Rite of War may not select any Fortification choices.
 • An army using this Rite of War may not include more non-Infantry units than it does Infantry units.</description>
+            </rule>
+            <rule id="4a7b-f218-3bde-bcd6" name="Liber Panoptica additions" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="66">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>Legion Assault Veteran Squads may be selected as Troops Choices in a Detachment using this Rite of War. Legion Assault Veteran Squads taken as Compulsory Troops Choices in a Detachment using this Rite of War gain the Line Sub-type. Legion Terminator Saturnine Squads may be selected as Heavy Support Choices in a Detachment using this Rite of War.</description>
             </rule>
           </rules>
           <costs>
@@ -20345,6 +21242,16 @@ Limitations
 • A Detachment using this Rite of War may not select a Lords of War Detachment.
 • This Rite of War may only be selected for an army’s Primary Detachment.
 • An army whose Primary Detachment is using this Rite of War may not roll to Seize the Initiative.</description>
+            </rule>
+            <rule id="04c7-8419-b88b-b17f" name="Liber Panoptica additions" hidden="false" publicationId="af7e-f582-e97c-b5e5" page="66">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>In a Detachment using this Rite of War, Legion Castra Ferrum Dreadnought Talons may be taken as Troops choices, and selected as Compulsory Troops choices. In a Detachment using this Rite of War, Legion Contemptor-Cortus Talons may be taken as Troops choices. Legion Castra Ferrum Dreadnought Talons taken as Troops Choices in a Detachment using this Rite of War gain the Line Sub-type. You may take a unit with the Dreadnought Unit Type and Character Sub-type as your Warlord, instead of a Legion Contemptor Dreadnought with the Venerable Ancient Upgrade.</description>
             </rule>
           </rules>
           <costs>
@@ -22112,6 +23019,11 @@ Limitations
                 <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="equalTo" value="0" field="selections" scope="roster" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
           </modifiers>
           <rules>
             <rule id="b13d-0bf9-ddd2-f6ac" name="Exalted Conclave" hidden="false">
@@ -22358,6 +23270,11 @@ Limitations
                 <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="equalTo" value="0" field="selections" scope="roster" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
           </modifiers>
           <rules>
             <rule id="bcc8-1a46-335f-d128" name="Supremacy Cadre" hidden="false">
@@ -22421,6 +23338,16 @@ Limitations
           <rules>
             <rule id="e36c-1974-5c74-ccc6" name="Legacy of the Great Crusade" publicationId="48c2-d023-0069-001a" page="9" hidden="false">
               <description>All Imperialis Militia Grenadier Squad, Imperialis Militia Command Cadres, and Discipline Masters in a Detachment with this Provenance increase their Ballistic Skill by +1 (to a maximum of 4). A Force Commander in a Detachment with this Provenance increases its Initiative to 5.</description>
+            </rule>
+            <rule id="751c-e5d6-99c2-2cba" name="Liber Panoptica additions" hidden="false" publicationId="5fa0-2616-c308-4727" page="198">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>Imperialis Militia Mounted Command Cadres increase their Ballistic Skill by +1 (to a maximum of 4).</description>
             </rule>
           </rules>
           <costs>
@@ -22526,6 +23453,16 @@ BS NOTE (This Provenance cannot be taken in conjunction with the Cyber-augment o
             <rule id="2b3e-1985-202a-b31f" name="Cyber-augmetics" publicationId="48c2-d023-0069-001a" page="10" hidden="false">
               <description>All eligible units and models gain the Feel No Pain (6+) and Slow and Purposeful special rules. This Provenance may not be chosen in conjunction with the Gene-crafted Provenance and any Detachment with this Provenance is treated as Sworn Brothers by any Detachment with the Mechanicum Faction in the same army.</description>
             </rule>
+            <rule id="4686-2307-77aa-086c" name="Liber Panoptica additions" hidden="false" publicationId="5fa0-2616-c308-4727" page="198">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>Enginseer Adepts in units of Enginseer Auxilia Detachments gain the Line Unit Sub-type and the Battle-Automata Special Rule.</description>
+            </rule>
           </rules>
           <infoLinks>
             <infoLink id="a927-dea5-b72a-e893" name="Feel No Pain (X)" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
@@ -22594,6 +23531,16 @@ BS NOTE (This Provenance cannot be taken in conjunction with the Debased Rabble 
             <rule name="Voidjumpers" hidden="false" id="2d04-8f0b-cfb7-cac1" publicationId="91df-ed64-4216-5bab">
               <description>Option – Voidjumpers: All models in an Imperialis Militia Reconnaissance Squad may be upgraded to be Voidjumpers for +20 points per unit. Models upgraded to Voidjumpers have Militia jet packs and must replace their Shotgun with two laspistols or two autopistols. Any Discipline Masters, Militia Medicae and any other models assigned to the squad before deployment (but not models that join the unit by means of the Independent Character special rule) may be given Militia jet packs for no additional cost. A model with a Militia jet pack may not be given any weapon with the Heavy type.</description>
             </rule>
+            <rule id="5431-545f-22b9-c48f" name="Liber Panoptica additions" hidden="false" publicationId="5fa0-2616-c308-4727" page="198">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>Any model with the Vehicle Unit Type may exchange a Pintle Mounted Heavy Stubber for a Pintle Mounted Twin-Linked Bolter at no additional points cost.</description>
+            </rule>
           </rules>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -22611,6 +23558,16 @@ BS NOTE (This Provenance cannot be taken in conjunction with the Debased Rabble 
 Option – Relic Arms: Eligible models in Imperialis Militia Grenadier Squads and Imperialis Militia Command Cadres may upgrade lasguns to either volkite chargers or assault needlers; may upgrade laspistols to either volkite serpenta or needle pistols; may upgrade sniper rifles to needle vulnus; and heavy stubbers to volkite culverin or needle cannon at a cost of +30 points per unit, regardless of the number of models or types of weapons upgraded in a given unit.
 
 Option – Heirlooms of Past Glory: A Force Commander in a Detachment with this Provenance may exchange a power weapon for a paragon blade for +10 points and/or a laspistol for an archaeotech pistol for a further +10 points.</description>
+            </rule>
+            <rule id="a33a-c214-9ad9-6c04" name="Liber Panoptica additions" hidden="false" publicationId="5fa0-2616-c308-4727" page="198">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>Imperialis Militia Carnodon Squadrons may exchange their Turret Mounted Gravis Multi-Laser for a Turret Mounted Volkite Culverin, and their Two Sponson Mounted Heavy Flamers for Two Sponson Mounted Volkite Calivers, for free. Imperialis Militia Hellhound Flame Tank Squadrons may exchange their Turret Mounted Gravis Heavy Flamer for a Turret Mounted Chem Cannon for +10 points each. Option - Relic Arms: eligible models in Imperialis Militia Mounted Command Cadres may upgrade Lasguns to Volkite Chargers or Assault Needlers, Laspistols to Volkite Serpenta or Needle Pistols, Sniper Rifles to Needle Vulnus, and Heavy Stubbers to Volkite Culverin or Needle Cannon, at +30 points per unit.</description>
             </rule>
           </rules>
           <costs>
@@ -22648,6 +23605,16 @@ Option – Chainaxes: Any model eligible to benefit from this Provenance may upg
           <rules>
             <rule id="ddaa-0389-1b2e-89ae" name="Kinfolk Helots" publicationId="48c2-d023-0069-001a" page="11" hidden="false">
               <description>All eligible units and models receive an increase of +1 to their Toughness Characteristic but also lower their Initiative and Movement Characteristics by -1 (to a minimum of 1, models with a Movement of 0 or - are not affected and remain Movement 0 or -). All eligible models in a Detachment with this Provenance and the Character Unit Sub-type gain the Battlesmith (6+) special rule, or if they also have the Independent Character special rule gain the Battlesmith (5+) special rule instead. This Provenance may not be chosen in conjunction with the Ogryn Conscripts Provenance.</description>
+            </rule>
+            <rule id="569f-3304-cbfc-8759" name="Liber Panoptica additions" hidden="false" publicationId="5fa0-2616-c308-4727" page="198">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>A model with both the Infantry Unit Type and Character Sub-type may be upgraded with a Power Pack at no additional points cost. A model with a Power Pack may select up to two different weapons from: Circular Stone Saw (+5 points), Stone Burner (+10 points), Gem Extractor (+10 points), Kinfolk Arc Welder (+15 points).</description>
             </rule>
           </rules>
           <costs>
@@ -22704,6 +23671,16 @@ All eligible units and models with this Provenance gain the Crusader and Hatred 
 
 BS NOTE (This Provenance cannot be taken in conjunction with the Industrial Stronghold Provenance. See relevant Provenance.)</description>
             </rule>
+            <rule id="c2c4-4fcc-6d62-aea7" name="Liber Panoptica additions" hidden="false" publicationId="5fa0-2616-c308-4727" page="198">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>An Imperialis Militia Force Commander may exchange a Power Weapon for a Tainted Blade, Tainted Axe or Tainted Maul for +5 points each.</description>
+            </rule>
           </rules>
           <infoLinks>
             <infoLink id="f814-c2a2-cd25-9cbd" name="Crusader" hidden="false" targetId="c705-0829-75f6-a785" type="rule"/>
@@ -22752,6 +23729,16 @@ This Provenance cannot be taken in conjunction with the Survivors of the Dark Ag
 
 BS NOTE (This Provenance cannot be taken in conjunction with the Industrial Stronghold Provenance. See relevant Provenance.)</description>
             </rule>
+            <rule id="d668-5297-6fd0-79a6" name="Liber Panoptica additions" hidden="false" publicationId="5fa0-2616-c308-4727" page="198">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>An Imperialis Militia Force Commander may exchange a Power Weapon for a Tainted Blade, Tainted Axe or Tainted Maul for +5 points each. Imperialis Militia Ascendant Rogue Psykers may be selected as HQ choices, in addition to Force Commanders and Rogue Psykers. The 0-1 limit on Mutated Spawn units is removed. Units with the Corrupted Sub-type, or with the Among the Flock, Militia Medicae Support or Legiones Astartes (X) Special Rules, are not counted toward the number of Infantry units when working out how many Imperialis Militia Levy Squads must be included.</description>
+            </rule>
           </rules>
           <infoLinks>
             <infoLink id="4f11-10b1-7363-a89d" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
@@ -22793,6 +23780,16 @@ BS NOTE (This Provenance cannot be taken in conjunction with the Industrial Stro
               <description>A Detachment with this Provenance may select Imperialis Militia Ogryn Brute Squads as Troops choices, with those selected as Compulsory Troops choices gaining the Line Unit Sub-type. All Discipline Masters, Militia Medicae and Force Commanders selected as part of a Detachment with this Provenance may join Imperialis Militia Ogryn Brute Squads, ignoring the usual restrictions for joining a unit with the Monstrous Unit Sub-type.
 
 BS NOTE (This Provenance cannot be taken in conjunction with the Kinfolk Helots, Abhuman Muster, Tainted Flesh &amp; Industrial Stronghold Provenance. See relevant Provenance.)</description>
+            </rule>
+            <rule id="5a8c-a544-f126-cba3" name="Liber Panoptica additions" hidden="false" publicationId="5fa0-2616-c308-4727" page="198">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <description>Imperialis Militia Ogryn Beastmasters may be selected as Fast Attack choices. Imperialis Militia Ogryn Brute Squads gain the “It’s Dark In Dere!” Special Rule. Ogryn Brute Squads of no more than 3 models may take an Imperialis Militia Chimera Transport or a Vehicle upgraded with an Auxiliary Crew Bay as a Dedicated Transport. Discipline Masters, Militia Medicae, Force Commanders, Rogue Psykers, Ascendant Rogue Psykers, Astropaths and Demagogues may join Ogryn Brute Squads and Ogryn Beastmasters, ignoring the usual restrictions for joining a unit with the Monstrous Unit Sub-type.</description>
             </rule>
           </rules>
           <costs>
@@ -24951,6 +25948,102 @@ Special rules that are removed:
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup id="beff-64a0-5f65-e6c4" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" publicationId="5fa0-2616-c308-4727" page="198">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="force" childId="2bd7-54d3-b0a9-1e44" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="8fa9-3638-484a-685b"/>
+      </constraints>
+      <rules>
+        <rule id="f71c-7a63-781e-af60" name="Power Pack" hidden="false" publicationId="5fa0-2616-c308-4727" page="301">
+          <description>A model with a Power Pack may make one additional attack in the Shooting Phase or Assault Phase for each incorporated weapon, using the profiles shown. A model equipped with a weapon selected as part of a Power Pack with a Melee profile makes a single additional attack with each, but cannot allocate any additional attacks to those profiles. A Power Pack cannot have more than two weapons and each weapon may only be selected once.</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry id="fbe0-d64e-5f2d-dba0" name="Circular Stone Saw" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="301">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3000-0e84-f3a7-a3d3"/>
+          </constraints>
+          <profiles>
+            <profile id="0988-f188-1c53-088c" name="Circular Stone Saw" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Shred</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="84ea-597f-88b3-d6bd" name="Gem Extractor" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="301">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9654-61e2-4507-2285"/>
+          </constraints>
+          <profiles>
+            <profile id="7852-033f-f5fa-c829" name="Gem Extractor" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (6+)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6096-7086-b593-e67a" name="Kinfolk Arc Welder" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="301">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="acdb-df67-ef76-34ba"/>
+          </constraints>
+          <profiles>
+            <profile id="058b-c873-d1bc-5dbb" name="Kinfolk Arc Welder" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="291a-f270-5a46-6186" name="Stone Burner" hidden="false" collective="false" import="true" type="upgrade" publicationId="5fa0-2616-c308-4727" page="301">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d019-2472-6dc7-5de4"/>
+          </constraints>
+          <profiles>
+            <profile id="a21d-e58f-c33a-7e0c" name="Stone Burner" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">6&quot;</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Pistol 1, Armourbane (Melta)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedRules>

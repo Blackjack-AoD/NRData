@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="c247-da79-1654-d39e" name="Mechanicum" revision="64" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue" publicationId="3886-76e5-438f-159f">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="c247-da79-1654-d39e" name="Mechanicum" revision="65" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue" publicationId="3886-76e5-438f-159f">
   <entryLinks>
     <entryLink id="29c6-0ec7-0162-e817" name="Mechanicum" hidden="false" collective="false" import="false" targetId="ddf5-d792-3146-6e9a" type="selectionEntry">
       <modifiers>
@@ -9549,6 +9549,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fabc-1444-d691-5bb8"/>
           </constraints>
         </entryLink>
+        <entryLink id="d944-49b8-8cac-eb02" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ab1c-d833-bc0c-4150"/>
+          </constraints>
+        </entryLink><entryLink id="aefd-540d-83b9-47e2" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
       </entryLinks>
     </selectionEntry>
     <selectionEntry id="e642-8815-4915-70a5" name="Magos Prime on Abeyant" hidden="false" collective="false" import="true" type="unit" publicationId="bec5-3f6f-4d35-e82f" page="8">
@@ -9986,6 +9991,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c95e-fdca-0ec2-d9d0"/>
           </constraints>
         </entryLink>
+        <entryLink id="9997-4412-a9b8-9c23" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6549-fb65-220b-7207"/>
+          </constraints>
+        </entryLink><entryLink id="3b9c-70d8-41eb-5830" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
       </entryLinks>
     </selectionEntry>
     <selectionEntry id="1443-b7ef-9cf2-ed4f" name="Skitarii Centurius" hidden="false" collective="false" import="true" type="unit" publicationId="bec5-3f6f-4d35-e82f" page="10">
@@ -10272,6 +10282,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="e5c5-81cf-097a-10da" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e44b-8cd3-72d2-7ce0"/>
+          </constraints>
+        </entryLink><entryLink id="7453-ae87-15a8-09dc" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="80"/>
       </costs>
@@ -10584,6 +10601,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="3e87-9420-52d2-c784" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="933c-3a8c-c2d0-1983"/>
+          </constraints>
+        </entryLink><entryLink id="2f39-00c9-5591-8978" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="120"/>
       </costs>
@@ -10795,6 +10819,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="4bd1-805f-3106-6609" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="96ce-75a8-a3c2-3bb0"/>
+          </constraints>
+        </entryLink><entryLink id="4e05-0f24-f5e8-5b77" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="175"/>
       </costs>
@@ -10915,6 +10946,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="bff8-590e-5fbe-3e8c" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4c0a-0841-a03d-0214"/>
+          </constraints>
+        </entryLink><entryLink id="bfac-a2dc-a556-de13" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="220"/>
       </costs>
@@ -11027,6 +11065,13 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="e921-a33e-6bff-dc68" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c793-fcb7-b70c-caa8"/>
+          </constraints>
+        </entryLink><entryLink id="d2a8-bb2a-e214-a97c" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="240"/>
       </costs>
@@ -18088,6 +18133,11 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
           </costs>
         </entryLink>
+        <entryLink id="adf1-d043-186c-cdf7" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1cea-287e-b5f1-93cc"/>
+          </constraints>
+        </entryLink><entryLink id="4c94-822c-9c92-96ee" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
       </entryLinks>
       <categoryLinks>
         <categoryLink id="3030-7cd1-74fd-9a9d" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>

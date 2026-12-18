@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="abac-8dd1-df65-e253" name="LA -  XV: Thousand Sons" revision="56" battleScribeVersion="2.03" authorName="Arkangelmark5" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="abac-8dd1-df65-e253" name="LA -  XV: Thousand Sons" revision="57" battleScribeVersion="2.03" authorName="Arkangelmark5" authorContact="BSData Developers Discord" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <publications>
     <publication id="f743-7ff9-a2f3-01c7" name="Exemplary Battles of the Age of Darkness: The Axandria IV Incident" shortName="Axandria IV" publisher="Exemplary Battles of the Age of Darkness: The Axandria IV Incident" publicationDate="9/16/2022" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2022/09/3mVvZrTG9XOWeVxv.pdf"/>
   </publications>
@@ -3143,6 +3143,98 @@
         <categoryLink id="53d1-b2b7-8cb5-c689" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
       </categoryLinks>
     </entryLink>
+    <entryLink id="8dee-4c5f-2c4d-2a70" name="Veteran Squad" hidden="false" collective="false" import="false" targetId="a423-7dd8-3f1b-3e28" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="eeff-a19b-bdd9-ce01" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="625e-fd6c-d734-a81d" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="5dfc-a2eb-adb0-333f" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="fff5-e9e2-5ec7-0f4d" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="e3fb-e7f2-9c43-8b01" name="Outrider Squadron" hidden="false" collective="false" import="false" targetId="70eb-e4da-8b3f-f065" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="ddbe-203a-c6e0-596f" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="25b7-6c1e-5509-707d" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="d77e-9b9b-1efd-9c7a" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="a1be-c77a-2255-2f12" name="Spatha Attack Bike Squadron" hidden="false" collective="false" import="false" targetId="4d72-1cc1-8bee-aa88" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="8167-091e-ee76-7c98" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="de52-3b6b-fa9d-c56e" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="b5b7-1fdc-7e99-549d" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="db69-f215-4f38-99d9" name="Prosperine Sorcerer" hidden="false" collective="false" import="false" targetId="4ac6-96e2-e174-fae7" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="6365-562a-3175-30fa" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="64ba-ae5a-d8fb-2ca2" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="c91b-a391-e665-5854" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="f01e-877d-2bfd-f926" name="Terminator Saturnine Squad" hidden="false" collective="false" import="false" targetId="fb74-e427-ebe5-b644" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="4ca1-b02c-e2c7-5f09" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="6afb-bc4d-644f-834a" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="9429-a491-b30c-4dc4" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="d747-9e6f-9ec4-0dca" name="Castra Ferrum Dreadnought Talon" hidden="false" collective="false" import="false" targetId="daf7-b23b-5474-5836" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="b5b7-3410-a8e5-95a6" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="1b58-40fb-2638-7b8e" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="cea7-0256-5f9f-e275" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="f647-a397-fcaf-0f80" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry id="d3ad-275c-e22b-a28f" name="Ammitara Occult Intercession Cabal" hidden="false" collective="false" import="true" type="unit">
@@ -3164,6 +3256,40 @@
           </modifiers>
         </infoLink>
       </infoLinks>
+      <modifiers>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <categoryLinks>
         <categoryLink id="4f4b-14a1-2bc3-0dae" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
         <categoryLink id="280a-d3f2-d095-83c1" name="Legiones Astartes" hidden="false" targetId="11f2-472f-c1d1-9ae9" primary="false"/>
@@ -3568,6 +3694,24 @@
       <infoLinks>
         <infoLink id="1082-9f2c-235b-5cfd" name="Legiones Astartes (Thousand Sons)" hidden="false" targetId="2377-1d73-44bc-fee2" type="rule"/>
       </infoLinks>
+      <modifiers>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <categoryLinks>
         <categoryLink id="b5d7-81e8-c908-4d38" name="Dreadnought Unit Type" hidden="false" targetId="4280-4963-02b5-e31d" primary="false"/>
         <categoryLink id="051f-84da-a459-4760" name="Legiones Astartes" hidden="false" targetId="11f2-472f-c1d1-9ae9" primary="false"/>
@@ -3843,6 +3987,40 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="161b-2f2a-8616-9d4f" name="Magistus Amon" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="d75d-fcad-c8ca-0a77" type="max"/>
       </constraints>
@@ -4084,6 +4262,38 @@
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0fa2-d71c-9cdb-86cb" type="equalTo"/>
           </conditions>
         </modifier>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="a3eb-f7d1-c04f-1aff" type="max"/>
@@ -4273,6 +4483,40 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="dda2-bdd0-3ced-b427" name="Sekhmet Terminator Cabal" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <modifierGroups>
         <modifierGroup>
           <modifiers>
@@ -4585,6 +4829,40 @@
         <infoLink id="c95d-d4b5-33c9-b2a7" name="Chosen Warriors" hidden="false" targetId="13d1-9270-6539-08ed" type="rule"/>
         <infoLink id="bb41-1a39-e46f-158a" name="Legiones Astartes (Thousand Sons)" hidden="false" targetId="2377-1d73-44bc-fee2" type="rule"/>
       </infoLinks>
+      <modifiers>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <categoryLinks>
         <categoryLink id="55f4-4cab-9cec-c75d" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
         <categoryLink id="ae48-095c-6184-34bf" name="Legiones Astartes" hidden="false" targetId="11f2-472f-c1d1-9ae9" primary="false"/>
@@ -4934,6 +5212,22 @@
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0fa2-d71c-9cdb-86cb" type="equalTo"/>
           </conditions>
         </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6898-f9fe-d35a-e601" type="max"/>
@@ -5206,6 +5500,40 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="ca26-b6e2-0bef-85a5" name="Numerologist Cabal" publicationId="f743-7ff9-a2f3-01c7" page="6" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="eeb3-8dfb-9ebb-5eb0" type="max"/>
       </constraints>
@@ -5691,6 +6019,38 @@ Additionally, a unit that includes any models with this special rule may not be 
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="c6e8-86d2-05f6-e2d2" name="Legiones Astartes (Thousand Sons)" hidden="false" targetId="2377-1d73-44bc-fee2" type="rule"/>
@@ -5922,6 +6282,38 @@ Additionally, a unit that includes any models with this special rule may not be 
         <modifier type="set" value="true" field="hidden">
           <conditions>
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -6236,6 +6628,38 @@ Additionally, a unit that includes any models with this special rule may not be 
         <modifier type="set" value="true" field="hidden">
           <conditions>
             <condition type="lessThan" value="1" field="selections" scope="roster" childId="33ba-ed8c-8247-3ec0" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
           </conditions>
         </modifier>
       </modifiers>

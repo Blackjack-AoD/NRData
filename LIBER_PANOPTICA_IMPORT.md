@@ -383,7 +383,6 @@ Auxilia Breacher Tercio (Troops:) ; Auxilia Infantry Support Tercio (Troops:) ; 
 - Legion Land Raider Tartaros is a 250-point HQ (Damocles 150 + 100 upgrade).
 - Whispercutter isn't auto-offered as a transport (eligibility is by unit type, not name).
 - Gendor Skraivok's "Option 1 / Option 2" names come straight from the book.
-- An army whose Primary Detachment uses Scourge Pattern Cohorts may not take an Allied Detachment: this is in the rule text but not enforced.
 
 ## Audit against the Liber PDFs (December 2026)
 
@@ -412,3 +411,64 @@ Everything above was rechecked against Liber Centura v1.6, Liber Imperatus v1.2 
 
 - Army of Dark Compliance (Liber Imperatus page 194): a Traitor Primary Detachment mixing Legiones Astartes and Imperialis Militia units. Still to do: it needs its own catalogue(s) and force type.
 - Envoy of the Asur (Retainers Militant): there is no Asuryani faction in the data, so its faction condition can't be checked; it is shown without one.
+
+## Rite, doctrine and provenance mechanics (December 2026)
+
+Until now the Panoptica Rites of War, Cohort Doctrines and Provenances of War were rule text only, so a list could break them and still show as valid. They are now built the same way as the 2nd edition rites: extra slot choices are hidden root entries shown when the rite is taken, and requirements and bans are new categories with a minimum or maximum that a rite switches on. Each one shows as a named error in New Recruit and Muster, e.g. "Breacher Spearhead: the Warlord must be an Independent Character with a Boarding Shield".
+
+### Rites of War
+
+- **Breacher Spearhead**: Tactical Support Squads and Veteran Squads can buy Boarding Shields for the whole squad (+5 per model, gives Heavy). Veteran Squads can be Troops and must then take the shields. The Warlord must be an Independent Character with a Boarding Shield. No jump packs, jet packs, bikes, jetbikes or Spatha. More Heavy Infantry units than not. No Fortifications.
+- **Tactica Obliqua**: two Tactical Squads of 20 models as Compulsory Troops, at least one Assault or Despoiler Squad, at least one Heavy Support Squad.
+- **Storm-Lance Tumen**: Outriders and Spatha Attack Bikes as Troops. The Warlord must have a Spatha Combat Bike. No Dreadnoughts, Automata or Fortifications. Vehicles get the Non-Flying category so the Fast/Skimmer bans work.
+- **The Iron Without**: Heavy Support Squads as non-compulsory Troops; the Warlord must be a Warsmith, Siege Breaker or Dantioch; Fast Attack max 1.
+- **Bolt From Blue Skies**: Outriders and Sky-Hunters as Troops (at least 2); Independent Characters must have a bike; no Heavy Support or Lords of War with Move under 16.
+- **The Gates of Hel**: Iron Revenants as Troops (at least 2), Thallax as non-compulsory Troops; the Warlord must have the Keys of Hel or be Lord Crius; no Ferrus Manus, allies or Fortifications.
+- **The Red Marked**: Red-Marked Squads as Troops; Brothers in Censure upgrade (+10) for the Ultramarines Independent Characters; the Warlord must be Aeonid Thiel; no Roboute Guilliman, no allies.
+- **Rukal Breacher Battalion**: Rukal Breacher Squads as Troops; must include a Dark Emissary; more Heavy units than not.
+- The nine 3rd edition draft rites (Atramentar Hunt, Exalted Conclave, Medusan Vanguard, Spearhead Phalanx, Sons of Bodt, Immolation Covenant, Primus Demi-Company, Prosperine Convocation, Supremacy Cadre) have their Troops choices, requirements and slot limits. Exalted Conclave and Supremacy Cadre are Traitor only.
+
+### Changes to existing rites, doctrines and provenances
+
+- **Angel's Wrath**: a Caestus Assault Ram can be taken as a Dedicated Transport wherever a Land Raider Proteus Carrier can.
+- **Pride of the Legion**: Assault Veteran Squads as Troops (and Compulsory Troops), Saturnine Terminator Squads as Heavy Support.
+- **Fury of the Ancients**: Castra Ferrum Dreadnought Talons as Troops (and Compulsory Troops), Contemptor-Cortus Talons as Troops.
+- **Sky-Hunter Phalanx**: rule text only (Sky-Seekers lose Support Squad).
+- **Iron Pattern Cohort**: Enginseer Adepts gain Line; Triaros Armoured Conveyor as a Dedicated Transport for Enginseer Auxilia Sections.
+- **Siege Pattern Cohorts**: Termite Assault Drill wherever an Aurox can be taken, Hades Breaching Drill wherever a Dracosan can.
+- **Armoury of Old Night**: Carnodon Volkite Culverin turret and Volkite Caliver sponsons; Hellhound Chem Cannon (+10).
+- **Cyber-Augmetics**: Enginseer Adepts gain Line.
+- **Debased Rabble / Tainted Flesh**: Force Commander can swap a Power Weapon for a Tainted Blade, Axe or Maul (+5 over the power weapon). Tainted Flesh also removes the 0-1 on Mutated Spawn.
+- **Kinfolk Helots**: Infantry Characters can take a Power Pack with up to two of Circular Stone Saw (+5), Gem Extractor (+10), Kinfolk Arc Welder (+15) and Stone Burner (+10). Profiles from Liber Imperatus page 301.
+- **Ogryn Conscripts**: Ogryn Beastmasters as Fast Attack.
+- **Survivors of the Dark Age**: any optional Pintle Mounted Heavy Stubber can be a Pintle Mounted Twin-linked Bolter instead.
+- Every one of these also has its Panoptica text added to the rite, doctrine or provenance, and all of it is hidden unless the Liber Panoptica Units toggle is on.
+
+### Cohort Doctrines and Provenances of War
+
+- Apostle: Possessed Auxilia as Troops, Mutated Spawn as Fast Attack, at most one Armoured Tercio and one Artillery Tercio.
+- Linebreaker: Furibundus and Extremis as Troops; no Armoured Tercios, Praetorians or Macharius; no Fortifications.
+- Pioneer: Infantry Support Tercio as Compulsory Troops, Aethon as non-compulsory Troops, no Fortifications.
+- Scourge: Hellhounds as non-compulsory Troops; no allies; no Fortifications.
+- Steel Fury: Macharius as Elites; the Warlord must be a Lord of War. Solar Auxilia Lords of War get a Warlord option in a Steel Fury detachment, and the Super-Heavy Armoured Legate trait is added.
+- Valkyria: Aello as Heavy Support; Arvus wherever an Aurox can be taken; Kelaino or Aello wherever a Chimera can.
+- Echoes of Lost Glory: the Warlord must have the Cohort Doctrines rule.
+- Acolytes of the Saviour Emperor: no Discipline Masters. Ratling Enclave: Ratling Squads as Troops. Trailblazers: Reconnaissance Squads as Troops.
+
+### Warlords
+
+52 Panoptica characters had no Warlord option, so any rite or army that needed them as Warlord could never be valid (Traders Militant armies had no possible Warlord at all). Fixed for the named Legion characters (Lord Crius, Aeonid Thiel, Luther and the rest), the new Legion Centurions and Praetor, the Custodian Shield Captains and Host-Master, Sikari Dar, Ireton Masade and the Battle Psyker, the Rogue Trader Militant, the Ascendant Rogue Psyker and Astropath, and the Mechanicum Magos Prime, Skitarii and named characters.
+
+New Warlord Traits: Solar Auxilia (Void Master, Co-ordinated Devastation, Bitter Blood) for Solar Auxilia Warlords, and Legiones Skitarii (Full Frame Rebuild, Uplink Override, Encoded Hate) for a Skitarii Centurius, Sicarian Clademaster or Battle-Pilgrym Marshal.
+
+### Solar Auxilia Armoured Marshals
+
+Ordnance Corps (+50, or +75 on the Praetor Launcher), Armoured Fist (+50) and Dictatii (+75 on Macharius and Praetorian, +100 on super-heavies, one per army) are upgrades on the units the book lists, with their rules and wargear.
+
+### Still text only
+
+- Deployment and in-game rules (e.g. Storm-Lance embarked units, Valkyria embarked infantry, Steel Fury's "more vehicles than not").
+- "Lord of War in place of a Primarch" (Steel Fury) and Primus Demi-Company's Optae (no Optae entry in the data).
+- Echoes of Lost Glory: only Ireton Masade has the Cohort Doctrines rule in the data, so he is the only Warlord who passes.
+- Sons of Bodt's Artillery ban applies to the whole army, not only the detachment.
+- Doctrine and provenance weapon swaps not yet wired in: Apostle (Anathemata, Corrupted, Tainted weapons), Echoes (Heavy Void Armour, needle weapons), Legion-Sworn (Bolter and Bolt Pistol swaps), Scourge (Toxiferran Flamer, Rad Grenades, Phosphex, Chem Destroyer), Armoury of Old Night Relic Arms for Mounted Command Cadres, Mark of the Aeldari, Mining Colony, Ratling, Trailblazers, Voidborne and Knight World options. Missing from the data entirely: Chem Destroyer, Lasblaster, the Anathemata discipline.
