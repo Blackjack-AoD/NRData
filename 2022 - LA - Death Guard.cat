@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="d228-55e8-b58c-1b77" name="LA -  XIV: Death Guard" revision="55" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="d228-55e8-b58c-1b77" name="LA -  XIV: Death Guard" revision="56" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue">
   <entryLinks>
     <entryLink id="fb89-32c1-bdc5-2e3d" name="Mortarion" hidden="false" collective="false" import="false" targetId="7427-bdfa-c359-ebb8" type="selectionEntry">
       <modifiers>
@@ -3155,9 +3155,108 @@
         <categoryLink id="be16-bf1b-c36f-8022" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
       </categoryLinks>
     </entryLink>
+    <entryLink id="7dfd-8e40-25b7-a2a8" name="Outrider Squadron" hidden="false" collective="false" import="false" targetId="70eb-e4da-8b3f-f065" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="daa0-3586-7427-58db" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="1d2b-6f8d-df2d-4b59" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="4313-be78-5bee-441e" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="39f0-8e08-b1b0-0765" name="Spatha Attack Bike Squadron" hidden="false" collective="false" import="false" targetId="4d72-1cc1-8bee-aa88" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="fea1-4ad2-7355-1a26" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="ec78-9cf9-772b-e85e" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="ece5-c2c7-b2b0-ad9b" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="7c46-d776-f2ff-7da2" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="d0cf-371e-1ada-327e" name="Terminator Saturnine Squad" hidden="false" collective="false" import="false" targetId="fb74-e427-ebe5-b644" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="4ca1-b02c-e2c7-5f09" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="fb47-6e2a-8314-9cd2" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="7b6b-f134-5c36-67dd" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="f5a7-d507-5fdb-c7a5" name="Castra Ferrum Dreadnought Talon" hidden="false" collective="false" import="false" targetId="daf7-b23b-5474-5836" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="b5b7-3410-a8e5-95a6" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="8134-e176-205d-3b06" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="3a2c-5362-f5f2-49c3" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="a8fe-416a-b682-3d44" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry id="e830-3788-1a0d-0c02" name="Calas Typhon" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="4d78-9648-8e21-ec44" type="max"/>
       </constraints>
@@ -3373,6 +3472,24 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="7427-bdfa-c359-ebb8" name="Mortarion" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="031f-3c06-53e7-0ee3" type="max"/>
       </constraints>
@@ -4049,6 +4166,40 @@ If this option is used then Mortarion is removed from the battlefield, leaving a
         <infoLink id="e506-3257-a236-b033" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
         <infoLink id="05c4-1c08-0950-b643" name="Shrouded in Death" hidden="false" targetId="2a8e-65b7-11c5-f84a" type="rule"/>
       </infoLinks>
+      <modifiers>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <categoryLinks>
         <categoryLink id="ca31-c0b0-1723-d85a" name="Heavy Sub-type" hidden="false" targetId="9231-183c-b97b-63f9" primary="false"/>
         <categoryLink id="4b86-b5c5-f3e9-3f35" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -4376,6 +4527,40 @@ If this option is used then Mortarion is removed from the battlefield, leaving a
       </costs>
     </selectionEntry>
     <selectionEntry id="56d5-bad2-14e6-2277" name="Crysos Morturg" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="f47c-aed4-2beb-6417" type="max"/>
       </constraints>
@@ -4559,6 +4744,38 @@ If this option is used then Mortarion is removed from the battlefield, leaving a
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f9c0-0c5a-3e24-58c7" type="equalTo"/>
           </conditions>
         </modifier>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="8ecc-5681-8f65-1628" type="max"/>
@@ -4725,6 +4942,40 @@ If this option is used then Mortarion is removed from the battlefield, leaving a
         </infoLink>
         <infoLink id="0325-99f5-52bf-4a56" name="Chosen Warriors" hidden="false" targetId="13d1-9270-6539-08ed" type="rule"/>
       </infoLinks>
+      <modifiers>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <categoryLinks>
         <categoryLink id="d4f9-501e-a4fa-3f6f" name="Legiones Astartes" hidden="false" targetId="11f2-472f-c1d1-9ae9" primary="false"/>
         <categoryLink id="63ee-4b93-4160-2bd7" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -4919,6 +5170,38 @@ If this option is used then Mortarion is removed from the battlefield, leaving a
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <infoLinks>
         <infoLink id="d97d-709b-d906-d063" name="Legiones Astartes (Death Guard)" hidden="false" targetId="48a9-493f-e255-5070" type="rule"/>
@@ -5032,6 +5315,38 @@ If this option is used then Mortarion is removed from the battlefield, leaving a
         <modifier type="set" value="true" field="hidden">
           <conditions>
             <condition type="equalTo" value="0" field="selections" scope="roster" childId="0e39-7cbd-70d5-8c09" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="323b-87b3-4132-aeee" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="07b0-62a1-a86f-3724" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" value="ebd0-c691-79a7-fd40" field="category">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="add" value="e4a3-349f-025a-a63b" field="category">
+          <conditions>
+            <condition type="notInstanceOf" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="self" childId="9231-183c-b97b-63f9" shared="true" includeChildSelections="true" includeChildForces="false"/>
           </conditions>
         </modifier>
       </modifiers>
