@@ -76577,6 +76577,7 @@ If the Psychic check is successful then until that Shooting Attack is resolved, 
         <categoryLink targetId="36c3-e85e-97cc-c503" name="Unit:" primary="false" id="24aa-d110-4ba1-8948"/>
         <categoryLink targetId="4f85-eb33-30c9-8f51" primary="true" id="7187-de22-4f74-90b0" name="HQ:"/>
         <categoryLink name="Compulsory HQ:" hidden="false" id="c07f-3ae8-9962-5000" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+        <categoryLink id="8a30-70fe-0ac5-5026" name="Primus Demi-Company: the Detachment must include an Optae" hidden="false" targetId="bcdd-5da1-957f-4c0b" primary="false"/>
       </categoryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>

@@ -1996,6 +1996,18 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="cb19-ecb2-722e-b26e" includeChildSelections="true" includeChildForces="false"/>
       </constraints>
     </categoryEntry>
+    <categoryEntry id="bcdd-5da1-957f-4c0b" name="Primus Demi-Company: the Detachment must include an Optae" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="3989-3890-c7cd-e65b">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="9cd6-016f-7287-8652" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="3989-3890-c7cd-e65b" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
   </categoryEntries>
   <forceEntries>
     <forceEntry id="d926-652f-8436-30ce" name="1. Crusade Force Organisation Chart" hidden="false">
@@ -2477,6 +2489,7 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
         <categoryLink id="bc5c-ec06-83dd-b5e6" name="Steel Fury Pattern Cohorts: the Warlord must be a Lord of War" hidden="false" targetId="7269-9ffc-9206-9917" primary="false"/>
         <categoryLink id="a2df-605f-a44d-8c23" name="Echoes of Lost Glory: the Warlord must have the Cohort Doctrines special rule" hidden="false" targetId="ddf8-df60-4715-c313" primary="false"/>
         <categoryLink id="002d-3b40-7ce9-4c93" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false" targetId="e85e-3d96-7a04-a626" primary="false"/>
+        <categoryLink id="59aa-4bef-6d87-737a" name="Primus Demi-Company: the Detachment must include an Optae" hidden="false" targetId="bcdd-5da1-957f-4c0b" primary="false"/>
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="forces" scope="roster" shared="true" id="f3d1-165c-4e16-e5fc"/>
@@ -2821,6 +2834,7 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
         <categoryLink id="00b4-589a-0a8e-e1d6" name="Steel Fury Pattern Cohorts: the Warlord must be a Lord of War" hidden="false" targetId="7269-9ffc-9206-9917" primary="false"/>
         <categoryLink id="0f9f-4d0e-0769-64b4" name="Echoes of Lost Glory: the Warlord must have the Cohort Doctrines special rule" hidden="false" targetId="ddf8-df60-4715-c313" primary="false"/>
         <categoryLink id="be00-39c3-6b54-abe0" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false" targetId="e85e-3d96-7a04-a626" primary="false"/>
+        <categoryLink id="3fed-7617-3ee6-bde0" name="Primus Demi-Company: the Detachment must include an Optae" hidden="false" targetId="bcdd-5da1-957f-4c0b" primary="false"/>
       </categoryLinks>
     </forceEntry>
     <forceEntry id="5430-5be1-1613-be44" name="ZM 1. Mortalis Assault Force Organisation Chart" hidden="false">
@@ -3201,6 +3215,7 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
         <categoryLink id="572d-5274-4416-3b46" name="Steel Fury Pattern Cohorts: the Warlord must be a Lord of War" hidden="false" targetId="7269-9ffc-9206-9917" primary="false"/>
         <categoryLink id="0145-8b2a-3018-edb8" name="Echoes of Lost Glory: the Warlord must have the Cohort Doctrines special rule" hidden="false" targetId="ddf8-df60-4715-c313" primary="false"/>
         <categoryLink id="9040-2430-2558-b37b" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false" targetId="e85e-3d96-7a04-a626" primary="false"/>
+        <categoryLink id="b973-800f-a56c-5d05" name="Primus Demi-Company: the Detachment must include an Optae" hidden="false" targetId="bcdd-5da1-957f-4c0b" primary="false"/>
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="forces" scope="roster" shared="true" id="ce4d-7e2a-4698-b234"/>

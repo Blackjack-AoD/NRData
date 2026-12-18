@@ -426,7 +426,7 @@ Until now the Panoptica Rites of War, Cohort Doctrines and Provenances of War we
 - **The Gates of Hel**: Iron Revenants as Troops (at least 2), Thallax as non-compulsory Troops; the Warlord must have the Keys of Hel or be Lord Crius; no Ferrus Manus, allies or Fortifications.
 - **The Red Marked**: Red-Marked Squads as Troops; Brothers in Censure upgrade (+10) for the Ultramarines Independent Characters; the Warlord must be Aeonid Thiel; no Roboute Guilliman, no allies.
 - **Rukal Breacher Battalion**: Rukal Breacher Squads as Troops; must include a Dark Emissary; more Heavy units than not.
-- The nine 3rd edition draft rites (Atramentar Hunt, Exalted Conclave, Medusan Vanguard, Spearhead Phalanx, Sons of Bodt, Immolation Covenant, Primus Demi-Company, Prosperine Convocation, Supremacy Cadre) have their Troops choices, requirements and slot limits. Exalted Conclave and Supremacy Cadre are Traitor only.
+- The nine 3rd edition draft rites (Atramentar Hunt, Exalted Conclave, Medusan Vanguard, Spearhead Phalanx, Sons of Bodt, Immolation Covenant, Primus Demi-Company, Prosperine Convocation, Supremacy Cadre) have their Troops choices, requirements and slot limits (Primus Demi-Company must include an Optae). Exalted Conclave and Supremacy Cadre are Traitor only.
 
 ### Changes to existing rites, doctrines and provenances
 
@@ -457,7 +457,7 @@ Until now the Panoptica Rites of War, Cohort Doctrines and Provenances of War we
 
 ### Warlords
 
-52 Panoptica characters had no Warlord option, so any rite or army that needed them as Warlord could never be valid (Traders Militant armies had no possible Warlord at all). Fixed for the named Legion characters (Lord Crius, Aeonid Thiel, Luther and the rest), the new Legion Centurions and Praetor, the Custodian Shield Captains and Host-Master, Sikari Dar, Ireton Masade and the Battle Psyker, the Rogue Trader Militant, the Ascendant Rogue Psyker and Astropath, and the Mechanicum Magos Prime, Skitarii and named characters.
+52 Panoptica characters had no Warlord option, so any rite or army that needed them as Warlord could never be valid (Traders Militant armies had no possible Warlord at all). Fixed for the named Legion characters (Lord Crius, Aeonid Thiel, Luther and the rest), the new Legion Centurions and Praetor, the Custodian Shield Captains and Host-Master, Sikari Dar, Ireton Masade and the Battle Psyker, the Rogue Trader Militant, the Ascendant Rogue Psyker and Astropath, and the Mechanicum Magos Prime, Skitarii and named characters. The Imperialis Militia Mounted Command Cadre can also be the Warlord.
 
 New Warlord Traits: Solar Auxilia (Void Master, Co-ordinated Devastation, Bitter Blood) for Solar Auxilia Warlords, and Legiones Skitarii (Full Frame Rebuild, Uplink Override, Encoded Hate) for a Skitarii Centurius, Sicarian Clademaster or Battle-Pilgrym Marshal.
 
@@ -468,7 +468,7 @@ Ordnance Corps (+50, or +75 on the Praetor Launcher), Armoured Fist (+50) and Di
 ### Still text only
 
 - Deployment and in-game rules (e.g. Storm-Lance embarked units, Valkyria embarked infantry, Steel Fury's "more vehicles than not").
-- "Lord of War in place of a Primarch" (Steel Fury) and Primus Demi-Company's Optae (no Optae entry in the data).
+- "Lord of War in place of a Primarch" (Steel Fury).
 - Echoes of Lost Glory: only Ireton Masade has the Cohort Doctrines rule in the data, so he is the only Warlord who passes.
 - Sons of Bodt's Artillery ban applies to the whole army, not only the detachment.
 - Doctrine and provenance weapon swaps not yet wired in: Apostle (Anathemata, Corrupted, Tainted weapons), Echoes (Heavy Void Armour, needle weapons), Legion-Sworn (Bolter and Bolt Pistol swaps), Scourge (Toxiferran Flamer, Rad Grenades, Phosphex, Chem Destroyer), Armoury of Old Night Relic Arms for Mounted Command Cadres, Mark of the Aeldari, Mining Colony, Ratling, Trailblazers, Voidborne and Knight World options. Missing from the data entirely: Chem Destroyer, Lasblaster, the Anathemata discipline.

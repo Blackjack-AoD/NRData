@@ -14580,6 +14580,13 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="28c7-e7a7-1421-f20f" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="eec9-f4a6-5501-d1b4"/>
+          </constraints>
+        </entryLink><entryLink id="ef8c-9d95-b008-2a03" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="088d-527f-114b-afd4" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="17"/>
       </costs>
