@@ -472,3 +472,34 @@ Ordnance Corps (+50, or +75 on the Praetor Launcher), Armoured Fist (+50) and Di
 - Echoes of Lost Glory: only Ireton Masade has the Cohort Doctrines rule in the data, so he is the only Warlord who passes.
 - Sons of Bodt's Artillery ban applies to the whole army, not only the detachment.
 - Doctrine and provenance weapon swaps not yet wired in: Apostle (Anathemata, Corrupted, Tainted weapons), Echoes (Heavy Void Armour, needle weapons), Legion-Sworn (Bolter and Bolt Pistol swaps), Scourge (Toxiferran Flamer, Rad Grenades, Phosphex, Chem Destroyer), Armoury of Old Night Relic Arms for Mounted Command Cadres, Mark of the Aeldari, Mining Colony, Ratling, Trailblazers, Voidborne and Knight World options. Missing from the data entirely: Chem Destroyer, Lasblaster, the Anathemata discipline.
+
+## Doctrine and provenance options (December 2026, second pass)
+
+How the swaps work: where a weapon is the default in an option list, the new weapon is added to that list. Where a model carries the weapon as fixed wargear, the new weapon is added as an option on the model, and once it is taken the old weapon is limited to 0, so New Recruit flags it until you untick it. Everything is hidden unless the doctrine or provenance is taken and the Liber Panoptica Units toggle is on.
+
+### Cohort Doctrines
+- **Apostle**: Characters can exchange a Power Weapon for a Tainted Blade, Axe or Maul (+5). Units made only of Infantry, Cavalry, Dreadnought or Mechanised models can take the Corrupted Sub-type (+25 per unit, also removes Close-Order). Auxilia Battle Psykers can take the Anathemata discipline.
+- **Echoes of Lost Glory**: Heavy Void Armour for the whole unit (+30, Infantry units without Monstrous); Blast Pistol to Needle Pistol (free); Heavy Bolter to Needle Cannon (+5) or Volkite Culverin (+10); Volkite Charger to Assault Needler (+2, Infantry); Rotor Cannon to Needle Cannon (+10). Sponson pairs are swapped as pairs at double cost. The Legate Marshal now counts as having the Cohort Doctrines rule for the Warlord limitation.
+- **Legion-Sworn**: Lasrifle to Bolter (free), Laspistol to Bolt Pistol (+2).
+- **Scourge**: Flamer or Heavy Flamer to Toxiferran Flamer (free), Rad Grenades for Characters (+10), Phosphex Canister Shot for Rapier Carriers with Quad Launchers (+20), Chem Destroyer for the Malcador Infernus (+25; profile from Liber Imperatus).
+- **Steel Fury**: a Lord of War slot replaces the Primarch slot on the Crusade chart and must be filled; more Vehicle units than non-Vehicle units (dedicated transports count); the Warlord must take Super-Heavy Armoured Legate, which makes the Dictatii upgrade free.
+
+### Provenances of War
+- **Armoury of Old Night**: Relic Arms now also offered to Mounted Command Cadres.
+- **Mark of the Aeldari**: Lasgun to Lasblaster (free; new profile 24", S3, AP5, Assault 3) for Infantry Squads, Grenadiers and Command Cadres; Shuriken Catapults (+20 per unit) and Shuriken Pistols (+10 per unit) for Grenadiers and Command Cadres; Force Commander Laspistol to Shuriken Pistol (free) or Fusion Pistol (+10); Frag Grenades to Plasma Grenades (free).
+- **Mining Colony**: Hades Breaching Drill or Goliath as Dedicated Transport for Grenadiers and Command Cadres; up to two Heavy Rock Saws, Drills or Cutters for Infantry units; Heavy Stubber to Seismic Cannon (+10) or Mining Laser (+15); Lascannon to Heavy Seismic Cannon or Heavy Mining Laser (free).
+- **Ratling Enclave**: Force Commander may take a Longlas or Sniper Rifle (+10).
+- **Trailblazers**: Reconnaissance Squads gain Line; Grenadiers and Command Cadres can swap Lasguns for a Longlas or Sniper Rifle (+10 per model).
+- **Voidborne Raiders**: Infantry models gain Heavy and lose Light; Boarding Shield for the Force Commander (free) and other Infantry Characters (+5); Boarding Shields for Grenadiers and Command Cadres (+25 per unit); Combat Shields for Infantry Squads (+20 per unit).
+- **Knight World**: one Armiger Helverin or Warglaive Talon as Heavy Support; the army must include a unit with the Knight Sub-type.
+
+### Fixes from rechecking with an XML parser
+- Caestus Assault Ram (Angel's Wrath) was only added to transports in the main Legiones Astartes file; 48 Dedicated Transport lists in the Legion files were missed and now have it.
+- Survivors of the Dark Age: five more pintle weapon lists now offer the Twin-linked Bolter.
+- Sons of Bodt: the Artillery ban was already limited to its own detachment, but no Heavy Support unit in the World Eaters list has the Artillery Sub-type (Rapier and Tarantula batteries are Elites and Troops here), so the ban has nothing to apply to.
+
+### Still text only
+- Per-unit swaps (Shuriken Catapults and Pistols, Heavy Void Armour, Boarding and Combat Shields) add the new wargear to the unit but leave the old wargear listed.
+- "All models in the unit must swap the same way" (Echoes) is not enforced.
+- Survivors' swap only covers optional pintle stubbers, not ones fitted as standard. The Mounted Force Commander is not excluded from the free Voidborne Boarding Shield.
+- Provenance combinations that are not allowed (e.g. Knight World with Kinfolk Helots) are not checked.

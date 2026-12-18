@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="c247-da79-1654-d39e" name="Mechanicum" revision="65" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue" publicationId="3886-76e5-438f-159f">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="c247-da79-1654-d39e" name="Mechanicum" revision="66" battleScribeVersion="2.03" library="false" gameSystemId="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" gameSystemRevision="1" type="catalogue" publicationId="3886-76e5-438f-159f">
   <entryLinks>
     <entryLink id="29c6-0ec7-0162-e817" name="Mechanicum" hidden="false" collective="false" import="false" targetId="ddf5-d792-3146-6e9a" type="selectionEntry">
       <modifiers>
@@ -5680,6 +5680,7 @@ At the beginning of each of the controlling player’s Shooting phases for the r
       </infoLinks>
       <categoryLinks>
         <categoryLink targetId="437f-7773-a0d0-6061" id="5041-362e-f936-5d12" primary="false" name="Knight Sub-type"/>
+        <categoryLink id="5373-152b-bd90-4697" name="Knight World: Knight unit" hidden="false" targetId="7adf-4bf6-db5e-1566" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="2f78-69c3-fd78-43f2" name="Arm Mounted Twin-Linked Heavy Conversion Beam Cannon" hidden="false" collective="false" import="true" defaultSelectionEntryId="8183-c411-6b59-3742">
@@ -5756,6 +5757,7 @@ At the beginning of each of the controlling player’s Shooting phases for the r
       </infoLinks>
       <categoryLinks>
         <categoryLink targetId="437f-7773-a0d0-6061" id="1ad-da8c-3dfe-a913" primary="false" name="Knight Sub-type"/>
+        <categoryLink id="ef2e-edd8-906d-3486" name="Knight World: Knight unit" hidden="false" targetId="7adf-4bf6-db5e-1566" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="dad2-d4d4-fca4-2b1b" name="Arm Mounted Atrapos Phasecutter" publicationId="bde1-6db1-163b-3b76" hidden="false" collective="false" import="true" type="upgrade">
@@ -5848,6 +5850,7 @@ At the beginning of each of the controlling player’s Shooting phases for the r
       </infoLinks>
       <categoryLinks>
         <categoryLink targetId="437f-7773-a0d0-6061" id="8ba9-2db0-618a-bb3d" primary="false" name="Knight Sub-type"/>
+        <categoryLink id="488b-ccf2-a13a-7491" name="Knight World: Knight unit" hidden="false" targetId="7adf-4bf6-db5e-1566" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="fea6-d32c-554d-b5a3" name="Arm Mounted Volkite Chieorovile" publicationId="bde1-6db1-163b-3b76" page="119" hidden="false" collective="false" import="true" type="upgrade">
@@ -5936,6 +5939,7 @@ At the beginning of each of the controlling player’s Shooting phases for the r
       </infoLinks>
       <categoryLinks>
         <categoryLink targetId="437f-7773-a0d0-6061" id="4205-c980-a86d-7c8d" primary="false" name="Knight Sub-type"/>
+        <categoryLink id="feff-5274-1755-d506" name="Knight World: Knight unit" hidden="false" targetId="7adf-4bf6-db5e-1566" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="2862-f27b-74c7-3c4a" name="Arm Mounted Lightning Cannon" publicationId="bde1-6db1-163b-3b76" page="113" hidden="false" collective="false" import="true" type="upgrade">

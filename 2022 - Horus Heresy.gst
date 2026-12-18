@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" name="BlackJack AoD" revision="23" battleScribeVersion="2.03" type="gameSystem">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="a49d8df0-ca8f-4710-ab3f-756f9f8967e8" name="BlackJack AoD" revision="24" battleScribeVersion="2.03" type="gameSystem">
   <publications>
     <publication name="Github" hidden="false" id="4ccbb79d-4a99-4828-af69-e600b4c38743" publisherUrl="https://github.com/Blackjack-AoD/NRData" shortName="Blackjack-AoD/NRData"/>
     <publication id="e77a-823a-da94-16b9" name="Warhammer: The Horus Heresy - Age of Darkness Rulebook" shortName="Main Rules" publicationDate="June 2022"/>
@@ -2008,6 +2008,56 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
         <constraint type="min" value="0" field="selections" scope="force" shared="true" id="3989-3890-c7cd-e65b" includeChildSelections="true" includeChildForces="false"/>
       </constraints>
     </categoryEntry>
+    <categoryEntry id="be99-0455-bb23-eef9" name="Steel Fury Pattern Cohorts: more units with the Vehicle Unit Type than without" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="a239-2a57-61cd-b82a">
+          <conditions>
+            <condition type="greaterThan" value="0" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="increment" value="1" field="a239-2a57-61cd-b82a">
+          <repeats>
+            <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="157f-c8ae-7e7f-fa8a" repeats="1" roundUp="false"/>
+          </repeats>
+          <conditions>
+            <condition type="greaterThan" value="0" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="a239-2a57-61cd-b82a" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="157f-c8ae-7e7f-fa8a" name="Steel Fury Pattern Cohorts: unit without the Vehicle Unit Type" hidden="false"/>
+    <categoryEntry id="e923-e5cc-2118-bec7" name="Steel Fury Pattern Cohorts: the Warlord must use the Super-Heavy Armoured Legate Warlord Trait" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="7c4b-bf9b-ff1f-0e3d">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="7c4b-bf9b-ff1f-0e3d" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="2176-b428-eb1b-0234" name="Knight World: a single Armiger Helverin or Warglaive Talon as Heavy Support" hidden="false">
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="force" shared="true" id="eb01-3e21-212a-7d06" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry id="7adf-4bf6-db5e-1566" name="Knight World: the army must include a unit with the Knight Sub-type" hidden="false">
+      <modifiers>
+        <modifier type="set" value="1" field="4a6b-3994-d076-edbc">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="roster" childId="2a10-a33b-00bf-e22a" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="roster" shared="true" id="4a6b-3994-d076-edbc" includeChildSelections="true" includeChildForces="true"/>
+      </constraints>
+    </categoryEntry>
   </categoryEntries>
   <forceEntries>
     <forceEntry id="d926-652f-8436-30ce" name="1. Crusade Force Organisation Chart" hidden="false">
@@ -2371,6 +2421,11 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
                 </conditionGroup>
               </conditionGroups>
             </modifier>
+            <modifier type="set" value="0" field="3210-baff-f554-8019">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="3210-baff-f554-8019" type="max"/>
@@ -2490,6 +2545,33 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
         <categoryLink id="a2df-605f-a44d-8c23" name="Echoes of Lost Glory: the Warlord must have the Cohort Doctrines special rule" hidden="false" targetId="ddf8-df60-4715-c313" primary="false"/>
         <categoryLink id="002d-3b40-7ce9-4c93" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false" targetId="e85e-3d96-7a04-a626" primary="false"/>
         <categoryLink id="59aa-4bef-6d87-737a" name="Primus Demi-Company: the Detachment must include an Optae" hidden="false" targetId="bcdd-5da1-957f-4c0b" primary="false"/>
+        <categoryLink id="73e7-18f1-3a04-b81f" name="Steel Fury Pattern Cohorts: more units with the Vehicle Unit Type than without" hidden="false" targetId="be99-0455-bb23-eef9" primary="false"/>
+        <categoryLink id="c358-1e30-fa5e-224e" name="Steel Fury Pattern Cohorts: the Warlord must use the Super-Heavy Armoured Legate Warlord Trait" hidden="false" targetId="e923-e5cc-2118-bec7" primary="false"/>
+        <categoryLink id="0c27-30b5-46c0-b675" name="Lords of War: (Steel Fury Pattern Cohorts, in place of the Primarch)" hidden="true" targetId="c658-dc6b-727b-c488" primary="false">
+          <modifiers>
+            <modifier type="set" value="false" field="hidden">
+              <conditions>
+                <condition type="greaterThan" value="0" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="1" field="7ec2-7a35-e781-59df">
+              <conditions>
+                <condition type="greaterThan" value="0" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" value="1" field="4bcf-cd25-0f39-c7b7">
+              <conditions>
+                <condition type="greaterThan" value="0" field="selections" scope="force" childId="b335-dc39-3eef-6217" shared="true" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="0" field="selections" scope="force" shared="true" id="7ec2-7a35-e781-59df" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="min" value="0" field="selections" scope="force" shared="true" id="4bcf-cd25-0f39-c7b7" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink id="b6af-7ecc-e8cd-91a1" name="Knight World: a single Armiger Helverin or Warglaive Talon as Heavy Support" hidden="false" targetId="2176-b428-eb1b-0234" primary="false"/>
+        <categoryLink id="1aa5-123e-efdd-233a" name="Knight World: the army must include a unit with the Knight Sub-type" hidden="false" targetId="7adf-4bf6-db5e-1566" primary="false"/>
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="forces" scope="roster" shared="true" id="f3d1-165c-4e16-e5fc"/>
@@ -2835,6 +2917,10 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
         <categoryLink id="0f9f-4d0e-0769-64b4" name="Echoes of Lost Glory: the Warlord must have the Cohort Doctrines special rule" hidden="false" targetId="ddf8-df60-4715-c313" primary="false"/>
         <categoryLink id="be00-39c3-6b54-abe0" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false" targetId="e85e-3d96-7a04-a626" primary="false"/>
         <categoryLink id="3fed-7617-3ee6-bde0" name="Primus Demi-Company: the Detachment must include an Optae" hidden="false" targetId="bcdd-5da1-957f-4c0b" primary="false"/>
+        <categoryLink id="dd21-3c1c-b4af-91f6" name="Steel Fury Pattern Cohorts: more units with the Vehicle Unit Type than without" hidden="false" targetId="be99-0455-bb23-eef9" primary="false"/>
+        <categoryLink id="68ba-5187-d2d9-428e" name="Steel Fury Pattern Cohorts: the Warlord must use the Super-Heavy Armoured Legate Warlord Trait" hidden="false" targetId="e923-e5cc-2118-bec7" primary="false"/>
+        <categoryLink id="e904-58cb-614c-111f" name="Knight World: a single Armiger Helverin or Warglaive Talon as Heavy Support" hidden="false" targetId="2176-b428-eb1b-0234" primary="false"/>
+        <categoryLink id="fd73-c19f-e0ea-595b" name="Knight World: the army must include a unit with the Knight Sub-type" hidden="false" targetId="7adf-4bf6-db5e-1566" primary="false"/>
       </categoryLinks>
     </forceEntry>
     <forceEntry id="5430-5be1-1613-be44" name="ZM 1. Mortalis Assault Force Organisation Chart" hidden="false">
@@ -3216,6 +3302,10 @@ If that test is failed, the unit suffers one Wound, allocated by the controlling
         <categoryLink id="0145-8b2a-3018-edb8" name="Echoes of Lost Glory: the Warlord must have the Cohort Doctrines special rule" hidden="false" targetId="ddf8-df60-4715-c313" primary="false"/>
         <categoryLink id="9040-2430-2558-b37b" name="Acolytes of the Saviour Emperor: Imperialis Militia Discipline Master Cadres" hidden="false" targetId="e85e-3d96-7a04-a626" primary="false"/>
         <categoryLink id="b973-800f-a56c-5d05" name="Primus Demi-Company: the Detachment must include an Optae" hidden="false" targetId="bcdd-5da1-957f-4c0b" primary="false"/>
+        <categoryLink id="0498-bbe8-0e0c-4b42" name="Steel Fury Pattern Cohorts: more units with the Vehicle Unit Type than without" hidden="false" targetId="be99-0455-bb23-eef9" primary="false"/>
+        <categoryLink id="6f09-7ded-2773-5aad" name="Steel Fury Pattern Cohorts: the Warlord must use the Super-Heavy Armoured Legate Warlord Trait" hidden="false" targetId="e923-e5cc-2118-bec7" primary="false"/>
+        <categoryLink id="9227-7293-4317-5a04" name="Knight World: a single Armiger Helverin or Warglaive Talon as Heavy Support" hidden="false" targetId="2176-b428-eb1b-0234" primary="false"/>
+        <categoryLink id="312f-5eca-318c-5b1c" name="Knight World: the army must include a unit with the Knight Sub-type" hidden="false" targetId="7adf-4bf6-db5e-1566" primary="false"/>
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="forces" scope="roster" shared="true" id="ce4d-7e2a-4698-b234"/>
@@ -8408,6 +8498,9 @@ Thaumaturge’s Cleansing (Psychic Weapon)</description>
               <conditions>
                 <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7cf0-df4d-bbf3-f944" shared="true"/>
                 <condition type="atLeast" value="1" field="selections" scope="parent" childId="7cf0-df4d-bbf3-f944" shared="true" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="3e04-d00a-bb4a-5f72" shared="true"/>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="9dd4-325a-c1cb-fac2" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="3e04-d00a-bb4a-5f72" shared="true" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
